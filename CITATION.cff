@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or the source data, please cite it as below."
+type: software
+title: "Code and source data for: Count matrix integrity and cell identity in ambient RNA removal across droplet and well-plate platforms"
+authors:
+  - family-names: Schroeder
+    given-names: Lukas
+    affiliation: "Institute of Human Genetics, University Medical Center Mainz, Mainz, Germany"
+  - family-names: Gerber
+    given-names: Susanne
+    affiliation: "Institute of Human Genetics, University Medical Center Mainz, Mainz, Germany"
+  - family-names: Ruffini
+    given-names: Nicolas
+    affiliation: "Leibniz Institute for Resilience Research, Mainz, Germany"
+repository-code: "https://github.com/luschroed/Benchmarking"
+license: GPL-3.0-only
+keywords:
+  - ambient RNA
+  - single-cell RNA sequencing
+  - benchmarking
