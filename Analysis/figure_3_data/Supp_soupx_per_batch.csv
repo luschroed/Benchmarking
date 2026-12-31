@@ -1,0 +1,7 @@
+dataset,mode,n_cells,n_batches,pct_removed,directed_removal,n_markers,label_changed_pct,label_disagreement_vs_pooled_pct
+wbc,benchmark,124040,10,2.3,95.016,115,1.757,2.157
+wbc,pooled,124040,10,2.401,95.889,116,1.842,0.0
+wbc,per batch,124040,10,2.8,96.461,114,1.946,2.34
+bd_pbmc,benchmark,134853,2,10.148,75.009,88,5.773,6.998
+bd_pbmc,pooled,134853,2,9.81,86.552,88,5.605,0.0
+bd_pbmc,per batch,134853,2,9.848,88.403,88,5.522,6.819

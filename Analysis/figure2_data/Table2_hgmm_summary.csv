@@ -1,0 +1,7 @@
+Tool,Sensitivity [mean ± std],Consistency (100 - CV),Precision (extrapolated) [mean ± std],Specificity (extrapolated) [mean ± std],Intra-species fold deviation [mean ± std]
+CellBender,93.9 ± 2.6,97.3,99.2 ± 1.4,100.0 ± 0.0,1.73 ± 0.35
+SoupX,66.0 ± 14.1,78.6,96.4 ± 6.0,99.9 ± 0.2,1.49 ± 0.25
+DecontX,53.2 ± 16.7,68.6,98.3 ± 3.8,100.0 ± 0.1,1.97 ± 0.43
+scCDC,19.7 ± 3.6,81.5,61.5 ± 21.3,98.6 ± 1.0,2.37 ± 0.82
+scAR,95.4 ± 2.6,97.3,88.0 ± 2.8,99.6 ± 0.1,1.53 ± 0.20
+CellClear,87.9 ± 3.1,96.5,6.3 ± 1.9,60.1 ± 6.1,35.04 ± 11.33

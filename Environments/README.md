@@ -1,50 +1,17 @@
 # Environments
 
-This directory contains all conda environment files required to reproduce the analyses in this study.
+| File | Used for |
+|---|---|
+| `benchmarking.yml` | all notebooks in `Processing/` and `Analysis/hgmm_analysis.ipynb` (Linux workstation, CPU) |
+| `analysis.yml` | figures and scripts in `Analysis/` (Windows) |
+| `CellBender.yml`, `scAR.yml`, `CellClear.yml`, `base.yml` | separate environments of the first version of this study (tag `v1.0.1`) |
+| `R_session_*.txt` | R packages of the first version (DecontX, SoupX, scCDC) |
 
-## Quick start
-
-For a combined environment that runs all notebooks in `Processing/` with a functioning R setup:
 ```bash
 conda env create -f benchmarking.yml
 conda activate benchmarking
 ```
 
-Note that this combined environment does not pin tool-specific dependency versions and may produce minor numerical differences from the published results.
+SoupX 1.6.2, decontX 1.8.0, scCDC 1.4 and Seurat 5.5.1 (all in R 4.5.2) are not part of the conda environment and have to be installed in R. The additional analyses in `Analysis/` used R 4.6.1 with decontX 1.10.0, SoupX 1.6.2 and edgeR 4.10.7. The GPU runs in `Analysis/gpu_test/` used PyTorch 2.9.1 with ROCm 7.2.1 on Windows.
 
-## Exact reproduction
-
-To exactly reproduce the results of this study, use the tool-specific environments below.
-
-### Python environments
-
-| File | Use |
-|---|---|
-| `CellBender.yml` | CellBender correction notebooks |
-| `scAR.yml` | scAR correction notebooks |
-| `CellClear.yml` | CellClear correction notebooks |
-| `base.yml` | All other Scanpy-based processing steps |
-
-Each file contains an explicit environment name. Install and activate with:
-```bash
-conda env create -f <environment_file>.yml
-conda activate <env_name>
-```
-
-For example:
-```bash
-conda env create -f CellClear.yml
-conda activate cellclear
-```
-
-### R environments
-
-R-based tools were run with sessionInfo-captured package versions. To reproduce the R environment, manually install the listed package versions from the corresponding file.
-
-| File | Use |
-|---|---|
-| `R_session_DecontX.txt` | DecontX |
-| `R_session_SoupX.txt` | SoupX |
-| `R_session_scCDC.txt` | scCDC |
-
-The session files are plain-text `sessionInfo()` outputs listing all loaded packages and their exact versions at the time of analysis.
+The files were exported without build numbers and contain packages for the operating system on which they were created.

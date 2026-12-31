@@ -1,0 +1,10 @@
+﻿Dataset,Ambient profile from,Estimated contamination fraction,Total removed (%),Directed marker removal (%),Label changed vs uncorrected (%),Label disagreement with repeated cell-profile run (%)
+PBMC (10x),cells; benchmark run,,3.6,94.3,0.19,0.22
+PBMC (10x),cells; repeated,0.036,3.6,94.3,0.21,
+PBMC (10x),empty droplets or wells; repeated,0.036,3.6,94.2,0.21,0.21
+PBMC (BD),cells; benchmark run,,9.8,74.8,6.19,7.62
+PBMC (BD),cells; repeated,0.096,9.6,88.2,6.09,
+PBMC (BD),empty droplets or wells; repeated,0.085,8.5,88.5,5.72,7.29
+PFC,cells; benchmark run,,2.4,95.9,3.04,3.46
+PFC,cells; repeated,0.010,1.0,96.0,1.92,
+PFC,empty droplets or wells; repeated,0.010,1.0,96.3,1.78,2.60

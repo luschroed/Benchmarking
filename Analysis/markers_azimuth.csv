@@ -1,0 +1,501 @@
+reference,level,azimuth_label,group,gene
+human_pbmc,celltype.l2,B intermediate,B cells,MS4A1
+human_pbmc,celltype.l2,B intermediate,B cells,TNFRSF13B
+human_pbmc,celltype.l2,B intermediate,B cells,IGHM
+human_pbmc,celltype.l2,B intermediate,B cells,IGHD
+human_pbmc,celltype.l2,B intermediate,B cells,AIM2
+human_pbmc,celltype.l2,B intermediate,B cells,CD79A
+human_pbmc,celltype.l2,B intermediate,B cells,LINC01857
+human_pbmc,celltype.l2,B intermediate,B cells,RALGPS2
+human_pbmc,celltype.l2,B intermediate,B cells,BANK1
+human_pbmc,celltype.l2,B intermediate,B cells,CD79B
+human_pbmc,celltype.l2,B memory,B cells,MS4A1
+human_pbmc,celltype.l2,B memory,B cells,COCH
+human_pbmc,celltype.l2,B memory,B cells,AIM2
+human_pbmc,celltype.l2,B memory,B cells,BANK1
+human_pbmc,celltype.l2,B memory,B cells,SSPN
+human_pbmc,celltype.l2,B memory,B cells,CD79A
+human_pbmc,celltype.l2,B memory,B cells,TEX9
+human_pbmc,celltype.l2,B memory,B cells,RALGPS2
+human_pbmc,celltype.l2,B memory,B cells,TNFRSF13C
+human_pbmc,celltype.l2,B memory,B cells,LINC01781
+human_pbmc,celltype.l2,B naive,B cells,IGHM
+human_pbmc,celltype.l2,B naive,B cells,IGHD
+human_pbmc,celltype.l2,B naive,B cells,CD79A
+human_pbmc,celltype.l2,B naive,B cells,IL4R
+human_pbmc,celltype.l2,B naive,B cells,MS4A1
+human_pbmc,celltype.l2,B naive,B cells,CXCR4
+human_pbmc,celltype.l2,B naive,B cells,BTG1
+human_pbmc,celltype.l2,B naive,B cells,TCL1A
+human_pbmc,celltype.l2,B naive,B cells,CD79B
+human_pbmc,celltype.l2,B naive,B cells,YBX3
+human_pbmc,celltype.l2,Plasmablast,Plasma cells,IGHA2
+human_pbmc,celltype.l2,Plasmablast,Plasma cells,MZB1
+human_pbmc,celltype.l2,Plasmablast,Plasma cells,TNFRSF17
+human_pbmc,celltype.l2,Plasmablast,Plasma cells,DERL3
+human_pbmc,celltype.l2,Plasmablast,Plasma cells,TXNDC5
+human_pbmc,celltype.l2,Plasmablast,Plasma cells,TNFRSF13B
+human_pbmc,celltype.l2,Plasmablast,Plasma cells,POU2AF1
+human_pbmc,celltype.l2,Plasmablast,Plasma cells,CPNE5
+human_pbmc,celltype.l2,Plasmablast,Plasma cells,HRASLS2
+human_pbmc,celltype.l2,Plasmablast,Plasma cells,NT5DC2
+human_pbmc,celltype.l2,CD14 Mono,Monocytes,S100A9
+human_pbmc,celltype.l2,CD14 Mono,Monocytes,CTSS
+human_pbmc,celltype.l2,CD14 Mono,Monocytes,S100A8
+human_pbmc,celltype.l2,CD14 Mono,Monocytes,LYZ
+human_pbmc,celltype.l2,CD14 Mono,Monocytes,VCAN
+human_pbmc,celltype.l2,CD14 Mono,Monocytes,S100A12
+human_pbmc,celltype.l2,CD14 Mono,Monocytes,IL1B
+human_pbmc,celltype.l2,CD14 Mono,Monocytes,CD14
+human_pbmc,celltype.l2,CD14 Mono,Monocytes,G0S2
+human_pbmc,celltype.l2,CD14 Mono,Monocytes,FCN1
+human_pbmc,celltype.l2,CD16 Mono,Monocytes,CDKN1C
+human_pbmc,celltype.l2,CD16 Mono,Monocytes,FCGR3A
+human_pbmc,celltype.l2,CD16 Mono,Monocytes,PTPRC
+human_pbmc,celltype.l2,CD16 Mono,Monocytes,LST1
+human_pbmc,celltype.l2,CD16 Mono,Monocytes,IER5
+human_pbmc,celltype.l2,CD16 Mono,Monocytes,MS4A7
+human_pbmc,celltype.l2,CD16 Mono,Monocytes,RHOC
+human_pbmc,celltype.l2,CD16 Mono,Monocytes,IFITM3
+human_pbmc,celltype.l2,CD16 Mono,Monocytes,AIF1
+human_pbmc,celltype.l2,CD16 Mono,Monocytes,HES4
+human_pbmc,celltype.l2,ASDC,DC,PPP1R14A
+human_pbmc,celltype.l2,ASDC,DC,LILRA4
+human_pbmc,celltype.l2,ASDC,DC,AXL
+human_pbmc,celltype.l2,ASDC,DC,IL3RA
+human_pbmc,celltype.l2,ASDC,DC,SCT
+human_pbmc,celltype.l2,ASDC,DC,SCN9A
+human_pbmc,celltype.l2,ASDC,DC,LGMN
+human_pbmc,celltype.l2,ASDC,DC,DNASE1L3
+human_pbmc,celltype.l2,ASDC,DC,CLEC4C
+human_pbmc,celltype.l2,ASDC,DC,GAS6
+human_pbmc,celltype.l2,cDC1,DC,CLEC9A
+human_pbmc,celltype.l2,cDC1,DC,DNASE1L3
+human_pbmc,celltype.l2,cDC1,DC,C1orf54
+human_pbmc,celltype.l2,cDC1,DC,IDO1
+human_pbmc,celltype.l2,cDC1,DC,CLNK
+human_pbmc,celltype.l2,cDC1,DC,CADM1
+human_pbmc,celltype.l2,cDC1,DC,FLT3
+human_pbmc,celltype.l2,cDC1,DC,ENPP1
+human_pbmc,celltype.l2,cDC1,DC,XCR1
+human_pbmc,celltype.l2,cDC1,DC,NDRG2
+human_pbmc,celltype.l2,cDC2,DC,FCER1A
+human_pbmc,celltype.l2,cDC2,DC,HLA-DQA1
+human_pbmc,celltype.l2,cDC2,DC,CLEC10A
+human_pbmc,celltype.l2,cDC2,DC,CD1C
+human_pbmc,celltype.l2,cDC2,DC,ENHO
+human_pbmc,celltype.l2,cDC2,DC,PLD4
+human_pbmc,celltype.l2,cDC2,DC,GSN
+human_pbmc,celltype.l2,cDC2,DC,SLC38A1
+human_pbmc,celltype.l2,cDC2,DC,NDRG2
+human_pbmc,celltype.l2,cDC2,DC,AFF3
+human_pbmc,celltype.l2,pDC,pDC,ITM2C
+human_pbmc,celltype.l2,pDC,pDC,PLD4
+human_pbmc,celltype.l2,pDC,pDC,SERPINF1
+human_pbmc,celltype.l2,pDC,pDC,LILRA4
+human_pbmc,celltype.l2,pDC,pDC,IL3RA
+human_pbmc,celltype.l2,pDC,pDC,TPM2
+human_pbmc,celltype.l2,pDC,pDC,MZB1
+human_pbmc,celltype.l2,pDC,pDC,SPIB
+human_pbmc,celltype.l2,pDC,pDC,IRF4
+human_pbmc,celltype.l2,pDC,pDC,SMPD3
+human_pbmc,celltype.l2,NK,ILC,GNLY
+human_pbmc,celltype.l2,NK,ILC,TYROBP
+human_pbmc,celltype.l2,NK,ILC,NKG7
+human_pbmc,celltype.l2,NK,ILC,FCER1G
+human_pbmc,celltype.l2,NK,ILC,GZMB
+human_pbmc,celltype.l2,NK,ILC,TRDC
+human_pbmc,celltype.l2,NK,ILC,PRF1
+human_pbmc,celltype.l2,NK,ILC,FGFBP2
+human_pbmc,celltype.l2,NK,ILC,SPON2
+human_pbmc,celltype.l2,NK,ILC,KLRF1
+human_pbmc,celltype.l2,NK Proliferating,-,MKI67
+human_pbmc,celltype.l2,NK Proliferating,-,KLRF1
+human_pbmc,celltype.l2,NK Proliferating,-,TYMS
+human_pbmc,celltype.l2,NK Proliferating,-,TRDC
+human_pbmc,celltype.l2,NK Proliferating,-,TOP2A
+human_pbmc,celltype.l2,NK Proliferating,-,FCER1G
+human_pbmc,celltype.l2,NK Proliferating,-,PCLAF
+human_pbmc,celltype.l2,NK Proliferating,-,CD247
+human_pbmc,celltype.l2,NK Proliferating,-,CLSPN
+human_pbmc,celltype.l2,NK Proliferating,-,ASPM
+human_pbmc,celltype.l2,NK_CD56bright,ILC,XCL2
+human_pbmc,celltype.l2,NK_CD56bright,ILC,FCER1G
+human_pbmc,celltype.l2,NK_CD56bright,ILC,SPINK2
+human_pbmc,celltype.l2,NK_CD56bright,ILC,TRDC
+human_pbmc,celltype.l2,NK_CD56bright,ILC,KLRC1
+human_pbmc,celltype.l2,NK_CD56bright,ILC,XCL1
+human_pbmc,celltype.l2,NK_CD56bright,ILC,SPTSSB
+human_pbmc,celltype.l2,NK_CD56bright,ILC,PPP1R9A
+human_pbmc,celltype.l2,NK_CD56bright,ILC,NCAM1
+human_pbmc,celltype.l2,NK_CD56bright,ILC,TNFRSF11A
+human_pbmc,celltype.l2,HSPC,HSC/MPP,SPINK2
+human_pbmc,celltype.l2,HSPC,HSC/MPP,PRSS57
+human_pbmc,celltype.l2,HSPC,HSC/MPP,CYTL1
+human_pbmc,celltype.l2,HSPC,HSC/MPP,EGFL7
+human_pbmc,celltype.l2,HSPC,HSC/MPP,GATA2
+human_pbmc,celltype.l2,HSPC,HSC/MPP,CD34
+human_pbmc,celltype.l2,HSPC,HSC/MPP,SMIM24
+human_pbmc,celltype.l2,HSPC,HSC/MPP,AVP
+human_pbmc,celltype.l2,HSPC,HSC/MPP,MYB
+human_pbmc,celltype.l2,HSPC,HSC/MPP,LAPTM4B
+human_pbmc,celltype.l2,Platelet,Megakaryocytes/platelets,PPBP
+human_pbmc,celltype.l2,Platelet,Megakaryocytes/platelets,PF4
+human_pbmc,celltype.l2,Platelet,Megakaryocytes/platelets,NRGN
+human_pbmc,celltype.l2,Platelet,Megakaryocytes/platelets,GNG11
+human_pbmc,celltype.l2,Platelet,Megakaryocytes/platelets,CAVIN2
+human_pbmc,celltype.l2,Platelet,Megakaryocytes/platelets,TUBB1
+human_pbmc,celltype.l2,Platelet,Megakaryocytes/platelets,CLU
+human_pbmc,celltype.l2,Platelet,Megakaryocytes/platelets,HIST1H2AC
+human_pbmc,celltype.l2,Platelet,Megakaryocytes/platelets,RGS18
+human_pbmc,celltype.l2,Platelet,Megakaryocytes/platelets,GP9
+human_pbmc,celltype.l2,Eryth,Erythroid,HBD
+human_pbmc,celltype.l2,Eryth,Erythroid,HBM
+human_pbmc,celltype.l2,Eryth,Erythroid,AHSP
+human_pbmc,celltype.l2,Eryth,Erythroid,ALAS2
+human_pbmc,celltype.l2,Eryth,Erythroid,CA1
+human_pbmc,celltype.l2,Eryth,Erythroid,SLC4A1
+human_pbmc,celltype.l2,Eryth,Erythroid,IFIT1B
+human_pbmc,celltype.l2,Eryth,Erythroid,TRIM58
+human_pbmc,celltype.l2,Eryth,Erythroid,SELENBP1
+human_pbmc,celltype.l2,Eryth,Erythroid,TMCC2
+human_pbmc,celltype.l2,ILC,ILC,KIT
+human_pbmc,celltype.l2,ILC,ILC,TRDC
+human_pbmc,celltype.l2,ILC,ILC,TTLL10
+human_pbmc,celltype.l2,ILC,ILC,LINC01229
+human_pbmc,celltype.l2,ILC,ILC,SOX4
+human_pbmc,celltype.l2,ILC,ILC,KLRB1
+human_pbmc,celltype.l2,ILC,ILC,TNFRSF18
+human_pbmc,celltype.l2,ILC,ILC,TNFRSF4
+human_pbmc,celltype.l2,ILC,ILC,IL1R1
+human_pbmc,celltype.l2,ILC,ILC,HPGDS
+human_pbmc,celltype.l2,MAIT,T cells,KLRB1
+human_pbmc,celltype.l2,MAIT,T cells,NKG7
+human_pbmc,celltype.l2,MAIT,T cells,GZMK
+human_pbmc,celltype.l2,MAIT,T cells,IL7R
+human_pbmc,celltype.l2,MAIT,T cells,SLC4A10
+human_pbmc,celltype.l2,MAIT,T cells,GZMA
+human_pbmc,celltype.l2,MAIT,T cells,CXCR6
+human_pbmc,celltype.l2,MAIT,T cells,PRSS35
+human_pbmc,celltype.l2,MAIT,T cells,RBM24
+human_pbmc,celltype.l2,MAIT,T cells,NCR3
+human_pbmc,celltype.l2,gdT,T cells,TRDC
+human_pbmc,celltype.l2,gdT,T cells,TRGC1
+human_pbmc,celltype.l2,gdT,T cells,TRGC2
+human_pbmc,celltype.l2,gdT,T cells,KLRC1
+human_pbmc,celltype.l2,gdT,T cells,NKG7
+human_pbmc,celltype.l2,gdT,T cells,TRDV2
+human_pbmc,celltype.l2,gdT,T cells,CD7
+human_pbmc,celltype.l2,gdT,T cells,TRGV9
+human_pbmc,celltype.l2,gdT,T cells,KLRD1
+human_pbmc,celltype.l2,gdT,T cells,KLRG1
+human_pbmc,celltype.l2,dnT,T cells,PTPN3
+human_pbmc,celltype.l2,dnT,T cells,MIR4422HG
+human_pbmc,celltype.l2,dnT,T cells,NUCB2
+human_pbmc,celltype.l2,dnT,T cells,CAV1
+human_pbmc,celltype.l2,dnT,T cells,DTHD1
+human_pbmc,celltype.l2,dnT,T cells,GZMA
+human_pbmc,celltype.l2,dnT,T cells,MYB
+human_pbmc,celltype.l2,dnT,T cells,FXYD2
+human_pbmc,celltype.l2,dnT,T cells,GZMK
+human_pbmc,celltype.l2,dnT,T cells,AC004585.1
+human_pbmc,celltype.l2,CD4 CTL,T cells,GZMH
+human_pbmc,celltype.l2,CD4 CTL,T cells,CD4
+human_pbmc,celltype.l2,CD4 CTL,T cells,FGFBP2
+human_pbmc,celltype.l2,CD4 CTL,T cells,ITGB1
+human_pbmc,celltype.l2,CD4 CTL,T cells,GZMA
+human_pbmc,celltype.l2,CD4 CTL,T cells,CST7
+human_pbmc,celltype.l2,CD4 CTL,T cells,GNLY
+human_pbmc,celltype.l2,CD4 CTL,T cells,B2M
+human_pbmc,celltype.l2,CD4 CTL,T cells,IL32
+human_pbmc,celltype.l2,CD4 CTL,T cells,NKG7
+human_pbmc,celltype.l2,CD4 Naive,T cells,TCF7
+human_pbmc,celltype.l2,CD4 Naive,T cells,CD4
+human_pbmc,celltype.l2,CD4 Naive,T cells,CCR7
+human_pbmc,celltype.l2,CD4 Naive,T cells,IL7R
+human_pbmc,celltype.l2,CD4 Naive,T cells,FHIT
+human_pbmc,celltype.l2,CD4 Naive,T cells,LEF1
+human_pbmc,celltype.l2,CD4 Naive,T cells,MAL
+human_pbmc,celltype.l2,CD4 Naive,T cells,NOSIP
+human_pbmc,celltype.l2,CD4 Naive,T cells,LDHB
+human_pbmc,celltype.l2,CD4 Naive,T cells,PIK3IP1
+human_pbmc,celltype.l2,CD4 Proliferating,-,MKI67
+human_pbmc,celltype.l2,CD4 Proliferating,-,TOP2A
+human_pbmc,celltype.l2,CD4 Proliferating,-,PCLAF
+human_pbmc,celltype.l2,CD4 Proliferating,-,CENPF
+human_pbmc,celltype.l2,CD4 Proliferating,-,TYMS
+human_pbmc,celltype.l2,CD4 Proliferating,-,NUSAP1
+human_pbmc,celltype.l2,CD4 Proliferating,-,ASPM
+human_pbmc,celltype.l2,CD4 Proliferating,-,PTTG1
+human_pbmc,celltype.l2,CD4 Proliferating,-,TPX2
+human_pbmc,celltype.l2,CD4 Proliferating,-,RRM2
+human_pbmc,celltype.l2,CD4 TCM,T cells,IL7R
+human_pbmc,celltype.l2,CD4 TCM,T cells,TMSB10
+human_pbmc,celltype.l2,CD4 TCM,T cells,CD4
+human_pbmc,celltype.l2,CD4 TCM,T cells,ITGB1
+human_pbmc,celltype.l2,CD4 TCM,T cells,LTB
+human_pbmc,celltype.l2,CD4 TCM,T cells,TRAC
+human_pbmc,celltype.l2,CD4 TCM,T cells,AQP3
+human_pbmc,celltype.l2,CD4 TCM,T cells,LDHB
+human_pbmc,celltype.l2,CD4 TCM,T cells,IL32
+human_pbmc,celltype.l2,CD4 TCM,T cells,MAL
+human_pbmc,celltype.l2,CD4 TEM,T cells,IL7R
+human_pbmc,celltype.l2,CD4 TEM,T cells,CCL5
+human_pbmc,celltype.l2,CD4 TEM,T cells,FYB1
+human_pbmc,celltype.l2,CD4 TEM,T cells,GZMK
+human_pbmc,celltype.l2,CD4 TEM,T cells,IL32
+human_pbmc,celltype.l2,CD4 TEM,T cells,GZMA
+human_pbmc,celltype.l2,CD4 TEM,T cells,KLRB1
+human_pbmc,celltype.l2,CD4 TEM,T cells,TRAC
+human_pbmc,celltype.l2,CD4 TEM,T cells,LTB
+human_pbmc,celltype.l2,CD4 TEM,T cells,AQP3
+human_pbmc,celltype.l2,Treg,T cells,RTKN2
+human_pbmc,celltype.l2,Treg,T cells,FOXP3
+human_pbmc,celltype.l2,Treg,T cells,AC133644.2
+human_pbmc,celltype.l2,Treg,T cells,CD4
+human_pbmc,celltype.l2,Treg,T cells,IL2RA
+human_pbmc,celltype.l2,Treg,T cells,TIGIT
+human_pbmc,celltype.l2,Treg,T cells,CTLA4
+human_pbmc,celltype.l2,Treg,T cells,FCRL3
+human_pbmc,celltype.l2,Treg,T cells,LAIR2
+human_pbmc,celltype.l2,Treg,T cells,IKZF2
+human_pbmc,celltype.l2,CD8 Naive,T cells,CD8B
+human_pbmc,celltype.l2,CD8 Naive,T cells,S100B
+human_pbmc,celltype.l2,CD8 Naive,T cells,CCR7
+human_pbmc,celltype.l2,CD8 Naive,T cells,RGS10
+human_pbmc,celltype.l2,CD8 Naive,T cells,NOSIP
+human_pbmc,celltype.l2,CD8 Naive,T cells,LINC02446
+human_pbmc,celltype.l2,CD8 Naive,T cells,LEF1
+human_pbmc,celltype.l2,CD8 Naive,T cells,CRTAM
+human_pbmc,celltype.l2,CD8 Naive,T cells,CD8A
+human_pbmc,celltype.l2,CD8 Naive,T cells,OXNAD1
+human_pbmc,celltype.l2,CD8 Proliferating,-,MKI67
+human_pbmc,celltype.l2,CD8 Proliferating,-,CD8B
+human_pbmc,celltype.l2,CD8 Proliferating,-,TYMS
+human_pbmc,celltype.l2,CD8 Proliferating,-,TRAC
+human_pbmc,celltype.l2,CD8 Proliferating,-,PCLAF
+human_pbmc,celltype.l2,CD8 Proliferating,-,CD3D
+human_pbmc,celltype.l2,CD8 Proliferating,-,CLSPN
+human_pbmc,celltype.l2,CD8 Proliferating,-,CD3G
+human_pbmc,celltype.l2,CD8 Proliferating,-,TK1
+human_pbmc,celltype.l2,CD8 Proliferating,-,RRM2
+human_pbmc,celltype.l2,CD8 TCM,T cells,CD8B
+human_pbmc,celltype.l2,CD8 TCM,T cells,ANXA1
+human_pbmc,celltype.l2,CD8 TCM,T cells,CD8A
+human_pbmc,celltype.l2,CD8 TCM,T cells,KRT1
+human_pbmc,celltype.l2,CD8 TCM,T cells,LINC02446
+human_pbmc,celltype.l2,CD8 TCM,T cells,YBX3
+human_pbmc,celltype.l2,CD8 TCM,T cells,IL7R
+human_pbmc,celltype.l2,CD8 TCM,T cells,TRAC
+human_pbmc,celltype.l2,CD8 TCM,T cells,NELL2
+human_pbmc,celltype.l2,CD8 TCM,T cells,LDHB
+human_pbmc,celltype.l2,CD8 TEM,T cells,CCL5
+human_pbmc,celltype.l2,CD8 TEM,T cells,GZMH
+human_pbmc,celltype.l2,CD8 TEM,T cells,CD8A
+human_pbmc,celltype.l2,CD8 TEM,T cells,TRAC
+human_pbmc,celltype.l2,CD8 TEM,T cells,KLRD1
+human_pbmc,celltype.l2,CD8 TEM,T cells,NKG7
+human_pbmc,celltype.l2,CD8 TEM,T cells,GZMK
+human_pbmc,celltype.l2,CD8 TEM,T cells,CST7
+human_pbmc,celltype.l2,CD8 TEM,T cells,CD8B
+human_pbmc,celltype.l2,CD8 TEM,T cells,TRGC2
+human_motorcortex,subclass,Astro,Astrocytes,SLC1A2
+human_motorcortex,subclass,Astro,Astrocytes,ADGRV1
+human_motorcortex,subclass,Astro,Astrocytes,SLC1A3
+human_motorcortex,subclass,Astro,Astrocytes,GPC5
+human_motorcortex,subclass,Astro,Astrocytes,RNF219.AS1
+human_motorcortex,subclass,Astro,Astrocytes,ARHGAP24
+human_motorcortex,subclass,Astro,Astrocytes,CST3
+human_motorcortex,subclass,Astro,Astrocytes,HPSE2
+human_motorcortex,subclass,Astro,Astrocytes,AQP4
+human_motorcortex,subclass,Astro,Astrocytes,COL5A3
+human_motorcortex,subclass,Endo,Endothelial cells,EBF1
+human_motorcortex,subclass,Endo,Endothelial cells,ABCG2
+human_motorcortex,subclass,Endo,Endothelial cells,CLDN5
+human_motorcortex,subclass,Endo,Endothelial cells,FLI1
+human_motorcortex,subclass,Endo,Endothelial cells,LEF1
+human_motorcortex,subclass,Endo,Endothelial cells,EMCN
+human_motorcortex,subclass,Endo,Endothelial cells,IFI27
+human_motorcortex,subclass,Endo,Endothelial cells,HLA.E
+human_motorcortex,subclass,Endo,Endothelial cells,ADGRL4
+human_motorcortex,subclass,Endo,Endothelial cells,CLEC3B
+human_motorcortex,subclass,L2/3 IT,Excitatory neurons,CBLN2
+human_motorcortex,subclass,L2/3 IT,Excitatory neurons,EPHA6
+human_motorcortex,subclass,L2/3 IT,Excitatory neurons,LAMA2
+human_motorcortex,subclass,L2/3 IT,Excitatory neurons,CNTN5
+human_motorcortex,subclass,L2/3 IT,Excitatory neurons,PDZD2
+human_motorcortex,subclass,L2/3 IT,Excitatory neurons,CUX2
+human_motorcortex,subclass,L2/3 IT,Excitatory neurons,RASGRF2
+human_motorcortex,subclass,L2/3 IT,Excitatory neurons,FAM19A1
+human_motorcortex,subclass,L2/3 IT,Excitatory neurons,LINC01378
+human_motorcortex,subclass,L2/3 IT,Excitatory neurons,CA10
+human_motorcortex,subclass,L5 ET,Excitatory neurons,COL5A2
+human_motorcortex,subclass,L5 ET,Excitatory neurons,FAM19A1
+human_motorcortex,subclass,L5 ET,Excitatory neurons,VAT1L
+human_motorcortex,subclass,L5 ET,Excitatory neurons,COL24A1
+human_motorcortex,subclass,L5 ET,Excitatory neurons,CBLN2
+human_motorcortex,subclass,L5 ET,Excitatory neurons,NRP1
+human_motorcortex,subclass,L5 ET,Excitatory neurons,PTCHD1.AS
+human_motorcortex,subclass,L5 ET,Excitatory neurons,NRG1
+human_motorcortex,subclass,L5 ET,Excitatory neurons,HOMER1
+human_motorcortex,subclass,L5 ET,Excitatory neurons,SLC35F3
+human_motorcortex,subclass,L5 IT,Excitatory neurons,FSTL4
+human_motorcortex,subclass,L5 IT,Excitatory neurons,CNTN5
+human_motorcortex,subclass,L5 IT,Excitatory neurons,RORB
+human_motorcortex,subclass,L5 IT,Excitatory neurons,FSTL5
+human_motorcortex,subclass,L5 IT,Excitatory neurons,IL1RAPL2
+human_motorcortex,subclass,L5 IT,Excitatory neurons,CHN2
+human_motorcortex,subclass,L5 IT,Excitatory neurons,TOX
+human_motorcortex,subclass,L5 IT,Excitatory neurons,CPNE4
+human_motorcortex,subclass,L5 IT,Excitatory neurons,CADPS2
+human_motorcortex,subclass,L5 IT,Excitatory neurons,POU6F2
+human_motorcortex,subclass,L5/6 NP,Excitatory neurons,TSHZ2
+human_motorcortex,subclass,L5/6 NP,Excitatory neurons,NPSR1.AS1
+human_motorcortex,subclass,L5/6 NP,Excitatory neurons,HTR2C
+human_motorcortex,subclass,L5/6 NP,Excitatory neurons,ITGA8
+human_motorcortex,subclass,L5/6 NP,Excitatory neurons,ZNF385D
+human_motorcortex,subclass,L5/6 NP,Excitatory neurons,ASIC2
+human_motorcortex,subclass,L5/6 NP,Excitatory neurons,CDH6
+human_motorcortex,subclass,L5/6 NP,Excitatory neurons,CRYM
+human_motorcortex,subclass,L5/6 NP,Excitatory neurons,NXPH2
+human_motorcortex,subclass,L5/6 NP,Excitatory neurons,CPNE4
+human_motorcortex,subclass,L6 CT,Excitatory neurons,ADAMTSL1
+human_motorcortex,subclass,L6 CT,Excitatory neurons,KIAA1217
+human_motorcortex,subclass,L6 CT,Excitatory neurons,SORCS1
+human_motorcortex,subclass,L6 CT,Excitatory neurons,HS3ST4
+human_motorcortex,subclass,L6 CT,Excitatory neurons,TRPM3
+human_motorcortex,subclass,L6 CT,Excitatory neurons,TOX
+human_motorcortex,subclass,L6 CT,Excitatory neurons,SEMA3E
+human_motorcortex,subclass,L6 CT,Excitatory neurons,EGFEM1P
+human_motorcortex,subclass,L6 CT,Excitatory neurons,MEIS2
+human_motorcortex,subclass,L6 CT,Excitatory neurons,SEMA5A
+human_motorcortex,subclass,L6 IT,Excitatory neurons,PTPRK
+human_motorcortex,subclass,L6 IT,Excitatory neurons,PDZRN4
+human_motorcortex,subclass,L6 IT,Excitatory neurons,CDH9
+human_motorcortex,subclass,L6 IT,Excitatory neurons,THEMIS
+human_motorcortex,subclass,L6 IT,Excitatory neurons,FSTL5
+human_motorcortex,subclass,L6 IT,Excitatory neurons,CDH13
+human_motorcortex,subclass,L6 IT,Excitatory neurons,CDH12
+human_motorcortex,subclass,L6 IT,Excitatory neurons,CBLN2
+human_motorcortex,subclass,L6 IT,Excitatory neurons,LY86.AS1
+human_motorcortex,subclass,L6 IT,Excitatory neurons,MLIP
+human_motorcortex,subclass,L6 IT Car3,Excitatory neurons,THEMIS
+human_motorcortex,subclass,L6 IT Car3,Excitatory neurons,RNF152
+human_motorcortex,subclass,L6 IT Car3,Excitatory neurons,NTNG2
+human_motorcortex,subclass,L6 IT Car3,Excitatory neurons,STK32B
+human_motorcortex,subclass,L6 IT Car3,Excitatory neurons,KCNMB2
+human_motorcortex,subclass,L6 IT Car3,Excitatory neurons,GAS2L3
+human_motorcortex,subclass,L6 IT Car3,Excitatory neurons,OLFML2B
+human_motorcortex,subclass,L6 IT Car3,Excitatory neurons,POSTN
+human_motorcortex,subclass,L6 IT Car3,Excitatory neurons,B3GAT2
+human_motorcortex,subclass,L6 IT Car3,Excitatory neurons,NR4A2
+human_motorcortex,subclass,L6b,Excitatory neurons,HS3ST4
+human_motorcortex,subclass,L6b,Excitatory neurons,KCNMB2
+human_motorcortex,subclass,L6b,Excitatory neurons,MDFIC
+human_motorcortex,subclass,L6b,Excitatory neurons,C10orf11
+human_motorcortex,subclass,L6b,Excitatory neurons,NTM
+human_motorcortex,subclass,L6b,Excitatory neurons,CDH9
+human_motorcortex,subclass,L6b,Excitatory neurons,MARCH1
+human_motorcortex,subclass,L6b,Excitatory neurons,TLE4
+human_motorcortex,subclass,L6b,Excitatory neurons,FOXP2
+human_motorcortex,subclass,L6b,Excitatory neurons,KIAA1217
+human_motorcortex,subclass,Lamp5,Inhibitory Interneurons,FGF13
+human_motorcortex,subclass,Lamp5,Inhibitory Interneurons,PTPRT
+human_motorcortex,subclass,Lamp5,Inhibitory Interneurons,PRELID2
+human_motorcortex,subclass,Lamp5,Inhibitory Interneurons,GRIA4
+human_motorcortex,subclass,Lamp5,Inhibitory Interneurons,RELN
+human_motorcortex,subclass,Lamp5,Inhibitory Interneurons,PTCHD4
+human_motorcortex,subclass,Lamp5,Inhibitory Interneurons,EYA4
+human_motorcortex,subclass,Lamp5,Inhibitory Interneurons,MYO16
+human_motorcortex,subclass,Lamp5,Inhibitory Interneurons,FBXL7
+human_motorcortex,subclass,Lamp5,Inhibitory Interneurons,LAMP5
+human_motorcortex,subclass,Micro-PVM,Microglia,DOCK8
+human_motorcortex,subclass,Micro-PVM,Microglia,P2RY12
+human_motorcortex,subclass,Micro-PVM,Microglia,APBB1IP
+human_motorcortex,subclass,Micro-PVM,Microglia,FYB
+human_motorcortex,subclass,Micro-PVM,Microglia,PTPRC
+human_motorcortex,subclass,Micro-PVM,Microglia,TBXAS1
+human_motorcortex,subclass,Micro-PVM,Microglia,CX3CR1
+human_motorcortex,subclass,Micro-PVM,Microglia,BLNK
+human_motorcortex,subclass,Micro-PVM,Microglia,SLCO2B1
+human_motorcortex,subclass,Micro-PVM,Microglia,CSF1R
+human_motorcortex,subclass,Oligo,Oligodendrocytes,PLP1
+human_motorcortex,subclass,Oligo,Oligodendrocytes,ST18
+human_motorcortex,subclass,Oligo,Oligodendrocytes,CTNNA3
+human_motorcortex,subclass,Oligo,Oligodendrocytes,MBP
+human_motorcortex,subclass,Oligo,Oligodendrocytes,MOBP
+human_motorcortex,subclass,Oligo,Oligodendrocytes,RNF220
+human_motorcortex,subclass,Oligo,Oligodendrocytes,NCKAP5
+human_motorcortex,subclass,Oligo,Oligodendrocytes,ENPP2
+human_motorcortex,subclass,Oligo,Oligodendrocytes,QKI
+human_motorcortex,subclass,Oligo,Oligodendrocytes,SLC44A1
+human_motorcortex,subclass,OPC,OPCs,VCAN
+human_motorcortex,subclass,OPC,OPCs,PDGFRA
+human_motorcortex,subclass,OPC,OPCs,OLIG1
+human_motorcortex,subclass,OPC,OPCs,SMOC1
+human_motorcortex,subclass,OPC,OPCs,COL9A1
+human_motorcortex,subclass,OPC,OPCs,STK32A
+human_motorcortex,subclass,OPC,OPCs,BCAS1
+human_motorcortex,subclass,OPC,OPCs,FERMT1
+human_motorcortex,subclass,OPC,OPCs,BCHE
+human_motorcortex,subclass,OPC,OPCs,ZCCHC24
+human_motorcortex,subclass,Pvalb,Inhibitory Interneurons,ADAMTS17
+human_motorcortex,subclass,Pvalb,Inhibitory Interneurons,ERBB4
+human_motorcortex,subclass,Pvalb,Inhibitory Interneurons,DPP10
+human_motorcortex,subclass,Pvalb,Inhibitory Interneurons,ZNF804A
+human_motorcortex,subclass,Pvalb,Inhibitory Interneurons,MYO16
+human_motorcortex,subclass,Pvalb,Inhibitory Interneurons,BTBD11
+human_motorcortex,subclass,Pvalb,Inhibitory Interneurons,GRIA4
+human_motorcortex,subclass,Pvalb,Inhibitory Interneurons,SLIT2
+human_motorcortex,subclass,Pvalb,Inhibitory Interneurons,SDK1
+human_motorcortex,subclass,Pvalb,Inhibitory Interneurons,PVALB
+human_motorcortex,subclass,Sncg,Inhibitory Interneurons,CNR1
+human_motorcortex,subclass,Sncg,Inhibitory Interneurons,SLC8A1
+human_motorcortex,subclass,Sncg,Inhibitory Interneurons,ASIC2
+human_motorcortex,subclass,Sncg,Inhibitory Interneurons,CXCL14
+human_motorcortex,subclass,Sncg,Inhibitory Interneurons,MAML3
+human_motorcortex,subclass,Sncg,Inhibitory Interneurons,ADARB2
+human_motorcortex,subclass,Sncg,Inhibitory Interneurons,NPAS3
+human_motorcortex,subclass,Sncg,Inhibitory Interneurons,CNTN5
+human_motorcortex,subclass,Sncg,Inhibitory Interneurons,FSTL5
+human_motorcortex,subclass,Sncg,Inhibitory Interneurons,SNCG
+human_motorcortex,subclass,Sst,Inhibitory Interneurons,GRIK1
+human_motorcortex,subclass,Sst,Inhibitory Interneurons,RALYL
+human_motorcortex,subclass,Sst,Inhibitory Interneurons,SST
+human_motorcortex,subclass,Sst,Inhibitory Interneurons,TRHDE
+human_motorcortex,subclass,Sst,Inhibitory Interneurons,GRID2
+human_motorcortex,subclass,Sst,Inhibitory Interneurons,NXPH1
+human_motorcortex,subclass,Sst,Inhibitory Interneurons,COL25A1
+human_motorcortex,subclass,Sst,Inhibitory Interneurons,SLC8A1
+human_motorcortex,subclass,Sst,Inhibitory Interneurons,SOX6
+human_motorcortex,subclass,Sst,Inhibitory Interneurons,ST6GALNAC5
+human_motorcortex,subclass,Sst Chodl,Inhibitory Interneurons,NPY
+human_motorcortex,subclass,Sst Chodl,Inhibitory Interneurons,FAM46A
+human_motorcortex,subclass,Sst Chodl,Inhibitory Interneurons,STAC
+human_motorcortex,subclass,Sst Chodl,Inhibitory Interneurons,OTOF
+human_motorcortex,subclass,Sst Chodl,Inhibitory Interneurons,NPY2R
+human_motorcortex,subclass,Sst Chodl,Inhibitory Interneurons,CRHBP
+human_motorcortex,subclass,Sst Chodl,Inhibitory Interneurons,ANKRD34B
+human_motorcortex,subclass,Sst Chodl,Inhibitory Interneurons,NOS1
+human_motorcortex,subclass,Sst Chodl,Inhibitory Interneurons,SST
+human_motorcortex,subclass,Sst Chodl,Inhibitory Interneurons,CHODL
+human_motorcortex,subclass,Vip,Inhibitory Interneurons,GALNTL6
+human_motorcortex,subclass,Vip,Inhibitory Interneurons,LRP1B
+human_motorcortex,subclass,Vip,Inhibitory Interneurons,VIP
+human_motorcortex,subclass,Vip,Inhibitory Interneurons,GRM7
+human_motorcortex,subclass,Vip,Inhibitory Interneurons,KCNT2
+human_motorcortex,subclass,Vip,Inhibitory Interneurons,THSD7A
+human_motorcortex,subclass,Vip,Inhibitory Interneurons,ERBB4
+human_motorcortex,subclass,Vip,Inhibitory Interneurons,SYNPR
+human_motorcortex,subclass,Vip,Inhibitory Interneurons,ADARB2
+human_motorcortex,subclass,Vip,Inhibitory Interneurons,SLC24A3
+human_motorcortex,subclass,VLMC,VLMCs,COLEC12
+human_motorcortex,subclass,VLMC,VLMCs,ITIH5
+human_motorcortex,subclass,VLMC,VLMCs,COL1A2
+human_motorcortex,subclass,VLMC,VLMCs,TBX18
+human_motorcortex,subclass,VLMC,VLMCs,EBF1
+human_motorcortex,subclass,VLMC,VLMCs,C7
+human_motorcortex,subclass,VLMC,VLMCs,COL6A2
+human_motorcortex,subclass,VLMC,VLMCs,SRPX2
+human_motorcortex,subclass,VLMC,VLMCs,FLVCR2
+human_motorcortex,subclass,VLMC,VLMCs,FMO2

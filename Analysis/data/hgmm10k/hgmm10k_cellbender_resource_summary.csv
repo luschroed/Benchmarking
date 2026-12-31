@@ -1,0 +1,2 @@
+dataset,input_file,output_file,return_code,runtime_min,peak_ram_gb,mean_cpu_percent,peak_cpu_percent,gpu0_peak_memory_gb,gpu0_mean_utilization_percent,gpu0_peak_utilization_percent
+hgmm10k,10k_hgmm_3p_gemx_Multiplex_count_raw_feature_bc_matrix.h5,hgmm10k_cellbender.h5,0,2919.7818429668746,41.10774612426758,3174.398554951294,3825.1,0.904296875,25.859953385525607,74.0

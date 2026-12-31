@@ -1,0 +1,2 @@
+dataset,input_file,output_file,return_code,runtime_min,peak_ram_gb,mean_cpu_percent,peak_cpu_percent,gpu0_peak_memory_gb,gpu0_mean_utilization_percent,gpu0_peak_utilization_percent
+hgmm12k,10k_hgmm_v3_nextgem_raw_feature_bc_matrix.h5,hgmm12k_cellbender.h5,0,2154.431011390686,33.872615814208984,3127.372620386628,3864.2,0.3896484375,28.464464602163762,71.0

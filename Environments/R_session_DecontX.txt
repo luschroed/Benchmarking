@@ -150,7 +150,7 @@
  zlibbioc               1.52.0  2024-10-29 [1] Bioconductor 3.20 (R 4.4.3)
  zoo                    1.8-13  2025-02-22 [1] CRAN (R 4.4.3)
 
- [1] /home/luschroe/R/x86_64-pc-linux-gnu-library/4.4
+ [1] ~/R/x86_64-pc-linux-gnu-library/4.4
  [2] /usr/local/lib/R/site-library
  [3] /usr/lib/R/site-library
  [4] /usr/lib/R/library

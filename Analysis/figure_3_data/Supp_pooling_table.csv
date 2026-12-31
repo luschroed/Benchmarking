@@ -1,0 +1,15 @@
+Dataset,Tool,Correction,Libraries,Cells,Counts removed (%),Counts added (%),Directed marker removal (%),Labels changed (%),"Labels differing, pooled vs. separate (%)"
+PFC,CellBender,pooled,23,"143,764",5.7,0.0,98.4,5.9,5.1
+PFC,CellBender,separate,23,"143,764",3.7,0.0,95.8,4.5,5.1
+PFC,SoupX,pooled,23,"162,533",1.0,0.0,96.0,1.9,6.0
+PFC,SoupX,separate,23,"162,533",8.0,0.0,89.4,5.9,6.0
+PFC,DecontX,pooled,23,"162,533",10.1,0.0,89.3,7.1,7.6
+PFC,DecontX,separate,23,"162,533",12.4,0.0,88.7,8.6,7.6
+PFC,scAR,pooled,23,"162,533",50.4,24.0,65.6,22.1,19.1
+PFC,scAR,separate,23,"162,533",51.2,18.5,89.4,16.0,19.1
+PBMC (BD),scAR,pooled,4,"282,809",71.5,20.5,58.7,26.8,–
+PBMC (BD),scAR,separate,4,"282,809",70.6,20.6,59.2,27.8,–
+PBMC (BD),SoupX,pooled,2,"134,853",9.8,0.0,86.6,5.6,6.8
+PBMC (BD),SoupX,separate,2,"134,853",9.8,0.0,88.4,5.5,6.8
+WBC (BD),SoupX,pooled,10,"124,040",2.4,0.0,95.9,1.8,2.3
+WBC (BD),SoupX,separate,10,"124,040",2.8,0.0,96.5,1.9,2.3

@@ -1,0 +1,24 @@
+﻿Dataset,Tool,"Labels changed, all cells (%)","Labels changed, without flagged cells (%)","Directed marker removal, all cells (%)","Directed marker removal, without flagged cells (%)"
+PBMC (10x),CellBender,0.2,0.2,98.3,98.6
+PBMC (10x),SoupX,0.2,0.1,93.0,93.8
+PBMC (10x),DecontX,0.7,0.3,93.0,95.2
+PBMC (10x),scCDC,0.4,0.3,n/a,n/a
+PBMC (10x),scAR,1.3,1.0,79.0,79.3
+PBMC (10x),CellClear,0.6,0.5,n/a,n/a
+PBMC (BD),CellBender,3.4,3.4,98.8,98.8
+PBMC (BD),SoupX,6.2,6.2,73.6,73.6
+PBMC (BD),DecontX,10.7,10.7,71.3,71.3
+PBMC (BD),scCDC,12.9,12.9,n/a,n/a
+PBMC (BD),scAR,26.9,26.9,59.6,59.6
+PBMC (BD),CellClear,33.0,33.0,52.9,52.9
+WBC (BD),CellBender,7.1,7.0,98.8,98.9
+WBC (BD),SoupX,1.8,1.7,89.1,90.1
+WBC (BD),DecontX,2.5,2.5,80.0,80.4
+WBC (BD),scCDC,2.4,2.3,n/a,n/a
+WBC (BD),scAR,16.6,16.1,49.8,49.6
+PFC,CellBender,6.3,6.2,92.3,92.5
+PFC,SoupX,3.0,3.0,80.4,80.9
+PFC,DecontX,7.1,6.9,71.3,71.7
+PFC,scCDC,8.5,8.5,n/a,n/a
+PFC,scAR,22.1,21.9,66.5,67.1
+PFC,CellClear,49.3,49.4,63.3,63.6

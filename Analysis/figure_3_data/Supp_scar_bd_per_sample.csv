@@ -1,0 +1,11 @@
+mode,sample,n_cells,label_changed_pct,pct_removed,pct_added,directed_removal,n_markers
+pooled,all,282809,26.846,71.48,20.531,58.738,88.0
+pooled,GSM9314822,78457,32.835,,,,
+pooled,GSM9314824,69499,27.104,,,,
+pooled,GSM9314826,74211,24.786,,,,
+pooled,GSM9314828,60642,21.325,,,,
+per sample,all,282809,27.843,70.576,20.576,59.248,88.0
+per sample,GSM9314822,78457,33.146,,,,
+per sample,GSM9314824,69499,28.392,,,,
+per sample,GSM9314826,74211,25.375,,,,
+per sample,GSM9314828,60642,23.375,,,,

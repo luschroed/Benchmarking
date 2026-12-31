@@ -1,0 +1,342 @@
+dataset,tool,annotator,major_class,n_cells,pct_class_changed,pct_state_changed
+pbmc,cellbender,CellTypist,T cells,17972,0.205,2.949
+pbmc,cellbender,CellTypist,Monocytes,11158,0.09,0.305
+pbmc,cellbender,CellTypist,ILC,4388,0.836,2.917
+pbmc,cellbender,CellTypist,B cells,4290,0.07,2.844
+pbmc,cellbender,CellTypist,DC,317,0.0,0.631
+pbmc,cellbender,CellTypist,pDC,228,0.0,0.0
+pbmc,cellbender,Azimuth,T cell,16966,0.159,3.607
+pbmc,cellbender,Azimuth,Monocyte,10241,0.01,0.234
+pbmc,cellbender,Azimuth,NK cell,4384,0.205,2.578
+pbmc,cellbender,Azimuth,B cell,4041,0.025,3.019
+pbmc,cellbender,Azimuth,Dendritic cell,807,0.124,0.124
+pbmc,soupx,CellTypist,T cells,18077,0.127,2.451
+pbmc,soupx,CellTypist,Monocytes,11181,0.089,0.376
+pbmc,soupx,CellTypist,ILC,4431,0.583,2.573
+pbmc,soupx,CellTypist,B cells,4300,0.116,1.814
+pbmc,soupx,CellTypist,DC,316,0.629,1.899
+pbmc,soupx,CellTypist,pDC,228,0.437,0.0
+pbmc,soupx,Azimuth,T cell,17122,0.012,2.155
+pbmc,soupx,Azimuth,Monocyte,10252,0.01,0.341
+pbmc,soupx,Azimuth,NK cell,4405,0.227,1.566
+pbmc,soupx,Azimuth,B cell,4055,0.0,1.332
+pbmc,soupx,Azimuth,Dendritic cell,797,0.0,0.0
+pbmc,decontx,CellTypist,T cells,18070,0.166,2.64
+pbmc,decontx,CellTypist,Monocytes,11161,0.268,0.609
+pbmc,decontx,CellTypist,ILC,4347,2.468,2.991
+pbmc,decontx,CellTypist,B cells,4266,0.906,1.547
+pbmc,decontx,CellTypist,DC,288,9.434,5.556
+pbmc,decontx,CellTypist,pDC,227,0.873,0.0
+pbmc,decontx,Azimuth,T cell,17107,0.058,2.104
+pbmc,decontx,Azimuth,Monocyte,10243,0.02,0.732
+pbmc,decontx,Azimuth,NK cell,4337,1.767,2.398
+pbmc,decontx,Azimuth,B cell,4060,0.148,1.108
+pbmc,decontx,Azimuth,Dendritic cell,761,0.523,0.394
+pbmc,sccdc,CellTypist,T cells,18007,0.514,9.519
+pbmc,sccdc,CellTypist,Monocytes,11172,0.17,1.477
+pbmc,sccdc,CellTypist,ILC,4433,0.538,8.121
+pbmc,sccdc,CellTypist,B cells,4297,0.186,6.004
+pbmc,sccdc,CellTypist,DC,317,0.314,2.839
+pbmc,sccdc,CellTypist,pDC,229,0.0,0.0
+pbmc,sccdc,Azimuth,T cell,15773,1.357,28.143
+pbmc,sccdc,Azimuth,Monocyte,9775,0.357,5.228
+pbmc,sccdc,Azimuth,NK cell,4080,2.439,8.799
+pbmc,sccdc,Azimuth,B cell,3919,0.051,38.275
+pbmc,sccdc,Azimuth,Dendritic cell,623,10.36,0.642
+pbmc,scar,CellTypist,T cells,17965,0.746,11.272
+pbmc,scar,CellTypist,Monocytes,11046,1.296,2.091
+pbmc,scar,CellTypist,ILC,4320,3.074,16.296
+pbmc,scar,CellTypist,B cells,4281,0.557,11.212
+pbmc,scar,CellTypist,DC,313,1.572,6.709
+pbmc,scar,CellTypist,pDC,226,1.31,0.0
+pbmc,scar,Azimuth,T cell,16785,1.473,9.139
+pbmc,scar,Azimuth,Monocyte,9910,0.93,3.976
+pbmc,scar,Azimuth,NK cell,4364,1.133,5.82
+pbmc,scar,Azimuth,B cell,4025,0.273,10.559
+pbmc,scar,Azimuth,Dendritic cell,751,3.097,1.065
+pbmc,cellclear,CellTypist,T cells,17835,0.889,6.47
+pbmc,cellclear,CellTypist,Monocytes,11113,0.054,0.702
+pbmc,cellclear,CellTypist,ILC,4388,0.948,5.515
+pbmc,cellclear,CellTypist,B cells,4296,0.047,10.498
+pbmc,cellclear,CellTypist,DC,299,1.967,2.007
+pbmc,cellclear,CellTypist,pDC,227,0.439,0.0
+pbmc,cellclear,Azimuth,T cell,14962,2.267,21.902
+pbmc,cellclear,Azimuth,Monocyte,9843,0.091,7.234
+pbmc,cellclear,Azimuth,NK cell,4154,2.167,8.763
+pbmc,cellclear,Azimuth,B cell,3887,0.154,16.877
+pbmc,cellclear,Azimuth,Dendritic cell,546,22.772,0.916
+bd_pbmc,cellbender,CellTypist,T cells,99752,2.122,17.291
+bd_pbmc,cellbender,CellTypist,Monocytes,93845,1.463,1.529
+bd_pbmc,cellbender,CellTypist,B cells,37034,2.737,8.098
+bd_pbmc,cellbender,CellTypist,ILC,19525,10.588,13.864
+bd_pbmc,cellbender,CellTypist,Macrophages,7169,18.58,7.574
+bd_pbmc,cellbender,CellTypist,DC,3115,6.288,4.623
+bd_pbmc,cellbender,CellTypist,Myelocytes,894,19.892,14.206
+bd_pbmc,cellbender,CellTypist,pDC,734,5.534,3.406
+bd_pbmc,cellbender,CellTypist,Mono-mac,339,12.853,2.655
+bd_pbmc,cellbender,CellTypist,Plasma cells,227,5.417,5.286
+bd_pbmc,cellbender,Azimuth,Monocyte,79254,0.093,0.392
+bd_pbmc,cellbender,Azimuth,T cell,45454,0.877,9.37
+bd_pbmc,cellbender,Azimuth,B cell,18643,0.155,7.295
+bd_pbmc,cellbender,Azimuth,NK cell,7916,1.567,4.169
+bd_pbmc,cellbender,Azimuth,Dendritic cell,5327,0.187,0.432
+bd_pbmc,cellbender,Azimuth,Granulocyte,2225,0.581,0.09
+bd_pbmc,cellbender,Azimuth,Cycling T/NK cell,726,0.684,0.0
+bd_pbmc,cellbender,Azimuth,Platelet,629,0.475,0.0
+bd_pbmc,soupx,CellTypist,T cells,104550,3.315,19.45
+bd_pbmc,soupx,CellTypist,Monocytes,89867,5.83,5.434
+bd_pbmc,soupx,CellTypist,B cells,38635,4.835,11.409
+bd_pbmc,soupx,CellTypist,ILC,19941,13.111,16.258
+bd_pbmc,soupx,CellTypist,Macrophages,7012,22.477,17.342
+bd_pbmc,soupx,CellTypist,DC,2902,12.931,13.232
+bd_pbmc,soupx,CellTypist,Myelocytes,885,23.377,14.915
+bd_pbmc,soupx,CellTypist,pDC,643,17.246,7.309
+bd_pbmc,soupx,CellTypist,Plasma cells,208,16.129,15.385
+bd_pbmc,soupx,Azimuth,Monocyte,72826,0.436,2.341
+bd_pbmc,soupx,Azimuth,T cell,43645,0.805,12.787
+bd_pbmc,soupx,Azimuth,B cell,18599,0.471,9.871
+bd_pbmc,soupx,Azimuth,NK cell,7349,3.859,5.157
+bd_pbmc,soupx,Azimuth,Dendritic cell,4651,3.023,2.107
+bd_pbmc,soupx,Azimuth,Granulocyte,1664,4.147,0.781
+bd_pbmc,soupx,Azimuth,Cycling T/NK cell,656,2.526,0.0
+bd_pbmc,soupx,Azimuth,Platelet,627,1.878,0.0
+bd_pbmc,decontx,CellTypist,T cells,97436,9.894,13.821
+bd_pbmc,decontx,CellTypist,Monocytes,93180,2.359,7.43
+bd_pbmc,decontx,CellTypist,B cells,35215,13.259,11.91
+bd_pbmc,decontx,CellTypist,ILC,16998,25.935,14.284
+bd_pbmc,decontx,CellTypist,Macrophages,5192,42.598,24.73
+bd_pbmc,decontx,CellTypist,DC,2806,15.812,16.144
+bd_pbmc,decontx,CellTypist,Myelocytes,899,22.165,15.573
+bd_pbmc,decontx,CellTypist,pDC,447,42.471,11.186
+bd_pbmc,decontx,Azimuth,Monocyte,76123,0.421,2.576
+bd_pbmc,decontx,Azimuth,T cell,46598,1.74,6.601
+bd_pbmc,decontx,Azimuth,B cell,18579,3.811,6.895
+bd_pbmc,decontx,Azimuth,NK cell,7468,5.6,3.16
+bd_pbmc,decontx,Azimuth,Dendritic cell,4275,9.772,2.994
+bd_pbmc,decontx,Azimuth,Cycling T/NK cell,558,9.855,0.0
+bd_pbmc,decontx,Azimuth,Granulocyte,437,71.66,1.373
+bd_pbmc,sccdc,CellTypist,Monocytes,94754,0.709,6.668
+bd_pbmc,sccdc,CellTypist,T cells,84631,21.736,32.279
+bd_pbmc,sccdc,CellTypist,B cells,36514,10.06,16.725
+bd_pbmc,sccdc,CellTypist,ILC,22645,1.329,34.052
+bd_pbmc,sccdc,CellTypist,DC,3169,4.92,20.227
+bd_pbmc,sccdc,CellTypist,Macrophages,2736,69.751,27.047
+bd_pbmc,sccdc,CellTypist,pDC,687,11.583,8.006
+bd_pbmc,sccdc,CellTypist,Myelocytes,285,75.325,44.561
+bd_pbmc,sccdc,CellTypist,Plasma cells,247,0.403,9.717
+bd_pbmc,sccdc,CellTypist,Mono-mac,216,44.473,20.37
+bd_pbmc,sccdc,Azimuth,Monocyte,70122,3.162,4.929
+bd_pbmc,sccdc,Azimuth,T cell,31975,3.524,23.156
+bd_pbmc,sccdc,Azimuth,B cell,17941,0.939,17.151
+bd_pbmc,sccdc,Azimuth,NK cell,6335,7.002,5.399
+bd_pbmc,sccdc,Azimuth,Dendritic cell,5039,1.177,3.136
+bd_pbmc,sccdc,Azimuth,Granulocyte,1293,19.54,0.773
+bd_pbmc,sccdc,Azimuth,Cycling T/NK cell,703,1.678,0.0
+bd_pbmc,sccdc,Azimuth,Platelet,645,2.273,0.0
+bd_pbmc,scar,CellTypist,T cells,90898,15.94,59.345
+bd_pbmc,scar,CellTypist,Monocytes,61223,35.846,11.626
+bd_pbmc,scar,CellTypist,B cells,34833,14.2,36.844
+bd_pbmc,scar,CellTypist,ILC,15615,31.961,54.941
+bd_pbmc,scar,CellTypist,DC,1576,52.715,44.099
+bd_pbmc,scar,CellTypist,Macrophages,1481,83.626,60.702
+bd_pbmc,scar,CellTypist,pDC,587,24.453,11.925
+bd_pbmc,scar,CellTypist,Myelocytes,321,72.208,49.221
+bd_pbmc,scar,Azimuth,Monocyte,51264,17.991,12.241
+bd_pbmc,scar,Azimuth,T cell,29909,9.692,39.446
+bd_pbmc,scar,Azimuth,B cell,14488,5.35,28.858
+bd_pbmc,scar,Azimuth,NK cell,4964,16.795,18.795
+bd_pbmc,scar,Azimuth,Dendritic cell,3148,30.339,6.544
+bd_pbmc,scar,Azimuth,Cycling T/NK cell,533,17.747,0.0
+bd_pbmc,scar,Azimuth,Platelet,528,2.583,0.0
+bd_pbmc,scar,Azimuth,Granulocyte,278,80.395,3.237
+bd_pbmc,cellclear,CellTypist,T cells,77536,6.157,50.671
+bd_pbmc,cellclear,CellTypist,Monocytes,30647,62.158,20.671
+bd_pbmc,cellclear,CellTypist,B cells,23271,20.79,32.594
+bd_pbmc,cellclear,CellTypist,ILC,10702,39.273,38.871
+bd_pbmc,cellclear,CellTypist,Macrophages,4107,39.246,63.672
+bd_pbmc,cellclear,CellTypist,DC,1823,36.635,41.196
+bd_pbmc,cellclear,CellTypist,pDC,438,38.997,15.753
+bd_pbmc,cellclear,CellTypist,Myelocytes,390,48.138,58.718
+bd_pbmc,cellclear,Azimuth,Monocyte,25623,21.175,10.413
+bd_pbmc,cellclear,Azimuth,T cell,9795,24.386,63.42
+bd_pbmc,cellclear,Azimuth,B cell,3409,14.966,55.383
+bd_pbmc,cellclear,Azimuth,Dendritic cell,3075,10.428,6.764
+bd_pbmc,cellclear,Azimuth,NK cell,2551,37.917,12.74
+bd_pbmc,cellclear,Azimuth,Platelet,583,4.583,0.0
+bd_pbmc,cellclear,Azimuth,Cycling T/NK cell,554,3.316,0.0
+bd_pbmc,cellclear,Azimuth,Granulocyte,472,24.359,4.025
+wbc,cellbender,CellTypist,Monocytes,57313,10.711,8.796
+wbc,cellbender,CellTypist,T cells,27023,2.087,9.333
+wbc,cellbender,CellTypist,Macrophages,15465,1.327,27.669
+wbc,cellbender,CellTypist,ILC,5788,5.748,5.978
+wbc,cellbender,CellTypist,B cells,1732,4.044,10.912
+wbc,cellbender,CellTypist,Mast cells,728,8.543,2.885
+wbc,cellbender,CellTypist,DC,329,8.611,4.255
+wbc,cellbender,CellTypist,pDC,325,1.515,0.0
+wbc,cellbender,Azimuth,Granulocyte,44882,2.813,0.004
+wbc,cellbender,Azimuth,T cell,22956,0.239,11.147
+wbc,cellbender,Azimuth,Monocyte,18338,6.947,1.265
+wbc,cellbender,Azimuth,NK cell,5342,1.037,2.246
+wbc,cellbender,Azimuth,B cell,1401,0.071,5.782
+wbc,cellbender,Azimuth,Dendritic cell,772,4.455,0.518
+wbc,cellbender,Azimuth,Macrophage,474,11.069,9.705
+wbc,soupx,CellTypist,Monocytes,64137,1.703,4.112
+wbc,soupx,CellTypist,T cells,30819,0.942,4.471
+wbc,soupx,CellTypist,Macrophages,15488,3.285,9.885
+wbc,soupx,CellTypist,ILC,6964,1.471,3.906
+wbc,soupx,CellTypist,B cells,2297,1.67,4.702
+wbc,soupx,CellTypist,Mast cells,893,2.617,3.024
+wbc,soupx,CellTypist,DC,392,4.156,3.061
+wbc,soupx,CellTypist,pDC,333,0.299,0.0
+wbc,soupx,Azimuth,Granulocyte,47936,0.185,0.0
+wbc,soupx,Azimuth,T cell,26081,0.019,2.389
+wbc,soupx,Azimuth,Monocyte,21998,0.349,0.646
+wbc,soupx,Azimuth,NK cell,6039,0.083,0.695
+wbc,soupx,Azimuth,B cell,1815,0.0,1.488
+wbc,soupx,Azimuth,Dendritic cell,926,0.0,0.324
+wbc,soupx,Azimuth,Macrophage,674,1.173,5.638
+wbc,decontx,CellTypist,Monocytes,64112,1.741,4.321
+wbc,decontx,CellTypist,T cells,30887,0.723,4.659
+wbc,decontx,CellTypist,Macrophages,15345,4.178,10.635
+wbc,decontx,CellTypist,ILC,6809,3.664,6.007
+wbc,decontx,CellTypist,B cells,1704,27.055,6.984
+wbc,decontx,CellTypist,Mast cells,873,4.798,2.52
+wbc,decontx,CellTypist,pDC,327,2.096,0.306
+wbc,decontx,CellTypist,DC,319,22.005,8.15
+wbc,decontx,Azimuth,Granulocyte,48542,0.086,0.0
+wbc,decontx,Azimuth,T cell,26166,0.05,2.106
+wbc,decontx,Azimuth,Monocyte,22011,0.695,0.772
+wbc,decontx,Azimuth,NK cell,5971,0.134,0.754
+wbc,decontx,Azimuth,B cell,1341,21.487,1.641
+wbc,decontx,Azimuth,Dendritic cell,843,1.634,0.712
+wbc,decontx,Azimuth,Macrophage,544,7.797,6.434
+wbc,sccdc,CellTypist,Monocytes,64108,1.747,6.673
+wbc,sccdc,CellTypist,T cells,29874,3.979,7.297
+wbc,sccdc,CellTypist,Macrophages,15843,1.068,21.921
+wbc,sccdc,CellTypist,ILC,6776,4.131,3.778
+wbc,sccdc,CellTypist,B cells,2306,1.284,10.278
+wbc,sccdc,CellTypist,Mast cells,888,3.162,4.73
+wbc,sccdc,CellTypist,DC,408,0.244,9.314
+wbc,sccdc,CellTypist,pDC,326,2.395,0.307
+wbc,sccdc,Azimuth,Granulocyte,45972,1.7,0.009
+wbc,sccdc,Azimuth,T cell,24244,0.48,14.338
+wbc,sccdc,Azimuth,Monocyte,17885,8.423,1.89
+wbc,sccdc,Azimuth,NK cell,5471,1.742,2.76
+wbc,sccdc,Azimuth,B cell,1726,0.519,11.298
+wbc,sccdc,Azimuth,Dendritic cell,886,0.895,0.564
+wbc,sccdc,Azimuth,Macrophage,386,32.399,8.549
+wbc,scar,CellTypist,Monocytes,59360,9.024,21.995
+wbc,scar,CellTypist,T cells,27315,12.204,32.133
+wbc,scar,CellTypist,Macrophages,8258,48.433,61.068
+wbc,scar,CellTypist,ILC,5763,18.463,15.842
+wbc,scar,CellTypist,B cells,1677,28.211,40.31
+wbc,scar,CellTypist,Mast cells,456,50.273,1.974
+wbc,scar,CellTypist,pDC,315,5.689,0.635
+wbc,scar,CellTypist,DC,234,42.787,15.812
+wbc,scar,Azimuth,Granulocyte,44910,3.33,0.198
+wbc,scar,Azimuth,T cell,20791,12.096,36.227
+wbc,scar,Azimuth,Monocyte,10837,45.482,6.21
+wbc,scar,Azimuth,NK cell,5459,8.005,6.833
+wbc,scar,Azimuth,B cell,1520,11.111,23.553
+wbc,scar,Azimuth,Dendritic cell,651,23.86,3.994
+wbc,scar,Azimuth,Macrophage,238,59.933,10.504
+pfc,cellbender,CellTypist,Excitatory neurons,48077,6.145,7.074
+pfc,cellbender,CellTypist,Inhibitory neurons,24422,6.896,4.435
+pfc,cellbender,CellTypist,Oligodendrocytes,20645,5.289,4.645
+pfc,cellbender,CellTypist,Astrocytes,20478,5.032,3.36
+pfc,cellbender,CellTypist,OPCs,12933,6.147,0.0
+pfc,cellbender,CellTypist,Microglia,6098,5.574,2.542
+pfc,cellbender,CellTypist,Endothelial cells,2023,21.771,1.285
+pfc,cellbender,CellTypist,VLMCs,830,2.582,0.482
+pfc,cellbender,CellTypist,COP,763,3.783,0.0
+pfc,cellbender,CellTypist,Pericytes,294,16.0,0.0
+pfc,cellbender,CellTypist,Macrophages,244,16.724,0.0
+pfc,cellbender,Azimuth,Excitatory neuron,38661,1.347,2.514
+pfc,cellbender,Azimuth,Inhibitory neuron,23508,2.144,2.335
+pfc,cellbender,Azimuth,Macrophage,4228,1.284,11.921
+pfc,cellbender,Azimuth,Amacrine cell,1075,37.753,4.651
+pfc,cellbender,Azimuth,Miscellaneous neuron,598,8.141,1.672
+pfc,cellbender,Azimuth,Ganglion cell,232,14.706,8.621
+pfc,cellbender,Azimuth,Endothelial cell,210,0.0,25.714
+pfc,soupx,CellTypist,Excitatory neurons,52294,3.154,4.169
+pfc,soupx,CellTypist,Inhibitory neurons,26723,3.656,1.879
+pfc,soupx,CellTypist,Oligodendrocytes,25126,2.309,1.075
+pfc,soupx,CellTypist,Astrocytes,23243,2.631,1.23
+pfc,soupx,CellTypist,OPCs,15069,2.649,0.0
+pfc,soupx,CellTypist,Microglia,7227,2.522,0.706
+pfc,soupx,CellTypist,Endothelial cells,5044,5.525,0.119
+pfc,soupx,CellTypist,VLMCs,904,0.986,0.111
+pfc,soupx,CellTypist,COP,843,0.824,0.0
+pfc,soupx,CellTypist,Pericytes,433,6.277,0.0
+pfc,soupx,CellTypist,Macrophages,324,8.732,0.0
+pfc,soupx,Azimuth,Excitatory neuron,42143,0.352,0.904
+pfc,soupx,Azimuth,Inhibitory neuron,25966,0.821,1.098
+pfc,soupx,Azimuth,Macrophage,4967,0.02,0.664
+pfc,soupx,Azimuth,Amacrine cell,2487,9.399,1.89
+pfc,soupx,Azimuth,Miscellaneous neuron,2032,1.023,1.083
+pfc,soupx,Azimuth,Ganglion cell,549,5.67,2.732
+pfc,soupx,Azimuth,Epithelial cell of eye,225,0.0,0.444
+pfc,soupx,Azimuth,Pericyte,222,0.0,0.0
+pfc,soupx,Azimuth,Endothelial cell,213,0.0,6.103
+pfc,decontx,CellTypist,Excitatory neurons,50000,7.402,3.92
+pfc,decontx,CellTypist,Inhibitory neurons,26121,5.826,3.484
+pfc,decontx,CellTypist,Oligodendrocytes,23853,7.259,2.302
+pfc,decontx,CellTypist,Astrocytes,22589,5.371,1.811
+pfc,decontx,CellTypist,OPCs,14722,4.89,0.0
+pfc,decontx,CellTypist,Microglia,6930,6.528,2.496
+pfc,decontx,CellTypist,Endothelial cells,4670,12.53,1.049
+pfc,decontx,CellTypist,COP,815,4.118,0.0
+pfc,decontx,CellTypist,VLMCs,438,52.026,1.142
+pfc,decontx,CellTypist,Pericytes,309,33.117,0.0
+pfc,decontx,CellTypist,Macrophages,294,17.183,0.0
+pfc,decontx,Azimuth,Excitatory neuron,41328,0.398,1.679
+pfc,decontx,Azimuth,Inhibitory neuron,24521,2.439,2.145
+pfc,decontx,Azimuth,Macrophage,4731,0.651,3.741
+pfc,decontx,Azimuth,Amacrine cell,1956,12.951,1.483
+pfc,decontx,Azimuth,Miscellaneous neuron,1277,6.172,1.644
+pfc,decontx,Azimuth,Ganglion cell,436,14.173,3.67
+pfc,sccdc,CellTypist,Excitatory neurons,49258,8.776,5.404
+pfc,sccdc,CellTypist,Inhibitory neurons,25770,7.092,1.932
+pfc,sccdc,CellTypist,Oligodendrocytes,22498,12.527,4.054
+pfc,sccdc,CellTypist,Astrocytes,21081,11.688,3.093
+pfc,sccdc,CellTypist,OPCs,15184,1.906,0.0
+pfc,sccdc,CellTypist,Microglia,6879,7.216,0.741
+pfc,sccdc,CellTypist,Endothelial cells,5311,0.524,0.452
+pfc,sccdc,CellTypist,VLMCs,873,4.381,0.0
+pfc,sccdc,CellTypist,COP,829,2.471,0.0
+pfc,sccdc,CellTypist,Macrophages,320,9.859,0.0
+pfc,sccdc,CellTypist,Pericytes,318,31.169,0.0
+pfc,sccdc,Azimuth,Excitatory neuron,41594,0.345,1.714
+pfc,sccdc,Azimuth,Inhibitory neuron,25515,0.685,1.603
+pfc,sccdc,Azimuth,Macrophage,4337,0.436,19.922
+pfc,sccdc,Azimuth,Amacrine cell,1963,24.413,1.732
+pfc,sccdc,Azimuth,Miscellaneous neuron,1600,2.379,2.188
+pfc,sccdc,Azimuth,Ganglion cell,526,7.067,5.894
+pfc,sccdc,Azimuth,Pericyte,231,0.0,0.0
+pfc,scar,CellTypist,Excitatory neurons,44271,18.012,36.595
+pfc,scar,CellTypist,Inhibitory neurons,22073,20.42,27.645
+pfc,scar,CellTypist,Oligodendrocytes,18980,26.205,14.057
+pfc,scar,CellTypist,Astrocytes,18796,21.26,17.552
+pfc,scar,CellTypist,OPCs,13111,15.298,0.0
+pfc,scar,CellTypist,Microglia,5880,20.691,7.109
+pfc,scar,CellTypist,Endothelial cells,1652,69.058,4.116
+pfc,scar,CellTypist,COP,746,12.235,0.0
+pfc,scar,CellTypist,VLMCs,640,29.901,7.969
+pfc,scar,CellTypist,Pericytes,281,39.177,0.0
+pfc,scar,Azimuth,Excitatory neuron,37023,2.796,14.318
+pfc,scar,Azimuth,Inhibitory neuron,23031,3.616,6.556
+pfc,scar,Azimuth,Macrophage,4379,2.754,16.237
+pfc,cellclear,CellTypist,Excitatory neurons,23101,55.128,11.056
+pfc,cellclear,CellTypist,Oligodendrocytes,13057,46.376,3.278
+pfc,cellclear,CellTypist,Inhibitory neurons,12556,52.06,4.197
+pfc,cellclear,CellTypist,Astrocytes,9907,57.006,3.19
+pfc,cellclear,CellTypist,OPCs,8543,43.655,0.0
+pfc,cellclear,CellTypist,Microglia,5124,29.109,3.025
+pfc,cellclear,CellTypist,Endothelial cells,4306,1.125,4.552
+pfc,cellclear,CellTypist,VLMCs,668,25.028,1.048
+pfc,cellclear,CellTypist,COP,524,33.587,0.0
+pfc,cellclear,CellTypist,Pericytes,264,39.03,0.0
+pfc,cellclear,Azimuth,Excitatory neuron,24779,6.649,11.413
+pfc,cellclear,Azimuth,Inhibitory neuron,16867,7.608,4.215
+pfc,cellclear,Azimuth,Macrophage,1673,35.998,74.955
+pfc,cellclear,Azimuth,Pericyte,216,0.917,0.0

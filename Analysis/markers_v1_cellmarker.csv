@@ -1,0 +1,19 @@
+reference,level,azimuth_label,group,gene
+human_pbmc,v1_cellmarker,v1,B cells,MS4A1
+human_pbmc,v1_cellmarker,v1,ILC,KLRF1
+human_pbmc,v1_cellmarker,v1,Monocytes|ILC,FCGR3A
+human_pbmc,v1_cellmarker,v1,Monocytes,CD14
+human_pbmc,v1_cellmarker,v1,B cells|T cells,CCR7
+human_pbmc,v1_cellmarker,v1,T cells,SLC4A10
+human_pbmc,v1_cellmarker,v1,DC|pDC,IL3RA
+human_pbmc,v1_cellmarker,v1,DC,CD1C
+human_pbmc,v1_cellmarker,v1,HSC/MPP,CD34
+human_motorcortex,v1_cellmarker,v1,Astrocytes,GFAP
+human_motorcortex,v1_cellmarker,v1,Inhibitory Interneurons,GAD1
+human_motorcortex,v1_cellmarker,v1,Microglia,P2RY12
+human_motorcortex,v1_cellmarker,v1,Excitatory neurons,SLC17A7
+human_motorcortex,v1_cellmarker,v1,COP,GPR17
+human_motorcortex,v1_cellmarker,v1,Pericytes,ABCC9
+human_motorcortex,v1_cellmarker,v1,Oligodendrocytes|OPCs|COP,OLIG2
+human_motorcortex,v1_cellmarker,v1,Oligodendrocytes,MOG
+human_motorcortex,v1_cellmarker,v1,Macrophages,F13A1

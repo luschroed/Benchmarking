@@ -1,0 +1,179 @@
+dataset,tool,group,out_net,in_change,selectivity,share,strength,log2_ratio_v1,changed
+bd_pbmc,cellbender,B cells,9.085,0.1,8.985,98.932,,0.136,100.0
+bd_pbmc,cellbender,DC,4.495,0.029,4.495,99.505,,0.066,100.0
+bd_pbmc,cellbender,HSC/MPP,4.424,0.0,4.424,100.0,,0.065,100.0
+bd_pbmc,cellbender,ILC,6.715,0.15,6.61,98.165,,0.099,100.0
+bd_pbmc,cellbender,Megakaryocytes/platelets,11.448,0.0,11.448,100.0,,0.175,100.0
+bd_pbmc,cellbender,Monocytes,17.731,0.429,17.434,97.954,20.471,0.277,100.0
+bd_pbmc,cellbender,Plasma cells,4.161,0.0,4.161,100.0,,0.061,100.0
+bd_pbmc,cellbender,T cells,5.816,2.475,3.431,70.585,,0.051,100.0
+bd_pbmc,cellbender,pDC,4.541,0.0,4.541,100.0,,0.067,100.0
+bd_pbmc,cellclear,B cells,77.326,71.215,8.002,52.547,,0.477,90.909
+bd_pbmc,cellclear,DC,0.0,0.0,0.0,60.752,,0.0,28.571
+bd_pbmc,cellclear,HSC/MPP,0.0,0.0,0.0,,,0.0,0.0
+bd_pbmc,cellclear,ILC,23.525,35.073,0.0,41.302,,0.0,50.0
+bd_pbmc,cellclear,Megakaryocytes/platelets,0.0,0.0,0.0,,,0.0,0.0
+bd_pbmc,cellclear,Monocytes,48.25,26.525,17.227,62.332,48.25,0.487,72.222
+bd_pbmc,cellclear,Plasma cells,87.273,68.939,16.428,55.169,,1.493,83.333
+bd_pbmc,cellclear,T cells,63.089,64.088,0.0,50.543,,0.0,72.727
+bd_pbmc,cellclear,pDC,0.0,0.0,0.0,57.969,,0.0,33.333
+bd_pbmc,decontx,B cells,66.46,15.113,51.347,81.473,,1.34,100.0
+bd_pbmc,decontx,DC,10.4,13.825,-3.678,43.63,,-0.06,100.0
+bd_pbmc,decontx,HSC/MPP,32.716,21.825,11.223,61.067,,0.234,100.0
+bd_pbmc,decontx,ILC,49.527,16.795,32.732,74.684,,0.721,100.0
+bd_pbmc,decontx,Megakaryocytes/platelets,88.327,37.512,46.485,68.909,,2.389,100.0
+bd_pbmc,decontx,Monocytes,30.421,6.274,24.192,84.04,31.454,0.429,100.0
+bd_pbmc,decontx,Plasma cells,47.504,84.727,-26.033,38.977,,-1.482,100.0
+bd_pbmc,decontx,T cells,53.834,12.441,42.159,80.422,,0.937,100.0
+bd_pbmc,decontx,pDC,34.105,28.718,9.044,56.889,,0.174,100.0
+bd_pbmc,scar,B cells,40.579,19.775,20.668,68.136,,0.431,100.0
+bd_pbmc,scar,DC,47.122,26.079,11.484,58.738,,0.465,100.0
+bd_pbmc,scar,HSC/MPP,100.0,100.0,0.0,50.0,,4.982,100.0
+bd_pbmc,scar,ILC,39.825,30.614,5.757,54.452,,0.124,100.0
+bd_pbmc,scar,Megakaryocytes/platelets,-6.937,15.465,-10.972,0.0,,0.065,100.0
+bd_pbmc,scar,Monocytes,54.092,37.202,18.023,59.843,53.215,0.466,100.0
+bd_pbmc,scar,Plasma cells,44.57,30.252,20.219,67.183,,0.574,100.0
+bd_pbmc,scar,T cells,44.646,29.449,9.883,56.837,,0.22,100.0
+bd_pbmc,scar,pDC,51.988,7.103,39.086,85.679,,1.032,100.0
+bd_pbmc,sccdc,B cells,0.0,0.0,0.0,,,0.0,0.0
+bd_pbmc,sccdc,DC,0.0,0.0,0.0,,,0.0,0.0
+bd_pbmc,sccdc,HSC/MPP,0.0,0.0,0.0,,,0.0,0.0
+bd_pbmc,sccdc,ILC,0.0,0.0,0.0,,,0.0,0.0
+bd_pbmc,sccdc,Megakaryocytes/platelets,0.0,0.0,0.0,,,0.0,0.0
+bd_pbmc,sccdc,Monocytes,0.0,0.0,0.0,,0.0,0.0,0.0
+bd_pbmc,sccdc,Plasma cells,0.0,0.0,0.0,,,0.0,0.0
+bd_pbmc,sccdc,T cells,0.0,0.0,0.0,46.195,,0.0,10.0
+bd_pbmc,sccdc,pDC,0.0,0.0,0.0,,,0.0,0.0
+bd_pbmc,soupx,B cells,18.668,4.181,14.52,82.345,,0.236,100.0
+bd_pbmc,soupx,DC,11.357,3.727,7.8,75.293,,0.123,100.0
+bd_pbmc,soupx,HSC/MPP,10.207,10.084,0.096,52.496,,0.005,100.0
+bd_pbmc,soupx,ILC,12.219,4.225,8.11,74.833,,0.127,100.0
+bd_pbmc,soupx,Megakaryocytes/platelets,10.6,0.403,10.053,96.142,,0.153,100.0
+bd_pbmc,soupx,Monocytes,22.799,6.326,16.698,78.454,24.202,0.283,100.0
+bd_pbmc,soupx,Plasma cells,10.061,15.677,-5.616,40.617,,-0.095,100.0
+bd_pbmc,soupx,T cells,12.616,6.595,5.763,64.709,,0.092,100.0
+bd_pbmc,soupx,pDC,10.032,5.156,5.231,66.856,,0.082,100.0
+pbmc,cellbender,B cells,47.373,0.015,47.371,99.955,61.945,0.926,100.0
+pbmc,cellbender,DC,4.993,0.0,4.993,100.0,,0.074,100.0
+pbmc,cellbender,ILC,9.773,0.06,9.695,99.347,,0.147,100.0
+pbmc,cellbender,Monocytes,51.872,1.134,51.803,98.334,56.533,1.055,100.0
+pbmc,cellbender,T cells,8.663,1.576,6.496,86.655,30.519,0.099,100.0
+pbmc,cellbender,pDC,7.217,0.0,7.217,100.0,,0.108,100.0
+pbmc,cellclear,B cells,0.0,0.0,0.0,,0.0,0.0,0.0
+pbmc,cellclear,DC,0.0,0.0,0.0,,,0.0,0.0
+pbmc,cellclear,ILC,0.0,0.0,0.0,,,0.0,0.0
+pbmc,cellclear,Monocytes,0.0,0.0,0.0,,0.0,0.0,0.0
+pbmc,cellclear,T cells,0.0,0.0,0.0,50.892,0.0,0.0,17.5
+pbmc,cellclear,pDC,0.0,0.0,0.0,,,0.0,0.0
+pbmc,decontx,B cells,68.397,0.8,67.61,98.566,92.356,1.716,100.0
+pbmc,decontx,DC,7.056,28.873,-20.441,20.47,,-0.351,100.0
+pbmc,decontx,ILC,22.645,1.113,21.402,95.462,,0.357,100.0
+pbmc,decontx,Monocytes,53.271,4.144,49.849,93.388,63.052,1.052,100.0
+pbmc,decontx,T cells,17.123,1.919,15.25,89.049,46.021,0.244,100.0
+pbmc,decontx,pDC,14.39,0.129,14.243,99.044,,0.223,100.0
+pbmc,scar,B cells,72.181,3.296,65.239,94.383,82.074,1.861,100.0
+pbmc,scar,DC,27.708,11.521,3.999,59.157,,0.377,100.0
+pbmc,scar,ILC,22.55,6.687,16.445,75.771,,0.278,100.0
+pbmc,scar,Monocytes,76.587,14.128,60.139,84.505,82.638,1.855,100.0
+pbmc,scar,T cells,32.416,13.75,10.492,66.208,49.475,0.201,100.0
+pbmc,scar,pDC,31.276,3.03,23.934,89.098,,0.497,100.0
+pbmc,sccdc,B cells,0.0,0.0,0.0,56.768,0.0,0.0,6.25
+pbmc,sccdc,DC,0.0,0.0,0.0,,,0.0,0.0
+pbmc,sccdc,ILC,0.0,0.0,0.0,,,0.0,0.0
+pbmc,sccdc,Monocytes,0.0,0.0,0.0,78.503,0.0,0.0,10.0
+pbmc,sccdc,T cells,0.0,0.0,0.0,41.675,0.0,0.0,5.0
+pbmc,sccdc,pDC,0.0,0.0,0.0,,,0.0,0.0
+pbmc,soupx,B cells,37.61,0.406,37.232,98.979,44.651,0.674,100.0
+pbmc,soupx,DC,4.199,0.456,3.939,91.67,,0.058,100.0
+pbmc,soupx,ILC,8.738,0.532,8.206,94.327,,0.124,100.0
+pbmc,soupx,Monocytes,30.012,1.758,28.226,94.344,40.327,0.49,100.0
+pbmc,soupx,T cells,8.574,1.683,6.869,83.414,21.193,0.105,100.0
+pbmc,soupx,pDC,5.668,0.136,5.539,97.769,,0.082,100.0
+pfc,cellbender,Astrocytes,18.387,0.134,18.298,99.268,24.418,0.292,100.0
+pfc,cellbender,Endothelial cells,7.811,0.994,6.817,88.714,,0.103,100.0
+pfc,cellbender,Excitatory neurons,10.611,1.594,8.498,86.952,32.841,0.134,100.0
+pfc,cellbender,Inhibitory Interneurons,7.231,1.581,4.84,80.154,36.862,0.073,100.0
+pfc,cellbender,Microglia,31.159,0.136,30.999,99.566,,0.536,100.0
+pfc,cellbender,OPCs,13.382,0.398,12.927,97.381,48.148,0.201,100.0
+pfc,cellbender,Oligodendrocytes,24.832,0.132,24.692,99.43,33.653,0.412,100.0
+pfc,cellbender,VLMCs,10.844,0.0,10.815,100.0,,0.165,100.0
+pfc,cellclear,Astrocytes,67.1,30.534,36.046,67.931,56.136,1.019,80.0
+pfc,cellclear,Excitatory neurons,48.456,28.193,14.657,62.096,63.557,0.366,71.698
+pfc,cellclear,Inhibitory Interneurons,45.208,25.691,11.308,60.953,30.967,0.315,80.0
+pfc,cellclear,Microglia,75.082,43.567,32.694,63.503,,1.198,100.0
+pfc,cellclear,OPCs,75.978,49.394,24.8,60.78,90.918,1.02,100.0
+pfc,cellclear,Oligodendrocytes,71.715,29.911,42.155,72.217,67.131,1.226,100.0
+pfc,cellclear,VLMCs,0.0,0.0,0.0,,,0.0,0.0
+pfc,decontx,Astrocytes,37.947,1.02,36.889,97.003,44.866,0.673,100.0
+pfc,decontx,Excitatory neurons,15.216,7.577,7.63,67.729,42.759,0.123,100.0
+pfc,decontx,Inhibitory Interneurons,10.964,7.815,1.213,54.892,49.436,0.019,100.0
+pfc,decontx,Microglia,52.345,1.447,51.103,97.196,,1.052,100.0
+pfc,decontx,OPCs,19.823,2.933,15.903,89.32,74.414,0.261,100.0
+pfc,decontx,Oligodendrocytes,50.245,0.914,49.475,98.29,65.972,1.009,100.0
+pfc,decontx,VLMCs,24.695,46.228,-5.962,43.733,,-0.113,100.0
+pfc,scar,Astrocytes,43.488,20.357,24.58,69.729,36.84,0.527,100.0
+pfc,scar,Excitatory neurons,23.943,14.545,9.572,63.377,47.995,0.155,100.0
+pfc,scar,Inhibitory Interneurons,23.972,13.211,10.487,65.578,34.179,0.178,100.0
+pfc,scar,Microglia,28.615,7.024,18.54,75.336,,0.328,100.0
+pfc,scar,OPCs,24.578,5.395,21.595,81.556,63.086,0.386,100.0
+pfc,scar,Oligodendrocytes,13.095,18.994,-5.113,41.773,-49.637,-0.087,100.0
+pfc,scar,VLMCs,24.922,14.374,5.836,58.04,,0.245,100.0
+pfc,sccdc,Astrocytes,0.0,0.0,0.0,,0.0,0.0,0.0
+pfc,sccdc,Excitatory neurons,0.0,0.0,0.0,,0.0,0.0,0.0
+pfc,sccdc,Inhibitory Interneurons,0.0,0.0,0.0,,0.0,0.0,0.0
+pfc,sccdc,Microglia,0.0,0.0,0.0,,,0.0,0.0
+pfc,sccdc,OPCs,0.0,0.0,0.0,,0.0,0.0,0.0
+pfc,sccdc,Oligodendrocytes,0.0,0.0,0.0,,0.0,0.0,0.0
+pfc,sccdc,VLMCs,0.0,0.0,0.0,,,0.0,0.0
+pfc,soupx,Astrocytes,8.312,0.339,7.945,95.931,12.346,0.12,100.0
+pfc,soupx,Excitatory neurons,3.248,1.944,1.304,62.554,6.958,0.019,100.0
+pfc,soupx,Inhibitory Interneurons,3.052,1.283,1.756,70.198,13.12,0.026,100.0
+pfc,soupx,Microglia,7.956,0.077,7.866,98.938,,0.118,100.0
+pfc,soupx,OPCs,4.57,0.616,3.985,88.729,11.328,0.059,100.0
+pfc,soupx,Oligodendrocytes,11.085,0.262,10.818,97.58,16.771,0.166,100.0
+pfc,soupx,VLMCs,3.013,0.014,2.999,99.539,,0.044,100.0
+wbc,cellbender,B cells,17.258,0.0,17.238,100.0,,0.273,100.0
+wbc,cellbender,DC,4.48,0.0,3.865,100.0,,0.057,92.857
+wbc,cellbender,HSC/MPP,0.917,0.0,0.917,100.0,,0.013,71.429
+wbc,cellbender,ILC,5.928,0.071,3.872,99.612,5.928,0.057,100.0
+wbc,cellbender,Megakaryocytes/platelets,76.798,0.0,76.798,100.0,,2.106,100.0
+wbc,cellbender,Monocytes,11.43,2.508,6.244,75.386,13.39,0.096,100.0
+wbc,cellbender,Plasma cells,11.111,0.0,11.111,100.0,,0.169,100.0
+wbc,cellbender,T cells,14.422,0.753,10.279,95.038,29.147,0.159,100.0
+wbc,cellbender,pDC,13.574,0.023,13.485,99.907,,0.21,100.0
+wbc,decontx,B cells,15.186,16.931,2.415,54.661,50.659,0.04,100.0
+wbc,decontx,DC,9.947,41.033,-29.205,22.462,,-0.586,100.0
+wbc,decontx,HSC/MPP,6.458,0.0,4.505,100.0,,0.066,100.0
+wbc,decontx,ILC,12.148,7.888,7.679,70.053,12.45,0.128,100.0
+wbc,decontx,Megakaryocytes/platelets,44.688,0.0,44.688,100.0,,0.854,100.0
+wbc,decontx,Monocytes,9.857,1.986,8.681,83.071,10.993,0.133,100.0
+wbc,decontx,Plasma cells,26.3,4.762,19.661,85.939,,0.33,100.0
+wbc,decontx,T cells,12.861,2.106,8.582,86.208,31.765,0.133,100.0
+wbc,decontx,pDC,12.297,0.371,10.855,97.098,,0.168,100.0
+wbc,scar,B cells,26.862,26.372,8.024,59.267,40.057,0.148,100.0
+wbc,scar,DC,43.586,35.536,-0.236,49.941,,0.051,100.0
+wbc,scar,HSC/MPP,45.399,58.065,-1.657,49.582,,0.031,100.0
+wbc,scar,ILC,12.772,13.848,0.972,53.418,23.309,0.128,100.0
+wbc,scar,Megakaryocytes/platelets,60.507,43.893,2.437,50.995,,0.092,100.0
+wbc,scar,Monocytes,-11.2,10.334,-22.409,0.0,-34.388,-0.327,100.0
+wbc,scar,Plasma cells,97.917,100.0,-2.083,49.474,,-0.412,100.0
+wbc,scar,T cells,34.998,31.801,3.362,53.318,47.334,0.105,100.0
+wbc,scar,pDC,40.868,21.611,8.973,59.762,,0.393,100.0
+wbc,sccdc,B cells,0.0,0.0,0.0,,0.0,0.0,0.0
+wbc,sccdc,DC,0.0,0.0,0.0,,,0.0,0.0
+wbc,sccdc,HSC/MPP,0.0,0.0,0.0,,,0.0,0.0
+wbc,sccdc,ILC,0.0,0.0,0.0,,0.0,0.0,0.0
+wbc,sccdc,Megakaryocytes/platelets,0.0,0.0,0.0,,,0.0,0.0
+wbc,sccdc,Monocytes,0.0,0.0,0.0,,0.0,0.0,0.0
+wbc,sccdc,Plasma cells,0.0,0.0,0.0,,,0.0,0.0
+wbc,sccdc,T cells,0.0,0.0,0.0,48.625,0.0,0.0,2.857
+wbc,sccdc,pDC,0.0,0.0,0.0,,,0.0,0.0
+wbc,soupx,B cells,4.586,0.241,4.346,95.016,11.527,0.064,100.0
+wbc,soupx,DC,2.435,1.033,2.076,76.374,,0.03,100.0
+wbc,soupx,HSC/MPP,2.305,0.0,1.657,100.0,,0.024,100.0
+wbc,soupx,ILC,3.801,0.391,3.409,90.664,10.198,0.05,100.0
+wbc,soupx,Megakaryocytes/platelets,2.899,0.0,2.899,100.0,,0.042,100.0
+wbc,soupx,Monocytes,6.216,1.283,4.927,82.822,9.123,0.074,100.0
+wbc,soupx,Plasma cells,2.352,0.0,1.706,100.0,,0.025,100.0
+wbc,soupx,T cells,4.157,1.162,3.084,79.43,14.768,0.046,100.0
+wbc,soupx,pDC,3.512,0.084,3.47,97.978,,0.051,100.0

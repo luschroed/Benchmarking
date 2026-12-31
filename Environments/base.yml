@@ -175,4 +175,3 @@ dependencies:
       - tzdata==2025.2
       - tzlocal==5.3.1
       - umap-learn==0.5.7
-prefix: /home/luschroe/miniconda3

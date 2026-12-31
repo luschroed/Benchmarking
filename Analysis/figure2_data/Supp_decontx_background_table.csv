@@ -1,0 +1,25 @@
+﻿Tool,Ambient profile from,Dataset,Sensitivity (%),"Precision, extrapolated (%)",Total removed (%),"Intra-species ratio, human","Intra-species ratio, mouse",Expected ambient counts removed (%)
+DecontX,other cell clusters (no raw matrix),hgmm5k,56.6,100.0,0.58,0.01,0.01,24.5
+DecontX,other cell clusters (no raw matrix),hgmm6k,63.5,100.0,0.77,0.02,0.01,30.2
+DecontX,other cell clusters (no raw matrix),hgmm10k,46.5,100.0,0.63,0.10,0.23,27.2
+DecontX,other cell clusters (no raw matrix),hgmm12k,70.3,100.0,1.22,0.03,0.02,34.5
+DecontX,other cell clusters (no raw matrix),hgmm20k,57.0,100.0,1.01,0.07,0.42,37.4
+DecontX,other cell clusters (no raw matrix),mean ± s.d.,58.8 ± 8.8,100.0 ± 0.0,0.84 ± 0.27,0.04 ± 0.04,0.14 ± 0.19,30.8 ± 5.2
+DecontX,empty droplets (raw matrix; benchmark setting),hgmm5k,42.6,100.0,1.24,0.66,0.29,52.7
+DecontX,empty droplets (raw matrix; benchmark setting),hgmm6k,42.6,100.0,1.48,0.85,0.23,57.9
+DecontX,empty droplets (raw matrix; benchmark setting),hgmm10k,62.5,100.0,1.36,0.52,0.78,59.2
+DecontX,empty droplets (raw matrix; benchmark setting),hgmm12k,40.6,100.0,1.71,0.62,0.31,48.4
+DecontX,empty droplets (raw matrix; benchmark setting),hgmm20k,78.5,91.5,2.44,1.22,0.56,82.2
+DecontX,empty droplets (raw matrix; benchmark setting),mean ± s.d.,53.4 ± 16.7,98.3 ± 3.8,1.65 ± 0.48,0.77 ± 0.28,0.44 ± 0.23,60.1 ± 13.1
+SoupX,all cells (no raw matrix; benchmark setting),hgmm5k,88.1,86.6,2.58,1.16,1.76,94.9
+SoupX,all cells (no raw matrix; benchmark setting),hgmm6k,77.4,95.1,2.27,0.87,1.36,84.2
+SoupX,all cells (no raw matrix; benchmark setting),hgmm10k,54.3,100.0,1.28,0.54,0.67,55.6
+SoupX,all cells (no raw matrix; benchmark setting),hgmm12k,84.1,85.9,3.79,1.12,1.87,92.5
+SoupX,all cells (no raw matrix; benchmark setting),hgmm20k,54.6,100.0,1.50,0.47,0.73,55.1
+SoupX,all cells (no raw matrix; benchmark setting),mean ± s.d.,71.7 ± 16.2,93.5 ± 6.9,2.28 ± 1.00,0.84 ± 0.32,1.28 ± 0.56,76.5 ± 19.7
+SoupX,empty droplets (raw matrix),hgmm5k,87.7,83.3,2.67,1.22,1.96,94.8
+SoupX,empty droplets (raw matrix),hgmm6k,63.5,100.0,1.78,0.73,0.81,69.4
+SoupX,empty droplets (raw matrix),hgmm10k,63.0,100.0,1.48,0.62,0.81,64.2
+SoupX,empty droplets (raw matrix),hgmm12k,67.3,97.8,2.60,0.70,1.14,72.0
+SoupX,empty droplets (raw matrix),hgmm20k,60.1,100.0,1.70,0.57,0.79,62.4
+SoupX,empty droplets (raw matrix),mean ± s.d.,68.3 ± 11.1,96.2 ± 7.3,2.04 ± 0.55,0.77 ± 0.26,1.10 ± 0.50,72.6 ± 13.0

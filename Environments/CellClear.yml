@@ -188,4 +188,3 @@ dependencies:
       - statsmodels==0.14.1
       - stdlib-list==0.11.1
       - texttable==1.7.0
-prefix: /home/luschroe/miniconda3/envs/cellclear

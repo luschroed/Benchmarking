@@ -1,0 +1,11 @@
+dataset,start,runtime_min,return_code,completed,peak_ram_gb,gpu_peak_memory_gb,seconds_per_epoch_first,gpu
+hgmm1k,2026-12-17T16:44:37,20.8,0,True,5.49,6.38,5.8,"AMD Radeon RX 7800 XT (16 GB, ROCm 7.2.1)"
+hgmm6k,2026-12-17T17:05:26,59.2,0,True,15.85,10.80,13.6,"AMD Radeon RX 7800 XT (16 GB, ROCm 7.2.1)"
+hgmm5k,2026-12-17T18:04:41,62.2,0,True,12.47,13.91,15.9,"AMD Radeon RX 7800 XT (16 GB, ROCm 7.2.1)"
+hgmm20k,2026-12-17T19:06:52,136.8,0,True,43.99,9.81,29.1,"AMD Radeon RX 7800 XT (16 GB, ROCm 7.2.1)"
+hgmm12k,2026-12-17T21:23:43,93.6,0,True,32.37,10.43,19.3,"AMD Radeon RX 7800 XT (16 GB, ROCm 7.2.1)"
+hgmm10k,2026-12-17T22:57:18,121.6,0,True,39.94,9.83,25.2,"AMD Radeon RX 7800 XT (16 GB, ROCm 7.2.1)"
+wbc,2026-12-18T00:58:53,241.6,0,True,59.29,6.62,50.7,"AMD Radeon RX 7800 XT (16 GB, ROCm 7.2.1)"
+pbmc,2026-12-18T05:00:30,338.9,0,True,58.73,8.66,76.4,"AMD Radeon RX 7800 XT (16 GB, ROCm 7.2.1)"
+bd_pbmc,2026-12-18T10:39:23,663.3,0,True,54.34,10.69,174.0,"AMD Radeon RX 7800 XT (16 GB, ROCm 7.2.1)"
+pfc,2026-12-18T21:42:41,566.5,1,False,56.33,4.25,156.9,"AMD Radeon RX 7800 XT (16 GB, ROCm 7.2.1)"

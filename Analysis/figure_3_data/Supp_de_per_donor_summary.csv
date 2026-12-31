@@ -1,0 +1,28 @@
+dataset,cell_type,tool,n_ref,n_test,genes_tested,de_genes,kept_pct,lost,gained,unsupported,unsupported_pct,sign_flips,rho_logFC,foreign_de,foreign_de_pct,foreign_left_ref,foreign_left_test
+pfc,Excitatory neurons,uncorrected,7,7,18945,2409,100.0,0,0,0,0.0,0,1.0,399,16.563,100.0,100.0
+pfc,Excitatory neurons,cellbender,7,7,18747,2252,87.754,295,138,1,0.044,0,0.997,380,16.874,89.167,91.494
+pfc,Excitatory neurons,cellbender per donor,7,7,18818,2295,92.611,178,64,2,0.087,0,0.995,359,15.643,93.629,94.118
+pfc,Excitatory neurons,soupx,7,7,18887,2435,98.713,31,57,0,0.0,0,1.0,401,16.468,97.135,96.798
+pfc,Excitatory neurons,soupx per donor,7,7,18561,2406,89.373,256,253,11,0.457,0,0.987,424,17.623,84.551,75.129
+pfc,Excitatory neurons,decontx,7,7,18376,2756,87.505,301,648,6,0.218,0,0.994,339,12.3,71.346,75.43
+pfc,Excitatory neurons,decontx per donor,7,7,18460,1842,70.984,699,132,10,0.543,0,0.953,253,13.735,76.907,68.405
+pfc,Excitatory neurons,scar,7,7,11526,2414,55.044,1083,1088,128,5.302,6,0.913,394,16.321,52.298,39.345
+pfc,Excitatory neurons,scar per donor,7,7,10171,849,25.612,1792,232,33,3.887,0,0.881,139,16.372,42.821,35.405
+pfc,Astrocytes,uncorrected,7,7,12438,617,100.0,0,0,0,0.0,0,1.0,127,20.583,100.0,100.0
+pfc,Astrocytes,cellbender,7,7,11026,909,69.368,189,481,26,2.86,0,0.951,170,18.702,53.118,44.763
+pfc,Astrocytes,cellbender per donor,7,7,11691,597,55.592,274,254,19,3.183,0,0.914,173,28.978,67.903,45.139
+pfc,Astrocytes,soupx,7,7,12386,597,95.138,30,10,0,0.0,0,1.0,113,18.928,96.671,96.311
+pfc,Astrocytes,soupx per donor,7,7,12078,687,87.52,77,147,1,0.146,0,0.986,140,20.378,76.303,66.653
+pfc,Astrocytes,decontx,7,7,11716,983,80.065,123,489,31,3.154,0,0.97,195,19.837,67.804,43.049
+pfc,Astrocytes,decontx per donor,7,7,11815,372,51.702,298,53,2,0.538,0,0.935,53,14.247,66.607,52.183
+pfc,Astrocytes,scar,7,7,9870,780,27.066,450,613,210,26.923,7,0.559,310,39.744,57.626,30.106
+pfc,Astrocytes,scar per donor,7,7,8275,304,25.608,459,146,8,2.632,0,0.781,88,28.947,40.15,30.44
+pfc,Microglia,uncorrected,6,7,8414,340,100.0,0,0,0,0.0,0,1.0,43,12.647,100.0,100.0
+pfc,Microglia,cellbender,6,7,5762,607,33.824,225,492,83,13.674,0,0.918,38,6.26,62.182,35.917
+pfc,Microglia,cellbender per donor,6,7,5902,378,32.353,230,268,15,3.968,0,0.895,32,8.466,64.974,38.114
+pfc,Microglia,soupx,6,7,8383,298,87.059,44,2,0,0.0,0,0.999,38,12.752,97.948,97.531
+pfc,Microglia,soupx per donor,6,7,8009,429,84.412,53,142,0,0.0,0,0.993,50,11.655,85.886,77.574
+pfc,Microglia,decontx,6,7,6281,335,32.941,228,223,15,4.478,0,0.965,47,14.03,71.249,79.609
+pfc,Microglia,decontx per donor,6,7,7783,133,23.824,259,52,2,1.504,0,0.964,5,3.759,74.979,54.896
+pfc,Microglia,scar,6,7,7198,579,19.706,273,512,322,55.613,16,0.33,84,14.508,87.524,34.629
+pfc,Microglia,scar per donor,6,7,5773,174,18.824,276,110,0,0.0,0,0.877,21,12.069,43.101,28.316

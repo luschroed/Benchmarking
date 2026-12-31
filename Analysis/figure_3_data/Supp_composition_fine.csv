@@ -1,0 +1,936 @@
+dataset,tool,cell_type,n_unc,n_tool,n_shared,log2fc
+pbmc,cellbender,Megakaryocyte precursor,34,34,38560,0.0
+pbmc,cellbender,DC1,13,13,38560,0.0
+pbmc,cellbender,Cycling NK cells,1,2,38560,0.5849625007211562
+pbmc,cellbender,CRTAM+ gamma-delta T cells,30,33,38560,0.13326653086346407
+pbmc,cellbender,Megakaryocyte-erythroid-mast cell progenitor,2,2,38560,0.0
+pbmc,cellbender,Monocytes,2,1,38560,-0.5849625007211563
+pbmc,cellbender,NK cells,49,61,38560,0.3103401206121505
+pbmc,cellbender,ILC3,32,31,38560,-0.044394119358453395
+pbmc,cellbender,Tem/Trm cytotoxic T cells,1646,1773,38560,0.10716545457470894
+pbmc,cellbender,Type 1 helper T cells,3,3,38560,0.0
+pbmc,cellbender,HSC/MPP,40,40,38560,0.0
+pbmc,cellbender,Plasma cells,2,2,38560,0.0
+pbmc,cellbender,B cells,0,1,38560,1.0
+pbmc,cellbender,Tem/Temra cytotoxic T cells,3368,3554,38560,0.07752913138502042
+pbmc,cellbender,Type 17 helper T cells,2,2,38560,0.0
+pbmc,cellbender,MEMP,1,1,38560,0.0
+pbmc,cellbender,Mono-mac,2,1,38560,-0.5849625007211563
+pbmc,cellbender,Transitional B cells,5,1,38560,-1.5849625007211563
+pbmc,cellbender,pDC,230,229,38560,-0.006258990471682273
+pbmc,cellbender,Cycling T cells,1,0,38560,-1.0
+pbmc,cellbender,Tem/Effector helper T cells,1459,1687,38560,0.20934653493980546
+pbmc,cellbender,CMP,2,2,38560,0.0
+pbmc,cellbender,ILC2,2,1,38560,-0.5849625007211563
+pbmc,cellbender,Tcm/Naive cytotoxic T cells,1289,1332,38560,0.04730571477835682
+pbmc,cellbender,Age-associated B cells,42,36,38560,-0.2168113890731482
+pbmc,cellbender,Treg(diff),2,1,38560,-0.5849625007211563
+pbmc,cellbender,Regulatory T cells,662,660,38560,-0.004358598604896054
+pbmc,cellbender,CD16- NK cells,262,267,38560,0.027170201165470156
+pbmc,cellbender,Memory B cells,1460,1552,38560,0.08810165158380272
+pbmc,cellbender,Mast cells,10,10,38560,0.0
+pbmc,cellbender,Non-classical monocytes,1650,1651,38560,0.0008735665061872033
+pbmc,cellbender,Follicular B cells,1,0,38560,-1.0
+pbmc,cellbender,pDC precursor,1,0,38560,-1.0
+pbmc,cellbender,ILC,1,1,38560,0.0
+pbmc,cellbender,Naive B cells,2529,2549,38560,0.011359862164547744
+pbmc,cellbender,CD16+ NK cells,3167,3280,38560,0.05056325843881007
+pbmc,cellbender,MAIT cells,330,324,38560,-0.026391498891400782
+pbmc,cellbender,Early lymphoid/T lymphoid,1,1,38560,0.0
+pbmc,cellbender,Classical monocytes,9362,9395,38560,0.00507585537183041
+pbmc,cellbender,ETP,5,5,38560,0.0
+pbmc,cellbender,DC2,257,258,38560,0.005581032263299779
+pbmc,cellbender,Trm cytotoxic T cells,1,1,38560,0.0
+pbmc,cellbender,Tcm/Naive helper T cells,7064,7488,38560,0.08408352910511302
+pbmc,cellbender,Follicular helper T cells,15,12,38560,-0.2995602818589078
+pbmc,soupx,Megakaryocyte precursor,34,35,38720,0.04064198449734577
+pbmc,soupx,DC1,13,13,38720,0.0
+pbmc,soupx,Cycling NK cells,1,1,38720,0.0
+pbmc,soupx,CRTAM+ gamma-delta T cells,30,33,38720,0.13326653086346407
+pbmc,soupx,Megakaryocyte-erythroid-mast cell progenitor,2,2,38720,0.0
+pbmc,soupx,Monocytes,2,2,38720,0.0
+pbmc,soupx,Alveolar macrophages,0,1,38720,1.0
+pbmc,soupx,NK cells,49,59,38720,0.2630344058337938
+pbmc,soupx,ILC3,32,31,38720,-0.044394119358453395
+pbmc,soupx,Tem/Trm cytotoxic T cells,1653,1679,38720,0.022501998494847946
+pbmc,soupx,Type 1 helper T cells,3,2,38720,-0.4150374992788438
+pbmc,soupx,HSC/MPP,40,40,38720,0.0
+pbmc,soupx,Plasma cells,2,2,38720,0.0
+pbmc,soupx,Tem/Temra cytotoxic T cells,3379,3399,38720,0.008511499855517479
+pbmc,soupx,Type 17 helper T cells,2,2,38720,0.0
+pbmc,soupx,MEMP,1,1,38720,0.0
+pbmc,soupx,Mono-mac,2,1,38720,-0.5849625007211563
+pbmc,soupx,Transitional B cells,5,3,38720,-0.5849625007211563
+pbmc,soupx,CD8a/b(entry),1,1,38720,0.0
+pbmc,soupx,pDC,231,230,38720,-0.006231953711514548
+pbmc,soupx,Cycling T cells,1,0,38720,-1.0
+pbmc,soupx,Tem/Effector helper T cells,1459,1602,38720,0.1348060563871685
+pbmc,soupx,CMP,2,2,38720,0.0
+pbmc,soupx,ILC2,2,2,38720,0.0
+pbmc,soupx,Tcm/Naive cytotoxic T cells,1289,1312,38720,0.025495850582270538
+pbmc,soupx,Age-associated B cells,42,42,38720,0.0
+pbmc,soupx,Treg(diff),2,2,38720,0.0
+pbmc,soupx,Regulatory T cells,663,670,38720,0.015129524853258646
+pbmc,soupx,CD16- NK cells,264,262,38720,-0.010929560158259174
+pbmc,soupx,Memory B cells,1464,1510,38720,0.04460299585521885
+pbmc,soupx,Mast cells,10,9,38720,-0.13750352374993496
+pbmc,soupx,Non-classical monocytes,1653,1664,38720,0.009562942787349715
+pbmc,soupx,Follicular B cells,1,0,38720,-1.0
+pbmc,soupx,pDC precursor,1,0,38720,-1.0
+pbmc,soupx,ILC,1,1,38720,0.0
+pbmc,soupx,Naive B cells,2536,2555,38720,0.010764316883055295
+pbmc,soupx,CD16+ NK cells,3184,3249,38720,0.02914634565951651
+pbmc,soupx,MAIT cells,330,327,38720,-0.013135402189134057
+pbmc,soupx,Early lymphoid/T lymphoid,1,1,38720,0.0
+pbmc,soupx,Classical monocytes,9378,9397,38720,0.0029196586390031133
+pbmc,soupx,ETP,5,5,38720,0.0
+pbmc,soupx,DC2,257,263,38720,0.033166863935199374
+pbmc,soupx,Trm cytotoxic T cells,1,1,38720,0.0
+pbmc,soupx,Tcm/Naive helper T cells,7076,7302,38720,0.04535131127408013
+pbmc,soupx,Follicular helper T cells,15,17,38720,0.16992500144231237
+pbmc,decontx,Megakaryocyte precursor,34,34,38720,0.0
+pbmc,decontx,DC1,13,12,38720,-0.1069152039165119
+pbmc,decontx,Cycling NK cells,1,2,38720,0.5849625007211562
+pbmc,decontx,CRTAM+ gamma-delta T cells,30,27,38720,-0.14684138832927113
+pbmc,decontx,Megakaryocyte-erythroid-mast cell progenitor,2,2,38720,0.0
+pbmc,decontx,Monocytes,2,2,38720,0.0
+pbmc,decontx,NK cells,49,83,38720,0.7484612330040356
+pbmc,decontx,ILC3,32,27,38720,-0.2370391973008493
+pbmc,decontx,Tem/Trm cytotoxic T cells,1653,1651,38720,-0.0017455477518292537
+pbmc,decontx,Type 1 helper T cells,3,3,38720,0.0
+pbmc,decontx,HSC/MPP,40,39,38720,-0.035623909730721375
+pbmc,decontx,Plasma cells,2,1,38720,-0.5849625007211563
+pbmc,decontx,Tem/Temra cytotoxic T cells,3379,3463,38720,0.035415683557178355
+pbmc,decontx,Type 17 helper T cells,2,1,38720,-0.5849625007211563
+pbmc,decontx,MEMP,1,1,38720,0.0
+pbmc,decontx,Mono-mac,2,0,38720,-1.5849625007211563
+pbmc,decontx,Transitional B cells,5,4,38720,-0.2630344058337938
+pbmc,decontx,CD8a/b(entry),1,0,38720,-1.0
+pbmc,decontx,pDC,231,229,38720,-0.012490944183196845
+pbmc,decontx,Cycling T cells,1,0,38720,-1.0
+pbmc,decontx,Tem/Effector helper T cells,1459,1584,38720,0.11851447125939003
+pbmc,decontx,CMP,2,2,38720,0.0
+pbmc,decontx,ILC2,2,1,38720,-0.5849625007211563
+pbmc,decontx,Tcm/Naive cytotoxic T cells,1289,1278,38720,-0.012354801428979469
+pbmc,decontx,Age-associated B cells,42,41,38720,-0.03394733192333771
+pbmc,decontx,Treg(diff),2,2,38720,0.0
+pbmc,decontx,Regulatory T cells,663,660,38720,-0.006532969839232997
+pbmc,decontx,CD16- NK cells,264,269,38720,0.02696704760026936
+pbmc,decontx,Memory B cells,1464,1505,38720,0.03982110536231785
+pbmc,decontx,Mast cells,10,9,38720,-0.13750352374993496
+pbmc,decontx,Non-classical monocytes,1653,1648,38720,-0.004367835733807582
+pbmc,decontx,Follicular B cells,1,0,38720,-1.0
+pbmc,decontx,pDC precursor,1,0,38720,-1.0
+pbmc,decontx,ILC,1,1,38720,0.0
+pbmc,decontx,Naive B cells,2536,2574,38720,0.021448912894004014
+pbmc,decontx,CD16+ NK cells,3184,3267,38720,0.03711461100202067
+pbmc,decontx,MAIT cells,330,323,38720,-0.03083740392259304
+pbmc,decontx,Early lymphoid/T lymphoid,1,1,38720,0.0
+pbmc,decontx,Classical monocytes,9378,9534,38720,0.02379882943800596
+pbmc,decontx,ETP,5,5,38720,0.0
+pbmc,decontx,DC2,257,245,38720,-0.0687127500840142
+pbmc,decontx,Trm cytotoxic T cells,1,2,38720,0.5849625007211562
+pbmc,decontx,Tcm/Naive helper T cells,7076,7322,38720,0.04929687654169144
+pbmc,decontx,Myelocytes,0,29,38720,4.906890595608519
+pbmc,decontx,Follicular helper T cells,15,13,38720,-0.19264507794239588
+pbmc,sccdc,Megakaryocyte precursor,34,33,38720,-0.04182017569462706
+pbmc,sccdc,DC1,13,13,38720,0.0
+pbmc,sccdc,Late erythroid,0,2,38720,1.584962500721156
+pbmc,sccdc,Cycling NK cells,1,1,38720,0.0
+pbmc,sccdc,CRTAM+ gamma-delta T cells,30,36,38720,0.25525705524207465
+pbmc,sccdc,Megakaryocyte-erythroid-mast cell progenitor,2,2,38720,0.0
+pbmc,sccdc,Monocytes,2,66,38720,4.481126689736616
+pbmc,sccdc,Alveolar macrophages,0,1,38720,1.0
+pbmc,sccdc,NK cells,49,165,38720,1.7311832415722
+pbmc,sccdc,ILC3,32,22,38720,-0.5208321633014404
+pbmc,sccdc,Tem/Trm cytotoxic T cells,1653,1147,38720,-0.5268365924955868
+pbmc,sccdc,Type 1 helper T cells,3,0,38720,-2.0
+pbmc,sccdc,HSC/MPP,40,42,38720,0.06871275008401431
+pbmc,sccdc,Plasma cells,2,7,38720,1.4150374992788437
+pbmc,sccdc,Tem/Temra cytotoxic T cells,3379,3640,38720,0.10731149427496835
+pbmc,sccdc,Type 17 helper T cells,2,1,38720,-0.5849625007211563
+pbmc,sccdc,MEMP,1,1,38720,0.0
+pbmc,sccdc,Mono-mac,2,2,38720,0.0
+pbmc,sccdc,Transitional B cells,5,0,38720,-2.584962500721156
+pbmc,sccdc,CD8a/b(entry),1,0,38720,-1.0
+pbmc,sccdc,pDC,231,229,38720,-0.012490944183196845
+pbmc,sccdc,Cycling T cells,1,0,38720,-1.0
+pbmc,sccdc,Tem/Effector helper T cells,1459,2163,38720,0.5677321300594357
+pbmc,sccdc,CMP,2,2,38720,0.0
+pbmc,sccdc,ILC2,2,0,38720,-1.5849625007211563
+pbmc,sccdc,Tcm/Naive cytotoxic T cells,1289,1042,38720,-0.3066319077908507
+pbmc,sccdc,Age-associated B cells,42,31,38720,-0.42626475470209796
+pbmc,sccdc,Treg(diff),2,0,38720,-1.5849625007211563
+pbmc,sccdc,Regulatory T cells,663,826,38720,0.3167040878243499
+pbmc,sccdc,CD16- NK cells,264,194,38720,-0.44251823570095095
+pbmc,sccdc,Memory B cells,1464,1291,38720,-0.18129459461568526
+pbmc,sccdc,Mast cells,10,8,38720,-0.2895066171949848
+pbmc,sccdc,Non-classical monocytes,1653,1633,38720,-0.017551251025591328
+pbmc,sccdc,Follicular B cells,1,0,38720,-1.0
+pbmc,sccdc,pDC precursor,1,0,38720,-1.0
+pbmc,sccdc,ILC,1,0,38720,-1.0
+pbmc,sccdc,Naive B cells,2536,2801,38720,0.1433334363668788
+pbmc,sccdc,CD16+ NK cells,3184,2919,38720,-0.12532500337628313
+pbmc,sccdc,MAIT cells,330,315,38720,-0.0669066586301147
+pbmc,sccdc,Early lymphoid/T lymphoid,1,1,38720,0.0
+pbmc,sccdc,Classical monocytes,9378,9120,38720,-0.040242103136373844
+pbmc,sccdc,ETP,5,5,38720,0.0
+pbmc,sccdc,DC2,257,247,38720,-0.05703094503637885
+pbmc,sccdc,Trm cytotoxic T cells,1,2,38720,0.5849625007211562
+pbmc,sccdc,Tcm/Naive helper T cells,7076,6125,38720,-0.20819255236166104
+pbmc,sccdc,Follicular helper T cells,15,10,38720,-0.5405683813627028
+pbmc,scar,Megakaryocyte precursor,34,26,38720,-0.37439551478149785
+pbmc,scar,DC1,13,13,38720,0.0
+pbmc,scar,CD16- NK cells,264,300,38720,0.18377112730914047
+pbmc,scar,Memory B cells,1464,1455,38720,-0.00889030911091399
+pbmc,scar,CRTAM+ gamma-delta T cells,30,19,38720,-0.632268215499513
+pbmc,scar,Mast cells,10,0,38720,-3.4594316186372973
+pbmc,scar,Cycling NK cells,1,0,38720,-1.0
+pbmc,scar,Megakaryocyte-erythroid-mast cell progenitor,2,0,38720,-1.5849625007211563
+pbmc,scar,Monocytes,2,0,38720,-1.5849625007211563
+pbmc,scar,NK cells,49,145,38720,1.5459683691052926
+pbmc,scar,Follicular helper T cells,15,0,38720,-4.0
+pbmc,scar,ILC3,32,5,38720,-2.4594316186372973
+pbmc,scar,Tem/Trm cytotoxic T cells,1653,1832,38720,0.14824755136861115
+pbmc,scar,Type 1 helper T cells,3,1,38720,-1.0
+pbmc,scar,HSC/MPP,40,50,38720,0.3148733373534119
+pbmc,scar,Plasma cells,2,0,38720,-1.5849625007211563
+pbmc,scar,Tem/Temra cytotoxic T cells,3379,3717,38720,0.13750352374993502
+pbmc,scar,Non-classical monocytes,1653,1782,38720,0.10834746845372027
+pbmc,scar,Type 17 helper T cells,2,0,38720,-1.5849625007211563
+pbmc,scar,Follicular B cells,1,0,38720,-1.0
+pbmc,scar,pDC precursor,1,0,38720,-1.0
+pbmc,scar,ILC,1,0,38720,-1.0
+pbmc,scar,MEMP,1,0,38720,-1.0
+pbmc,scar,Naive B cells,2536,2723,38720,0.10260318394813206
+pbmc,scar,CD16+ NK cells,3184,3297,38720,0.05029802629380441
+pbmc,scar,MAIT cells,330,324,38720,-0.026391498891400782
+pbmc,scar,Transitional B cells,5,0,38720,-2.584962500721156
+pbmc,scar,Mono-mac,2,0,38720,-1.5849625007211563
+pbmc,scar,Early lymphoid/T lymphoid,1,0,38720,-1.0
+pbmc,scar,CD8a/b(entry),1,0,38720,-1.0
+pbmc,scar,pDC,231,231,38720,0.0
+pbmc,scar,Cycling T cells,1,0,38720,-1.0
+pbmc,scar,Classical monocytes,9378,9316,38720,-0.009568615792616664
+pbmc,scar,ETP,5,0,38720,-2.584962500721156
+pbmc,scar,Tem/Effector helper T cells,1459,2305,38720,0.6594241438843923
+pbmc,scar,CMP,2,0,38720,-1.5849625007211563
+pbmc,scar,ILC2,2,0,38720,-1.5849625007211563
+pbmc,scar,Tcm/Naive cytotoxic T cells,1289,1370,38720,0.08785750546860939
+pbmc,scar,DC2,257,328,38720,0.3507165183119874
+pbmc,scar,Trm cytotoxic T cells,1,0,38720,-1.0
+pbmc,scar,Age-associated B cells,42,9,38720,-2.1043366598147357
+pbmc,scar,Tcm/Naive helper T cells,7076,7285,38720,0.041989075782163245
+pbmc,scar,Treg(diff),2,0,38720,-1.5849625007211563
+pbmc,scar,Regulatory T cells,663,697,38720,0.07204379486272744
+pbmc,cellclear,Megakaryocyte precursor,33,33,38491,0.0
+pbmc,cellclear,DC1,10,10,38491,0.0
+pbmc,cellclear,Tem/Effector helper T cells PD1+,0,2,38491,1.584962500721156
+pbmc,cellclear,Cycling NK cells,1,1,38491,0.0
+pbmc,cellclear,CRTAM+ gamma-delta T cells,30,56,38491,0.8786937037778664
+pbmc,cellclear,Megakaryocyte-erythroid-mast cell progenitor,2,2,38491,0.0
+pbmc,cellclear,Monocytes,2,7,38491,1.4150374992788437
+pbmc,cellclear,Alveolar macrophages,0,1,38491,1.0
+pbmc,cellclear,Double-negative thymocytes,0,13,38491,3.807354922057604
+pbmc,cellclear,NK cells,49,37,38491,-0.3959286763311392
+pbmc,cellclear,ILC3,31,27,38491,-0.19264507794239588
+pbmc,cellclear,Tem/Trm cytotoxic T cells,1645,1819,38491,0.14497411466443283
+pbmc,cellclear,Type 1 helper T cells,3,57,38491,3.8579809951275723
+pbmc,cellclear,HSC/MPP,38,38,38491,0.0
+pbmc,cellclear,Plasma cells,2,2,38491,0.0
+pbmc,cellclear,Tem/Temra cytotoxic T cells,3358,3404,38491,0.019623002664935055
+pbmc,cellclear,Type 17 helper T cells,2,8,38491,1.584962500721156
+pbmc,cellclear,MEMP,1,1,38491,0.0
+pbmc,cellclear,Mono-mac,2,5,38491,1.0
+pbmc,cellclear,Transitional B cells,5,0,38491,-2.584962500721156
+pbmc,cellclear,pDC,230,229,38491,-0.006258990471682273
+pbmc,cellclear,Cycling T cells,1,1,38491,0.0
+pbmc,cellclear,Tem/Effector helper T cells,1458,1287,38491,-0.17984728980327383
+pbmc,cellclear,CMP,2,2,38491,0.0
+pbmc,cellclear,ILC2,2,1,38491,-0.5849625007211563
+pbmc,cellclear,Tcm/Naive cytotoxic T cells,1285,1209,38491,-0.08788359516599044
+pbmc,cellclear,Age-associated B cells,42,36,38491,-0.2168113890731482
+pbmc,cellclear,Treg(diff),2,2,38491,0.0
+pbmc,cellclear,Regulatory T cells,661,649,38491,-0.026391498891400782
+pbmc,cellclear,CD16- NK cells,262,260,38491,-0.0110129927224178
+pbmc,cellclear,Memory B cells,1461,1103,38491,-0.4052031391742683
+pbmc,cellclear,Mast cells,10,10,38491,0.0
+pbmc,cellclear,Non-classical monocytes,1641,1595,38491,-0.04099347555545906
+pbmc,cellclear,Follicular B cells,1,0,38491,-1.0
+pbmc,cellclear,pDC precursor,1,0,38491,-1.0
+pbmc,cellclear,ILC,1,0,38491,-1.0
+pbmc,cellclear,Naive B cells,2533,3011,38491,0.24930524553111882
+pbmc,cellclear,CD16+ NK cells,3167,3525,38491,0.15446013924057214
+pbmc,cellclear,MAIT cells,329,314,38491,-0.06711419585853691
+pbmc,cellclear,Early lymphoid/T lymphoid,1,1,38491,0.0
+pbmc,cellclear,Classical monocytes,9324,9421,38491,0.014929606637958587
+pbmc,cellclear,ETP,5,5,38491,0.0
+pbmc,cellclear,DC2,252,244,38491,-0.04635563569173962
+pbmc,cellclear,Trm cytotoxic T cells,1,0,38491,-1.0
+pbmc,cellclear,Tcm/Naive helper T cells,7060,6230,38491,-0.1804087998613884
+pbmc,cellclear,Follicular helper T cells,15,38,38491,1.2854022188622483
+bd_pbmc,cellbender,DC1,104,106,272439,0.027221468735024214
+bd_pbmc,cellbender,CD8a/a,1,0,272439,-1.0
+bd_pbmc,cellbender,CRTAM+ gamma-delta T cells,11,8,272439,-0.4150374992788438
+bd_pbmc,cellbender,Monocytes,251,223,272439,-0.16992500144231243
+bd_pbmc,cellbender,Alveolar macrophages,7,9,272439,0.32192809488736235
+bd_pbmc,cellbender,Monocyte precursor,3,3,272439,0.0
+bd_pbmc,cellbender,NK cells,3033,4151,272439,0.4525853581108474
+bd_pbmc,cellbender,ILC3,2,2,272439,0.0
+bd_pbmc,cellbender,Tem/Trm cytotoxic T cells,4182,4387,272439,0.06902552775915775
+bd_pbmc,cellbender,Type 1 helper T cells,5,7,272439,0.41503749927884376
+bd_pbmc,cellbender,HSC/MPP,2,2,272439,0.0
+bd_pbmc,cellbender,Intestinal macrophages,1,1,272439,0.0
+bd_pbmc,cellbender,Plasma cells,123,130,272439,0.079226691150575
+bd_pbmc,cellbender,B cells,19,32,272439,0.722466024471091
+bd_pbmc,cellbender,T(agonist),11,4,272439,-1.2630344058337937
+bd_pbmc,cellbender,DC,2,2,272439,0.0
+bd_pbmc,cellbender,Tem/Temra cytotoxic T cells,9338,10756,272439,0.2039358007748005
+bd_pbmc,cellbender,Type 17 helper T cells,13,12,272439,-0.1069152039165119
+bd_pbmc,cellbender,NKT cells,6,7,272439,0.19264507794239583
+bd_pbmc,cellbender,Epithelial cells,0,1,272439,1.0
+bd_pbmc,cellbender,Pro-B cells,1,1,272439,0.0
+bd_pbmc,cellbender,Early erythroid,1,1,272439,0.0
+bd_pbmc,cellbender,Mono-mac,5,4,272439,-0.2630344058337938
+bd_pbmc,cellbender,DC precursor,1,1,272439,0.0
+bd_pbmc,cellbender,Transitional B cells,19,15,272439,-0.3219280948873623
+bd_pbmc,cellbender,CD8a/b(entry),4,3,272439,-0.3219280948873623
+bd_pbmc,cellbender,pDC,424,442,272439,0.05984385752995405
+bd_pbmc,cellbender,Cycling T cells,1,3,272439,1.0
+bd_pbmc,cellbender,Tem/Effector helper T cells,246,360,272439,0.5474877953024933
+bd_pbmc,cellbender,DC3,3,3,272439,0.0
+bd_pbmc,cellbender,Kupffer cells,0,1,272439,1.0
+bd_pbmc,cellbender,Tcm/Naive cytotoxic T cells,672,893,272439,0.4096683265730006
+bd_pbmc,cellbender,Age-associated B cells,120,102,272439,-0.23236271009137605
+bd_pbmc,cellbender,Treg(diff),40,41,272439,0.034765418160676624
+bd_pbmc,cellbender,Regulatory T cells,589,622,272439,0.07851720877479812
+bd_pbmc,cellbender,gamma-delta T cells,1,2,272439,0.5849625007211562
+bd_pbmc,cellbender,CD16- NK cells,47,39,272439,-0.2630344058337938
+bd_pbmc,cellbender,Memory B cells,6527,7901,272439,0.27557678900617494
+bd_pbmc,cellbender,Erythrophagocytic macrophages,25,32,272439,0.3439544012173612
+bd_pbmc,cellbender,Double-positive thymocytes,9,10,272439,0.13750352374993502
+bd_pbmc,cellbender,Mast cells,5,5,272439,0.0
+bd_pbmc,cellbender,Megakaryocytes/platelets,60,77,272439,0.3546648812993622
+bd_pbmc,cellbender,Non-classical monocytes,7933,8463,272439,0.09329122996874527
+bd_pbmc,cellbender,Naive B cells,14683,16829,272439,0.19679015711776413
+bd_pbmc,cellbender,CD16+ NK cells,7408,7659,272439,0.04806555844469553
+bd_pbmc,cellbender,MAIT cells,214,240,272439,0.16469648664050143
+bd_pbmc,cellbender,Early lymphoid/T lymphoid,1,1,272439,0.0
+bd_pbmc,cellbender,Classical monocytes,62079,64609,272439,0.05762891751625052
+bd_pbmc,cellbender,Proliferative germinal center B cells,2,0,272439,-1.5849625007211563
+bd_pbmc,cellbender,DC2,926,971,272439,0.06838697498025013
+bd_pbmc,cellbender,Trm cytotoxic T cells,43,61,272439,0.49476469174957804
+bd_pbmc,cellbender,Transitional NK,2,2,272439,0.0
+bd_pbmc,cellbender,Macrophages,486,419,272439,-0.2135324444162195
+bd_pbmc,cellbender,Plasmablasts,5,5,272439,0.0
+bd_pbmc,cellbender,Tcm/Naive helper T cells,15405,23405,272439,0.6033860737685425
+bd_pbmc,cellbender,Myelocytes,185,286,272439,0.6257481155676564
+bd_pbmc,cellbender,Follicular helper T cells,13,4,272439,-1.4854268271702418
+bd_pbmc,soupx,DC1,104,113,282809,0.11864449649861893
+bd_pbmc,soupx,CD8a/a,1,1,282809,0.0
+bd_pbmc,soupx,CRTAM+ gamma-delta T cells,11,13,282809,0.22239242133644802
+bd_pbmc,soupx,Monocytes,251,196,282809,-0.3552281040435402
+bd_pbmc,soupx,Alveolar macrophages,8,7,282809,-0.16992500144231243
+bd_pbmc,soupx,Monocyte precursor,3,3,282809,0.0
+bd_pbmc,soupx,NK cells,3322,3944,282809,0.24753900720878935
+bd_pbmc,soupx,ILC3,2,1,282809,-0.5849625007211563
+bd_pbmc,soupx,Tem/Trm cytotoxic T cells,4387,4318,282809,-0.02286620919617089
+bd_pbmc,soupx,Type 1 helper T cells,5,12,282809,1.1154772174199359
+bd_pbmc,soupx,HSC/MPP,2,3,282809,0.41503749927884376
+bd_pbmc,soupx,Intestinal macrophages,1,1,282809,0.0
+bd_pbmc,soupx,Plasma cells,127,126,282809,-0.011315313227834146
+bd_pbmc,soupx,B cells,20,31,282809,0.6076825772212396
+bd_pbmc,soupx,T(agonist),11,14,282809,0.32192809488736235
+bd_pbmc,soupx,DC,2,6,282809,1.222392421336448
+bd_pbmc,soupx,Tem/Temra cytotoxic T cells,9619,9238,282809,-0.058300186630438434
+bd_pbmc,soupx,Type 17 helper T cells,13,15,282809,0.19264507794239583
+bd_pbmc,soupx,NKT cells,6,7,282809,0.19264507794239583
+bd_pbmc,soupx,Pro-B cells,1,1,282809,0.0
+bd_pbmc,soupx,Early erythroid,1,1,282809,0.0
+bd_pbmc,soupx,Mono-mac,5,1,282809,-1.5849625007211563
+bd_pbmc,soupx,DC precursor,1,2,282809,0.5849625007211562
+bd_pbmc,soupx,Transitional B cells,20,19,282809,-0.07038932789139803
+bd_pbmc,soupx,CD8a/b(entry),4,0,282809,-2.321928094887362
+bd_pbmc,soupx,pDC,424,377,282809,-0.16907660680399147
+bd_pbmc,soupx,Cycling T cells,1,2,282809,0.5849625007211562
+bd_pbmc,soupx,Tem/Effector helper T cells,257,294,282809,0.19334388882594952
+bd_pbmc,soupx,DC3,3,2,282809,-0.4150374992788438
+bd_pbmc,soupx,Kupffer cells,0,1,282809,1.0
+bd_pbmc,soupx,Tcm/Naive cytotoxic T cells,718,701,282809,-0.03452074013473704
+bd_pbmc,soupx,Age-associated B cells,121,92,282809,-0.39157852645485497
+bd_pbmc,soupx,Treg(diff),40,31,282809,-0.3575520046180836
+bd_pbmc,soupx,Regulatory T cells,599,576,282809,-0.05639118185039839
+bd_pbmc,soupx,gamma-delta T cells,1,0,282809,-1.0
+bd_pbmc,soupx,CD16- NK cells,48,42,282809,-0.1884450894131103
+bd_pbmc,soupx,Memory B cells,7125,8228,282809,0.20762463943613418
+bd_pbmc,soupx,Erythrophagocytic macrophages,26,29,282809,0.15200309344505006
+bd_pbmc,soupx,Double-positive thymocytes,11,24,282809,1.0588936890535685
+bd_pbmc,soupx,Mast cells,6,6,282809,0.0
+bd_pbmc,soupx,Megakaryocytes/platelets,60,66,282809,0.1353518528948863
+bd_pbmc,soupx,Non-classical monocytes,7937,8401,282809,0.0819572234866844
+bd_pbmc,soupx,ILC,0,1,282809,1.0
+bd_pbmc,soupx,Naive B cells,16133,17532,282809,0.1199687098287449
+bd_pbmc,soupx,CD16+ NK cells,7560,6925,282809,-0.12655466696847692
+bd_pbmc,soupx,MAIT cells,227,210,282809,-0.11179082545755656
+bd_pbmc,soupx,Early lymphoid/T lymphoid,1,1,282809,0.0
+bd_pbmc,soupx,Classical monocytes,62230,62323,282809,0.0021544002847894493
+bd_pbmc,soupx,Proliferative germinal center B cells,2,4,282809,0.7369655941662062
+bd_pbmc,soupx,DC2,926,1009,282809,0.12371404901362636
+bd_pbmc,soupx,Trm cytotoxic T cells,47,59,282809,0.32192809488736235
+bd_pbmc,soupx,Transitional NK,2,4,282809,0.7369655941662062
+bd_pbmc,soupx,Macrophages,487,411,282809,-0.24423681037966782
+bd_pbmc,soupx,Plasmablasts,5,10,282809,0.874469117916141
+bd_pbmc,soupx,Tcm/Naive helper T cells,16583,20509,282809,0.3065354702577996
+bd_pbmc,soupx,Myelocytes,195,192,282809,-0.02225280684712774
+bd_pbmc,soupx,Follicular helper T cells,13,9,282809,-0.4854268271702417
+bd_pbmc,decontx,DC1,104,121,282809,0.21649181989676375
+bd_pbmc,decontx,CD8a/a,1,0,282809,-1.0
+bd_pbmc,decontx,CRTAM+ gamma-delta T cells,11,12,282809,0.11547721741993588
+bd_pbmc,decontx,Monocytes,251,53,282809,-2.222392421336448
+bd_pbmc,decontx,Alveolar macrophages,8,12,282809,0.5305147166987798
+bd_pbmc,decontx,Monocyte precursor,3,3,282809,0.0
+bd_pbmc,decontx,NK cells,3322,3706,282809,0.15776582212712423
+bd_pbmc,decontx,ILC3,2,1,282809,-0.5849625007211563
+bd_pbmc,decontx,Tem/Trm cytotoxic T cells,4387,4222,282809,-0.05529527860189079
+bd_pbmc,decontx,Type 1 helper T cells,5,4,282809,-0.2630344058337938
+bd_pbmc,decontx,HSC/MPP,2,0,282809,-1.5849625007211563
+bd_pbmc,decontx,Intestinal macrophages,1,0,282809,-1.0
+bd_pbmc,decontx,Plasma cells,127,34,282809,-1.8707169830550336
+bd_pbmc,decontx,B cells,20,27,282809,0.41503749927884376
+bd_pbmc,decontx,T(agonist),11,19,282809,0.7369655941662062
+bd_pbmc,decontx,DC,2,13,282809,2.222392421336448
+bd_pbmc,decontx,Tem/Temra cytotoxic T cells,9619,9825,282809,0.030567345093613817
+bd_pbmc,decontx,Type 17 helper T cells,13,8,282809,-0.6374299206152917
+bd_pbmc,decontx,NKT cells,6,10,282809,0.6520766965796931
+bd_pbmc,decontx,Pro-B cells,1,0,282809,-1.0
+bd_pbmc,decontx,Early erythroid,1,0,282809,-1.0
+bd_pbmc,decontx,Mono-mac,5,1,282809,-1.5849625007211563
+bd_pbmc,decontx,DC precursor,1,2,282809,0.5849625007211562
+bd_pbmc,decontx,Transitional B cells,20,13,282809,-0.5849625007211563
+bd_pbmc,decontx,CD8a/b(entry),4,2,282809,-0.7369655941662062
+bd_pbmc,decontx,pDC,424,353,282809,-0.26371348094206676
+bd_pbmc,decontx,Cycling T cells,1,2,282809,0.5849625007211562
+bd_pbmc,decontx,Tem/Effector helper T cells,257,354,282809,0.4604479589687903
+bd_pbmc,decontx,DC3,3,8,282809,1.1699250014423124
+bd_pbmc,decontx,Tcm/Naive cytotoxic T cells,718,771,282809,0.10260907682878258
+bd_pbmc,decontx,Age-associated B cells,121,70,282809,-0.7809902180582042
+bd_pbmc,decontx,Treg(diff),40,45,282809,0.16600995143892933
+bd_pbmc,decontx,Regulatory T cells,599,586,282809,-0.03160199738582861
+bd_pbmc,decontx,gamma-delta T cells,1,1,282809,0.0
+bd_pbmc,decontx,CD16- NK cells,48,34,282809,-0.4854268271702417
+bd_pbmc,decontx,Memory B cells,7125,9143,282809,0.35973292008117885
+bd_pbmc,decontx,Erythrophagocytic macrophages,26,109,282809,2.0264722113611913
+bd_pbmc,decontx,Double-positive thymocytes,11,17,282809,0.5849625007211562
+bd_pbmc,decontx,Mast cells,6,7,282809,0.19264507794239583
+bd_pbmc,decontx,Megakaryocytes/platelets,60,41,282809,-0.538419914784126
+bd_pbmc,decontx,Non-classical monocytes,7937,11720,282809,0.5622481939049964
+bd_pbmc,decontx,Follicular B cells,0,1,282809,1.0
+bd_pbmc,decontx,Naive B cells,16133,18809,282809,0.22139568781652816
+bd_pbmc,decontx,CD16+ NK cells,7560,5847,282809,-0.370633743213268
+bd_pbmc,decontx,MAIT cells,227,214,282809,-0.08469716457528131
+bd_pbmc,decontx,Early lymphoid/T lymphoid,1,1,282809,0.0
+bd_pbmc,decontx,Classical monocytes,62230,85792,282809,0.4632265112191577
+bd_pbmc,decontx,Proliferative germinal center B cells,2,3,282809,0.41503749927884376
+bd_pbmc,decontx,DC2,926,1335,282809,0.5272787638485213
+bd_pbmc,decontx,Trm cytotoxic T cells,47,56,282809,0.2479275134435855
+bd_pbmc,decontx,Transitional NK,2,2,282809,0.0
+bd_pbmc,decontx,Macrophages,487,244,282809,-0.9940993985603158
+bd_pbmc,decontx,Plasmablasts,5,3,282809,-0.5849625007211563
+bd_pbmc,decontx,Tcm/Naive helper T cells,16583,19979,282809,0.26876456157036605
+bd_pbmc,decontx,Myelocytes,195,1412,282809,2.8498359062187313
+bd_pbmc,decontx,Follicular helper T cells,13,13,282809,0.0
+bd_pbmc,sccdc,DC1,104,93,282809,-0.1596566659884852
+bd_pbmc,sccdc,CD8a/a,1,0,282809,-1.0
+bd_pbmc,sccdc,Late erythroid,0,35,282809,5.169925001442312
+bd_pbmc,sccdc,CRTAM+ gamma-delta T cells,11,15,282809,0.41503749927884376
+bd_pbmc,sccdc,Monocytes,251,1634,282809,2.6977949968855284
+bd_pbmc,sccdc,Alveolar macrophages,8,23,282809,1.4150374992788437
+bd_pbmc,sccdc,Monocyte precursor,3,1,282809,-1.0
+bd_pbmc,sccdc,Double-negative thymocytes,0,2,282809,1.584962500721156
+bd_pbmc,sccdc,NK cells,3322,23192,282809,2.8031312456099005
+bd_pbmc,sccdc,ILC3,2,3,282809,0.41503749927884376
+bd_pbmc,sccdc,Tem/Trm cytotoxic T cells,4387,8084,282809,0.8816842479578312
+bd_pbmc,sccdc,Type 1 helper T cells,5,13,282809,1.222392421336448
+bd_pbmc,sccdc,HSC/MPP,2,1,282809,-0.5849625007211563
+bd_pbmc,sccdc,Intestinal macrophages,1,1,282809,0.0
+bd_pbmc,sccdc,Plasma cells,127,363,282809,1.5077946401986964
+bd_pbmc,sccdc,B cells,20,82,282809,1.9827220085681645
+bd_pbmc,sccdc,T(agonist),11,0,282809,-3.584962500721156
+bd_pbmc,sccdc,DC,2,37,282809,3.662965012722429
+bd_pbmc,sccdc,Tem/Temra cytotoxic T cells,9619,5588,282809,-0.7834467189946105
+bd_pbmc,sccdc,Type 17 helper T cells,13,4,282809,-1.4854268271702418
+bd_pbmc,sccdc,Memory CD4+ cytotoxic T cells,0,1,282809,1.0
+bd_pbmc,sccdc,NKT cells,6,0,282809,-2.807354922057604
+bd_pbmc,sccdc,Epithelial cells,0,1,282809,1.0
+bd_pbmc,sccdc,Pro-B cells,1,1,282809,0.0
+bd_pbmc,sccdc,Early erythroid,1,1,282809,0.0
+bd_pbmc,sccdc,Mono-mac,5,15,282809,1.4150374992788437
+bd_pbmc,sccdc,DC precursor,1,1,282809,0.0
+bd_pbmc,sccdc,Transitional B cells,20,6,282809,-1.5849625007211563
+bd_pbmc,sccdc,CD8a/b(entry),4,3,282809,-0.3219280948873623
+bd_pbmc,sccdc,pDC,424,400,282809,-0.08386060457014387
+bd_pbmc,sccdc,Cycling T cells,1,1,282809,0.0
+bd_pbmc,sccdc,Tem/Effector helper T cells,257,696,282809,1.433787590445169
+bd_pbmc,sccdc,DC3,3,10,282809,1.4594316186372973
+bd_pbmc,sccdc,Tcm/Naive cytotoxic T cells,718,140,282809,-2.3502966080405043
+bd_pbmc,sccdc,Age-associated B cells,121,161,282809,0.40911266532173834
+bd_pbmc,sccdc,Treg(diff),40,2,282809,-3.7725895038969277
+bd_pbmc,sccdc,Regulatory T cells,599,919,282809,0.6166713604484945
+bd_pbmc,sccdc,gamma-delta T cells,1,0,282809,-1.0
+bd_pbmc,sccdc,CD16- NK cells,48,30,282809,-0.6605135337283329
+bd_pbmc,sccdc,Memory B cells,7125,5342,282809,-0.41544246631052434
+bd_pbmc,sccdc,Erythrophagocytic macrophages,26,12,282809,-1.0544477840223765
+bd_pbmc,sccdc,Double-positive thymocytes,11,330,282809,4.785724906086061
+bd_pbmc,sccdc,Mast cells,6,5,282809,-0.22239242133644802
+bd_pbmc,sccdc,Megakaryocytes/platelets,60,54,282809,-0.14937762403822666
+bd_pbmc,sccdc,Non-classical monocytes,7937,7817,282809,-0.02197597771054221
+bd_pbmc,sccdc,Naive B cells,16133,19158,282809,0.24791810082853125
+bd_pbmc,sccdc,CD16+ NK cells,7560,5499,282809,-0.45914543586632095
+bd_pbmc,sccdc,MAIT cells,227,98,282809,-1.203533394085132
+bd_pbmc,sccdc,Early lymphoid/T lymphoid,1,1,282809,0.0
+bd_pbmc,sccdc,Classical monocytes,62230,67056,282809,0.10775451188864058
+bd_pbmc,sccdc,Proliferative germinal center B cells,2,4,282809,0.7369655941662062
+bd_pbmc,sccdc,DC2,926,700,282809,-0.4031548946149076
+bd_pbmc,sccdc,Trm cytotoxic T cells,47,8,282809,-2.415037499278844
+bd_pbmc,sccdc,Transitional NK,2,1,282809,-0.5849625007211563
+bd_pbmc,sccdc,Macrophages,487,378,282809,-0.36468329939179456
+bd_pbmc,sccdc,Plasmablasts,5,9,282809,0.7369655941662062
+bd_pbmc,sccdc,Tcm/Naive helper T cells,16583,18727,282809,0.1754048180025979
+bd_pbmc,sccdc,Myelocytes,195,26,282809,-2.8598223419517397
+bd_pbmc,sccdc,Follicular helper T cells,13,23,282809,0.777607578663552
+bd_pbmc,scar,DC1,104,0,282809,-6.714245517666122
+bd_pbmc,scar,CD8a/a,1,0,282809,-1.0
+bd_pbmc,scar,Cycling NK cells,0,2,282809,1.584962500721156
+bd_pbmc,scar,CRTAM+ gamma-delta T cells,11,3,282809,-1.5849625007211563
+bd_pbmc,scar,Monocytes,251,31,282809,-2.9772799234999168
+bd_pbmc,scar,Alveolar macrophages,8,10,282809,0.289506617194985
+bd_pbmc,scar,Monocyte precursor,3,7,282809,1.0
+bd_pbmc,scar,NK cells,3322,8737,282809,1.394816812752186
+bd_pbmc,scar,ILC3,2,0,282809,-1.5849625007211563
+bd_pbmc,scar,Tem/Trm cytotoxic T cells,4387,6222,282809,0.5040467204841812
+bd_pbmc,scar,Type 1 helper T cells,5,1,282809,-1.5849625007211563
+bd_pbmc,scar,HSC/MPP,2,0,282809,-1.5849625007211563
+bd_pbmc,scar,Intestinal macrophages,1,0,282809,-1.0
+bd_pbmc,scar,Plasma cells,127,342,282809,1.4220647661728123
+bd_pbmc,scar,B cells,20,90,282809,2.1154772174199357
+bd_pbmc,scar,T(agonist),11,10,282809,-0.12553088208385899
+bd_pbmc,scar,DC,2,74,282809,4.643856189774724
+bd_pbmc,scar,Tem/Temra cytotoxic T cells,9619,14254,282809,0.5673592401679107
+bd_pbmc,scar,Type 17 helper T cells,13,28,282809,1.0506260730699681
+bd_pbmc,scar,NKT cells,6,38,282809,2.478047296804644
+bd_pbmc,scar,Pro-B cells,1,0,282809,-1.0
+bd_pbmc,scar,Early erythroid,1,0,282809,-1.0
+bd_pbmc,scar,Mono-mac,5,4,282809,-0.2630344058337938
+bd_pbmc,scar,DC precursor,1,0,282809,-1.0
+bd_pbmc,scar,Transitional B cells,20,5,282809,-1.8073549220576042
+bd_pbmc,scar,CD8a/b(entry),4,1,282809,-1.3219280948873622
+bd_pbmc,scar,pDC,424,727,282809,0.7764756091736321
+bd_pbmc,scar,Cycling T cells,1,10,282809,2.4594316186372973
+bd_pbmc,scar,Tem/Effector helper T cells,257,1548,282809,2.5858941733663143
+bd_pbmc,scar,DC3,3,27,282809,2.807354922057604
+bd_pbmc,scar,Tcm/Naive cytotoxic T cells,718,1982,282809,1.46362100178955
+bd_pbmc,scar,Age-associated B cells,121,10,282809,-3.471305718925589
+bd_pbmc,scar,Treg(diff),40,32,282809,-0.3131578852596302
+bd_pbmc,scar,Regulatory T cells,599,626,282809,0.06350294230615795
+bd_pbmc,scar,gamma-delta T cells,1,0,282809,-1.0
+bd_pbmc,scar,CD16- NK cells,48,59,282809,0.29218075149331035
+bd_pbmc,scar,Memory B cells,7125,11381,282809,0.6755896959993325
+bd_pbmc,scar,Erythrophagocytic macrophages,26,263,282809,3.289506617194985
+bd_pbmc,scar,Double-positive thymocytes,11,16,282809,0.5025003405291834
+bd_pbmc,scar,Mast cells,6,0,282809,-2.807354922057604
+bd_pbmc,scar,Megakaryocytes/platelets,60,220,282809,1.8571652218285453
+bd_pbmc,scar,Non-classical monocytes,7937,13545,282809,0.7710194334197674
+bd_pbmc,scar,Follicular B cells,0,1,282809,1.0
+bd_pbmc,scar,Naive B cells,16133,24502,282809,0.6028542339040618
+bd_pbmc,scar,CD16+ NK cells,7560,8255,282809,0.12686591625754867
+bd_pbmc,scar,MAIT cells,227,166,282809,-0.44918572169068954
+bd_pbmc,scar,Early lymphoid/T lymphoid,1,0,282809,-1.0
+bd_pbmc,scar,Classical monocytes,62230,61856,282809,-0.008696563392714846
+bd_pbmc,scar,Proliferative germinal center B cells,2,61,282809,4.369233809665719
+bd_pbmc,scar,DC2,926,1690,282809,0.8672354157844525
+bd_pbmc,scar,Trm cytotoxic T cells,47,110,282809,1.2094533656289497
+bd_pbmc,scar,Transitional NK,2,4,282809,0.7369655941662062
+bd_pbmc,scar,Macrophages,487,236,282809,-1.041994088664627
+bd_pbmc,scar,Plasmablasts,5,4,282809,-0.2630344058337938
+bd_pbmc,scar,Tcm/Naive helper T cells,16583,27536,282809,0.7315793730300406
+bd_pbmc,scar,Myelocytes,195,3393,282809,4.114061005427455
+bd_pbmc,scar,Follicular helper T cells,13,14,282809,0.09953567355091437
+bd_pbmc,cellclear,DC1,103,99,222881,-0.056583528366367424
+bd_pbmc,cellclear,CD8a/a,1,0,222881,-1.0
+bd_pbmc,cellclear,CRTAM+ gamma-delta T cells,10,1,222881,-2.4594316186372973
+bd_pbmc,cellclear,Monocytes,228,47,222881,-2.254241287375788
+bd_pbmc,cellclear,Alveolar macrophages,6,37,222881,2.4405725913859815
+bd_pbmc,cellclear,Monocyte precursor,3,0,222881,-2.0
+bd_pbmc,cellclear,Double-negative thymocytes,0,1,222881,1.0
+bd_pbmc,cellclear,NK cells,2469,898,222881,-1.4581180209575926
+bd_pbmc,cellclear,ILC3,2,0,222881,-1.5849625007211563
+bd_pbmc,cellclear,Tem/Trm cytotoxic T cells,3254,2727,222881,-0.25481389902882534
+bd_pbmc,cellclear,Type 1 helper T cells,4,20,222881,2.070389327891398
+bd_pbmc,cellclear,HSC/MPP,2,0,222881,-1.5849625007211563
+bd_pbmc,cellclear,Intestinal macrophages,1,0,222881,-1.0
+bd_pbmc,cellclear,Plasma cells,111,627,222881,2.487265826834023
+bd_pbmc,cellclear,B cells,13,3,222881,-1.8073549220576042
+bd_pbmc,cellclear,T(agonist),8,3,222881,-1.1699250014423124
+bd_pbmc,cellclear,DC,2,5,222881,1.0
+bd_pbmc,cellclear,Tem/Temra cytotoxic T cells,7347,1821,222881,-2.011828667309299
+bd_pbmc,cellclear,Type 17 helper T cells,13,0,222881,-3.807354922057604
+bd_pbmc,cellclear,NKT cells,6,1,222881,-1.8073549220576042
+bd_pbmc,cellclear,Epithelial cells,0,1,222881,1.0
+bd_pbmc,cellclear,Pro-B cells,1,0,222881,-1.0
+bd_pbmc,cellclear,Early erythroid,1,1,222881,0.0
+bd_pbmc,cellclear,Mono-mac,5,0,222881,-2.584962500721156
+bd_pbmc,cellclear,DC precursor,1,0,222881,-1.0
+bd_pbmc,cellclear,Transitional B cells,15,0,222881,-4.0
+bd_pbmc,cellclear,CD8a/b(entry),3,0,222881,-2.0
+bd_pbmc,cellclear,pDC,400,248,222881,-0.6874564943868394
+bd_pbmc,cellclear,Cycling T cells,1,1,222881,0.0
+bd_pbmc,cellclear,Tem/Effector helper T cells,222,75,222881,-1.5529723864767193
+bd_pbmc,cellclear,DC3,3,2,222881,-0.4150374992788438
+bd_pbmc,cellclear,Tcm/Naive cytotoxic T cells,540,33,222881,-3.992021942576476
+bd_pbmc,cellclear,Age-associated B cells,88,57,222881,-0.6177524358388256
+bd_pbmc,cellclear,Treg(diff),35,1,222881,-4.169925001442312
+bd_pbmc,cellclear,Regulatory T cells,492,54,222881,-3.164084122853252
+bd_pbmc,cellclear,gamma-delta T cells,1,0,222881,-1.0
+bd_pbmc,cellclear,CD16- NK cells,33,88,222881,1.3882705897160583
+bd_pbmc,cellclear,Memory B cells,4946,5586,222881,0.1755199207954054
+bd_pbmc,cellclear,Erythrophagocytic macrophages,18,21,222881,0.21150410519371182
+bd_pbmc,cellclear,Double-positive thymocytes,5,65,222881,3.4594316186372973
+bd_pbmc,cellclear,Mast cells,5,6,222881,0.22239242133644802
+bd_pbmc,cellclear,Mid erythroid,0,1,222881,1.0
+bd_pbmc,cellclear,Megakaryocytes/platelets,60,58,222881,-0.04809428820104507
+bd_pbmc,cellclear,Non-classical monocytes,6765,3716,222881,-0.8641644889322304
+bd_pbmc,cellclear,Naive B cells,11168,13839,222881,0.30934392095141794
+bd_pbmc,cellclear,CD16+ NK cells,6234,3649,222881,-0.7724930960622906
+bd_pbmc,cellclear,MAIT cells,162,9,222881,-4.026800059343715
+bd_pbmc,cellclear,Classical monocytes,52704,11197,222881,-2.2346987482934604
+bd_pbmc,cellclear,Proliferative germinal center B cells,2,6,222881,1.222392421336448
+bd_pbmc,cellclear,DC2,833,254,222881,-1.7095501365858057
+bd_pbmc,cellclear,Trm cytotoxic T cells,37,2,222881,-3.6629650127224296
+bd_pbmc,cellclear,Transitional NK,2,2,222881,0.0
+bd_pbmc,cellclear,Macrophages,430,208,222881,-1.0441849270082153
+bd_pbmc,cellclear,Plasmablasts,3,10,222881,1.4594316186372973
+bd_pbmc,cellclear,Tcm/Naive helper T cells,13541,16924,222881,0.32171500943672926
+bd_pbmc,cellclear,Myelocytes,135,737,222881,2.440014164810057
+bd_pbmc,cellclear,Follicular helper T cells,11,1,222881,-2.584962500721156
+wbc,cellbender,DC1,9,9,117278,0.0
+wbc,cellbender,Megakaryocyte precursor,3,2,117278,-0.4150374992788438
+wbc,cellbender,Early MK,1,1,117278,0.0
+wbc,cellbender,CD8a/a,1,0,117278,-1.0
+wbc,cellbender,Late erythroid,0,9,117278,3.321928094887362
+wbc,cellbender,Cycling NK cells,4,4,117278,0.0
+wbc,cellbender,CRTAM+ gamma-delta T cells,24,32,117278,0.4005379295837288
+wbc,cellbender,Monocytes,1735,642,117278,-1.4328763051165319
+wbc,cellbender,Neutrophil-myeloid progenitor,31,33,117278,0.0874628412503394
+wbc,cellbender,Alveolar macrophages,2,14,117278,2.321928094887362
+wbc,cellbender,Monocyte precursor,1,1,117278,0.0
+wbc,cellbender,NK cells,51,67,117278,0.38702312310924725
+wbc,cellbender,ILC3,4,8,117278,0.8479969065549501
+wbc,cellbender,Tem/Trm cytotoxic T cells,1116,1131,117278,0.019244772348567557
+wbc,cellbender,Type 1 helper T cells,4,1,117278,-1.3219280948873622
+wbc,cellbender,HSC/MPP,10,10,117278,0.0
+wbc,cellbender,Intestinal macrophages,1,1,117278,0.0
+wbc,cellbender,T(agonist),284,338,117278,0.2503233540842398
+wbc,cellbender,Plasma cells,15,48,117278,1.6147098441152081
+wbc,cellbender,B cells,1,0,117278,-1.0
+wbc,cellbender,DC,0,1,117278,1.0
+wbc,cellbender,Tem/Temra cytotoxic T cells,3154,3309,117278,0.0691912118246686
+wbc,cellbender,Type 17 helper T cells,9,11,117278,0.2630344058337938
+wbc,cellbender,Epithelial cells,3,3,117278,0.0
+wbc,cellbender,Pro-B cells,3,6,117278,0.8073549220576041
+wbc,cellbender,Early erythroid,1,0,117278,-1.0
+wbc,cellbender,MEMP,2,2,117278,0.0
+wbc,cellbender,Mono-mac,4,1,117278,-1.3219280948873622
+wbc,cellbender,DC precursor,0,1,117278,1.0
+wbc,cellbender,Transitional B cells,1,1,117278,0.0
+wbc,cellbender,pDC,311,316,117278,0.022936811277158832
+wbc,cellbender,Cycling T cells,1,0,117278,-1.0
+wbc,cellbender,Tem/Effector helper T cells,795,835,117278,0.07073451153723391
+wbc,cellbender,CMP,1,1,117278,0.0
+wbc,cellbender,DC3,2,1,117278,-0.5849625007211563
+wbc,cellbender,Kupffer cells,5,0,117278,-2.584962500721156
+wbc,cellbender,Intermediate macrophages,2106,2503,117278,0.2490442481153122
+wbc,cellbender,Tcm/Naive cytotoxic T cells,682,606,117278,-0.1701890620344084
+wbc,cellbender,Migratory DCs,19,19,117278,0.0
+wbc,cellbender,Age-associated B cells,154,139,117278,-0.14684138832927113
+wbc,cellbender,Treg(diff),28,17,117278,-0.6880559936852597
+wbc,cellbender,Regulatory T cells,1482,1218,117278,-0.28282047183441855
+wbc,cellbender,CD16- NK cells,42,53,117278,0.3286227474613706
+wbc,cellbender,Memory B cells,259,322,117278,0.31302254166547044
+wbc,cellbender,Mast cells,558,648,117278,0.21537019515594835
+wbc,cellbender,Double-positive thymocytes,10,51,117278,2.241008099503795
+wbc,cellbender,Erythrophagocytic macrophages,0,4,117278,2.321928094887362
+wbc,cellbender,Neutrophils,5,5,117278,0.0
+wbc,cellbender,Megakaryocytes/platelets,39,40,117278,0.03562390973072122
+wbc,cellbender,Non-classical monocytes,1593,1695,117278,0.08948454057272727
+wbc,cellbender,ILC,1,0,117278,-1.0
+wbc,cellbender,Naive B cells,710,880,117278,0.3092924593009982
+wbc,cellbender,CD16+ NK cells,4521,4645,117278,0.039028162057278645
+wbc,cellbender,MAIT cells,627,613,117278,-0.03252590352144761
+wbc,cellbender,Classical monocytes,37145,38652,117278,0.0573735261933155
+wbc,cellbender,Proliferative germinal center B cells,0,1,117278,1.0
+wbc,cellbender,DC2,199,215,117278,0.11103131238874395
+wbc,cellbender,Trm cytotoxic T cells,49,36,117278,-0.4344028241457749
+wbc,cellbender,Transitional NK,6,2,117278,-1.222392421336448
+wbc,cellbender,Macrophages,487,600,117278,0.3004838431482992
+wbc,cellbender,Plasmablasts,3,2,117278,-0.4150374992788438
+wbc,cellbender,Tcm/Naive helper T cells,11505,13255,117278,0.20425913233721327
+wbc,cellbender,Myelocytes,0,9,117278,3.321928094887362
+wbc,cellbender,Follicular helper T cells,2,2,117278,0.0
+wbc,soupx,DC1,9,10,124040,0.13750352374993502
+wbc,soupx,Megakaryocyte precursor,3,2,124040,-0.4150374992788438
+wbc,soupx,Early MK,1,1,124040,0.0
+wbc,soupx,CD8a/a,1,1,124040,0.0
+wbc,soupx,Late erythroid,0,1,124040,1.0
+wbc,soupx,Cycling NK cells,4,6,124040,0.48542682717024166
+wbc,soupx,CRTAM+ gamma-delta T cells,28,25,124040,-0.15754127698647993
+wbc,soupx,Monocytes,1739,1368,124040,-0.3459648594781911
+wbc,soupx,Neutrophil-myeloid progenitor,31,33,124040,0.0874628412503394
+wbc,soupx,Alveolar macrophages,3,4,124040,0.32192809488736235
+wbc,soupx,Monocyte precursor,1,2,124040,0.5849625007211562
+wbc,soupx,NK cells,61,68,124040,0.15432814639129372
+wbc,soupx,Cycling monocytes,0,1,124040,1.0
+wbc,soupx,ILC3,4,3,124040,-0.3219280948873623
+wbc,soupx,Tem/Trm cytotoxic T cells,1359,1406,124040,0.049015677098831104
+wbc,soupx,Type 1 helper T cells,6,5,124040,-0.22239242133644802
+wbc,soupx,HSC/MPP,11,11,124040,0.0
+wbc,soupx,Intestinal macrophages,1,1,124040,0.0
+wbc,soupx,T(agonist),286,273,124040,-0.06687484371516103
+wbc,soupx,Plasma cells,15,17,124040,0.16992500144231237
+wbc,soupx,B cells,1,1,124040,0.0
+wbc,soupx,Tem/Temra cytotoxic T cells,3589,3490,124040,-0.04034348715766013
+wbc,soupx,Type 17 helper T cells,9,9,124040,0.0
+wbc,soupx,Epithelial cells,3,1,124040,-1.0
+wbc,soupx,Pro-B cells,3,4,124040,0.32192809488736235
+wbc,soupx,Early erythroid,1,1,124040,0.0
+wbc,soupx,MEMP,2,2,124040,0.0
+wbc,soupx,Mono-mac,4,3,124040,-0.3219280948873623
+wbc,soupx,Transitional B cells,3,4,124040,0.32192809488736235
+wbc,soupx,pDC,312,313,124040,0.0046019019590085725
+wbc,soupx,Cycling T cells,1,1,124040,0.0
+wbc,soupx,Tem/Effector helper T cells,886,840,124040,-0.0768283040459196
+wbc,soupx,CMP,1,1,124040,0.0
+wbc,soupx,DC3,2,2,124040,0.0
+wbc,soupx,Kupffer cells,5,4,124040,-0.2630344058337938
+wbc,soupx,Intermediate macrophages,2119,2119,124040,0.0
+wbc,soupx,Tcm/Naive cytotoxic T cells,831,837,124040,0.010366715558259559
+wbc,soupx,Migratory DCs,19,19,124040,0.0
+wbc,soupx,Age-associated B cells,165,158,124040,-0.06215647606256935
+wbc,soupx,Treg(diff),29,23,124040,-0.3219280948873623
+wbc,soupx,Regulatory T cells,1543,1539,124040,-0.0037424016858167214
+wbc,soupx,CD16- NK cells,43,45,124040,0.06413033741971556
+wbc,soupx,Memory B cells,380,396,124040,0.05934800964963575
+wbc,soupx,Mast cells,583,594,124040,0.026921299315288503
+wbc,soupx,Double-positive thymocytes,34,34,124040,0.0
+wbc,soupx,Erythrophagocytic macrophages,0,1,124040,1.0
+wbc,soupx,Neutrophils,5,6,124040,0.22239242133644802
+wbc,soupx,Megakaryocytes/platelets,41,40,124040,-0.03476541816067664
+wbc,soupx,Non-classical monocytes,1615,1629,124040,0.012444766366645016
+wbc,soupx,ILC,3,2,124040,-0.4150374992788438
+wbc,soupx,Naive B cells,938,949,124040,0.01680235556453552
+wbc,soupx,CD16+ NK cells,5030,5163,124040,0.03764381102168833
+wbc,soupx,MAIT cells,747,718,124040,-0.05704649944833892
+wbc,soupx,Classical monocytes,37446,37650,124040,0.007838038623097099
+wbc,soupx,DC2,204,208,124040,0.027879032575436734
+wbc,soupx,Trm cytotoxic T cells,51,47,124040,-0.1154772174199359
+wbc,soupx,Transitional NK,7,3,124040,-1.0
+wbc,soupx,Macrophages,488,460,124040,-0.0850677145228957
+wbc,soupx,Plasmablasts,3,2,124040,-0.4150374992788438
+wbc,soupx,Tcm/Naive helper T cells,12734,13050,124040,0.03536139429171436
+wbc,soupx,Myelocytes,2,1,124040,-0.5849625007211563
+wbc,soupx,Follicular helper T cells,2,3,124040,0.41503749927884376
+wbc,decontx,DC1,9,7,124040,-0.3219280948873623
+wbc,decontx,Megakaryocyte precursor,3,3,124040,0.0
+wbc,decontx,Early MK,1,1,124040,0.0
+wbc,decontx,CD8a/a,1,0,124040,-1.0
+wbc,decontx,Late erythroid,0,1,124040,1.0
+wbc,decontx,Cycling NK cells,4,5,124040,0.2630344058337938
+wbc,decontx,CRTAM+ gamma-delta T cells,28,24,124040,-0.2141248053528475
+wbc,decontx,Megakaryocyte-erythroid-mast cell progenitor,0,1,124040,1.0
+wbc,decontx,Monocytes,1739,1181,124040,-0.5578572705585582
+wbc,decontx,Neutrophil-myeloid progenitor,31,32,124040,0.044394119358453436
+wbc,decontx,Alveolar macrophages,3,3,124040,0.0
+wbc,decontx,Monocyte precursor,1,0,124040,-1.0
+wbc,decontx,NK cells,61,98,124040,0.6751603096927343
+wbc,decontx,ILC3,4,3,124040,-0.3219280948873623
+wbc,decontx,Tem/Trm cytotoxic T cells,1359,1331,124040,-0.030012569066439666
+wbc,decontx,Type 1 helper T cells,6,7,124040,0.19264507794239583
+wbc,decontx,HSC/MPP,11,11,124040,0.0
+wbc,decontx,Intestinal macrophages,1,1,124040,0.0
+wbc,decontx,T(agonist),286,234,124040,-0.288389980110688
+wbc,decontx,Plasma cells,15,12,124040,-0.2995602818589078
+wbc,decontx,B cells,1,0,124040,-1.0
+wbc,decontx,Tem/Temra cytotoxic T cells,3589,3680,124040,0.036113905673647514
+wbc,decontx,Type 17 helper T cells,9,5,124040,-0.7369655941662062
+wbc,decontx,Epithelial cells,3,1,124040,-1.0
+wbc,decontx,Pro-B cells,3,3,124040,0.0
+wbc,decontx,Early erythroid,1,1,124040,0.0
+wbc,decontx,MEMP,2,3,124040,0.41503749927884376
+wbc,decontx,Mono-mac,4,0,124040,-2.321928094887362
+wbc,decontx,Transitional B cells,3,3,124040,0.0
+wbc,decontx,pDC,312,314,124040,0.009189171454660604
+wbc,decontx,Cycling T cells,1,1,124040,0.0
+wbc,decontx,Tem/Effector helper T cells,886,920,124040,0.054267051790271796
+wbc,decontx,CMP,1,1,124040,0.0
+wbc,decontx,DC3,2,1,124040,-0.5849625007211563
+wbc,decontx,Kupffer cells,5,4,124040,-0.2630344058337938
+wbc,decontx,Intermediate macrophages,2119,2008,124040,-0.07758670071726956
+wbc,decontx,Tcm/Naive cytotoxic T cells,831,800,124040,-0.05478128573238209
+wbc,decontx,Migratory DCs,19,9,124040,-1.0
+wbc,decontx,Age-associated B cells,165,109,124040,-0.5936797178222651
+wbc,decontx,Treg(diff),29,28,124040,-0.0489096004809464
+wbc,decontx,Regulatory T cells,1543,1579,124040,0.03325180579638497
+wbc,decontx,CD16- NK cells,43,31,124040,-0.4594316186372972
+wbc,decontx,Memory B cells,380,371,124040,-0.034488376385290585
+wbc,decontx,Mast cells,583,601,124040,0.04379511787968483
+wbc,decontx,Double-positive thymocytes,34,43,124040,0.3301486016923308
+wbc,decontx,Erythrophagocytic macrophages,0,1,124040,1.0
+wbc,decontx,Neutrophils,5,7,124040,0.41503749927884376
+wbc,decontx,Megakaryocytes/platelets,41,38,124040,-0.1069152039165119
+wbc,decontx,Non-classical monocytes,1615,1631,124040,0.014213859219700866
+wbc,decontx,ILC,3,3,124040,0.0
+wbc,decontx,Naive B cells,938,823,124040,-0.1884808204705561
+wbc,decontx,CD16+ NK cells,5030,4859,124040,-0.049888875792359205
+wbc,decontx,MAIT cells,747,764,124040,0.03242147769237742
+wbc,decontx,Classical monocytes,37446,37101,124040,-0.013353186291213725
+wbc,decontx,DC2,204,203,124040,-0.007054757533950458
+wbc,decontx,Trm cytotoxic T cells,51,56,124040,0.13245029602364966
+wbc,decontx,Transitional NK,7,4,124040,-0.6780719051126377
+wbc,decontx,Macrophages,488,390,124040,-0.3226658576448814
+wbc,decontx,Plasmablasts,3,1,124040,-1.0
+wbc,decontx,Tcm/Naive helper T cells,12734,12851,124040,0.013193926309854932
+wbc,decontx,Myelocytes,2,1,124040,-0.5849625007211563
+wbc,decontx,Follicular helper T cells,2,3,124040,0.41503749927884376
+wbc,sccdc,DC1,9,10,124040,0.13750352374993502
+wbc,sccdc,Megakaryocyte precursor,3,3,124040,0.0
+wbc,sccdc,Early MK,1,1,124040,0.0
+wbc,sccdc,CD8a/a,1,2,124040,0.5849625007211562
+wbc,sccdc,Late erythroid,0,19,124040,4.321928094887363
+wbc,sccdc,Cycling NK cells,4,3,124040,-0.3219280948873623
+wbc,sccdc,CRTAM+ gamma-delta T cells,28,46,124040,0.6966078565500652
+wbc,sccdc,Monocytes,1739,3287,124040,0.9181229929455923
+wbc,sccdc,Neutrophil-myeloid progenitor,31,31,124040,0.0
+wbc,sccdc,Alveolar macrophages,3,5,124040,0.5849625007211562
+wbc,sccdc,Monocyte precursor,1,0,124040,-1.0
+wbc,sccdc,NK cells,61,79,124040,0.3677317845004871
+wbc,sccdc,ILC3,4,3,124040,-0.3219280948873623
+wbc,sccdc,Tem/Trm cytotoxic T cells,1359,1339,124040,-0.0213736507925669
+wbc,sccdc,Type 1 helper T cells,6,15,124040,1.1926450779423958
+wbc,sccdc,HSC/MPP,11,11,124040,0.0
+wbc,sccdc,Intestinal macrophages,1,3,124040,1.0
+wbc,sccdc,T(agonist),286,104,124040,-1.4506614090095653
+wbc,sccdc,Plasma cells,15,20,124040,0.3923174227787603
+wbc,sccdc,B cells,1,1,124040,0.0
+wbc,sccdc,DC,0,1,124040,1.0
+wbc,sccdc,Tem/Temra cytotoxic T cells,3589,3718,124040,0.05093090390157385
+wbc,sccdc,Type 17 helper T cells,9,6,124040,-0.5145731728297583
+wbc,sccdc,Epithelial cells,3,1,124040,-1.0
+wbc,sccdc,Pro-B cells,3,3,124040,0.0
+wbc,sccdc,Early erythroid,1,1,124040,0.0
+wbc,sccdc,MEMP,2,2,124040,0.0
+wbc,sccdc,Mono-mac,4,7,124040,0.6780719051126377
+wbc,sccdc,Transitional B cells,3,1,124040,-1.0
+wbc,sccdc,pDC,312,311,124040,-0.004616628070370052
+wbc,sccdc,Cycling T cells,1,2,124040,0.5849625007211562
+wbc,sccdc,Tem/Effector helper T cells,886,1122,124040,0.3403519180995372
+wbc,sccdc,CMP,1,1,124040,0.0
+wbc,sccdc,DC3,2,2,124040,0.0
+wbc,sccdc,Kupffer cells,5,0,124040,-2.584962500721156
+wbc,sccdc,Intermediate macrophages,2119,1848,124040,-0.19731904004636575
+wbc,sccdc,Tcm/Naive cytotoxic T cells,831,350,124040,-1.2451124978365316
+wbc,sccdc,Migratory DCs,19,19,124040,0.0
+wbc,sccdc,Age-associated B cells,165,158,124040,-0.06215647606256935
+wbc,sccdc,Treg(diff),29,13,124040,-1.0995356735509143
+wbc,sccdc,Regulatory T cells,1543,1200,124040,-0.36243660156244634
+wbc,sccdc,CD16- NK cells,43,65,124040,0.5849625007211562
+wbc,sccdc,Memory B cells,380,307,124040,-0.30686064679842057
+wbc,sccdc,Mast cells,583,628,124040,0.107091647999272
+wbc,sccdc,Double-positive thymocytes,34,81,124040,1.2282689876731172
+wbc,sccdc,Neutrophils,5,6,124040,0.22239242133644802
+wbc,sccdc,Megakaryocytes/platelets,41,40,124040,-0.03476541816067664
+wbc,sccdc,Non-classical monocytes,1615,1688,124040,0.063742130049591
+wbc,sccdc,ILC,3,0,124040,-2.0
+wbc,sccdc,Naive B cells,938,1217,124040,0.37531707025255784
+wbc,sccdc,CD16+ NK cells,5030,5490,124040,0.1262237216587619
+wbc,sccdc,MAIT cells,747,739,124040,-0.015512999371324597
+wbc,sccdc,Classical monocytes,37446,38150,124040,0.026870728589338606
+wbc,sccdc,Proliferative germinal center B cells,0,3,124040,2.0
+wbc,sccdc,DC2,204,246,124040,0.26888713207923154
+wbc,sccdc,Trm cytotoxic T cells,51,16,124040,-1.6129768768907526
+wbc,sccdc,Transitional NK,7,3,124040,-1.0
+wbc,sccdc,Macrophages,488,1476,124040,1.5947634558125556
+wbc,sccdc,Plasmablasts,3,2,124040,-0.4150374992788438
+wbc,sccdc,Tcm/Naive helper T cells,12734,11794,124040,-0.11062354103473218
+wbc,sccdc,Myelocytes,2,2,124040,0.0
+wbc,sccdc,Follicular helper T cells,2,3,124040,0.41503749927884376
+wbc,scar,DC1,9,0,124040,-3.321928094887362
+wbc,scar,Megakaryocyte precursor,3,2,124040,-0.4150374992788438
+wbc,scar,Early MK,1,4,124040,1.3219280948873624
+wbc,scar,CD8a/a,1,0,124040,-1.0
+wbc,scar,Granulocytes,0,40,124040,5.357552004618084
+wbc,scar,Late erythroid,0,41,124040,5.392317422778761
+wbc,scar,Tem/Effector helper T cells PD1+,0,1,124040,1.0
+wbc,scar,Cycling NK cells,4,0,124040,-2.321928094887362
+wbc,scar,CRTAM+ gamma-delta T cells,28,0,124040,-4.857980995127572
+wbc,scar,Small pre-B cells,0,1,124040,1.0
+wbc,scar,Fibroblasts,0,1,124040,1.0
+wbc,scar,Monocytes,1739,2801,124040,0.6873696496947275
+wbc,scar,Neutrophil-myeloid progenitor,31,28,124040,-0.14201900487242788
+wbc,scar,Alveolar macrophages,3,0,124040,-2.0
+wbc,scar,Monocyte precursor,1,2,124040,0.5849625007211562
+wbc,scar,NK cells,61,9,124040,-2.6322682154995127
+wbc,scar,ILC3,4,2,124040,-0.7369655941662062
+wbc,scar,Tem/Trm cytotoxic T cells,1359,535,124040,-1.3433017456799294
+wbc,scar,ELP,0,1,124040,1.0
+wbc,scar,Type 1 helper T cells,6,0,124040,-2.807354922057604
+wbc,scar,HSC/MPP,11,0,124040,-3.584962500721156
+wbc,scar,Intestinal macrophages,1,0,124040,-1.0
+wbc,scar,T(agonist),286,342,124040,0.25715783949712445
+wbc,scar,Plasma cells,15,9,124040,-0.6780719051126377
+wbc,scar,B cells,1,0,124040,-1.0
+wbc,scar,DC,0,1,124040,1.0
+wbc,scar,Tem/Temra cytotoxic T cells,3589,3029,124040,-0.2446660503501004
+wbc,scar,Type 17 helper T cells,9,0,124040,-3.321928094887362
+wbc,scar,Epithelial cells,3,2,124040,-0.4150374992788438
+wbc,scar,Pro-B cells,3,2,124040,-0.4150374992788438
+wbc,scar,Early erythroid,1,0,124040,-1.0
+wbc,scar,MEMP,2,2,124040,0.0
+wbc,scar,Mono-mac,4,3,124040,-0.3219280948873623
+wbc,scar,Transitional B cells,3,2,124040,-0.4150374992788438
+wbc,scar,pDC,312,306,124040,-0.027924001562438985
+wbc,scar,Cycling T cells,1,0,124040,-1.0
+wbc,scar,Kidney-resident macrophages,0,1,124040,1.0
+wbc,scar,Tem/Effector helper T cells,886,790,124040,-0.16525640982827206
+wbc,scar,CMP,1,3,124040,1.0
+wbc,scar,DC3,2,0,124040,-1.5849625007211563
+wbc,scar,Kupffer cells,5,0,124040,-2.584962500721156
+wbc,scar,Cycling B cells,0,1,124040,1.0
+wbc,scar,Intermediate macrophages,2119,995,124040,-1.0898466173824806
+wbc,scar,Tcm/Naive cytotoxic T cells,831,129,124040,-2.678071905112638
+wbc,scar,Migratory DCs,19,1,124040,-3.321928094887362
+wbc,scar,Age-associated B cells,165,100,124040,-0.71682794859513
+wbc,scar,Treg(diff),29,9,124040,-1.5849625007211563
+wbc,scar,Regulatory T cells,1543,1371,124040,-0.17039227109526803
+wbc,scar,CD16- NK cells,43,1,124040,-4.459431618637297
+wbc,scar,Memory B cells,380,42,124040,-3.147382432791224
+wbc,scar,Mast cells,583,499,124040,-0.2240402742179302
+wbc,scar,Double-positive thymocytes,34,33,124040,-0.04182017569462706
+wbc,scar,ILC1,0,2,124040,1.584962500721156
+wbc,scar,Erythrophagocytic macrophages,0,2,124040,1.584962500721156
+wbc,scar,Neutrophils,5,10,124040,0.874469117916141
+wbc,scar,Megakaryocytes/platelets,41,27,124040,-0.5849625007211563
+wbc,scar,Non-classical monocytes,1615,1703,124040,0.07649813747404358
+wbc,scar,ILC,3,0,124040,-2.0
+wbc,scar,Naive B cells,938,985,124040,0.07046248872413693
+wbc,scar,CD16+ NK cells,5030,5675,124040,0.1740293997750489
+wbc,scar,MAIT cells,747,220,124040,-1.7589919004962051
+wbc,scar,Early lymphoid/T lymphoid,0,1,124040,1.0
+wbc,scar,Classical monocytes,37446,40025,124040,0.09608730278063272
+wbc,scar,Proliferative germinal center B cells,0,5,124040,2.584962500721156
+wbc,scar,DC2,204,145,124040,-0.4896555406254289
+wbc,scar,Trm cytotoxic T cells,51,3,124040,-3.700439718141092
+wbc,scar,Transitional NK,7,1,124040,-2.0
+wbc,scar,Macrophages,488,508,124040,0.05783119112346144
+wbc,scar,Plasmablasts,3,0,124040,-2.0
+wbc,scar,Tcm/Naive helper T cells,12734,10555,124040,-0.27073570383528867
+wbc,scar,Myelocytes,2,3,124040,0.41503749927884376
+wbc,scar,Follicular helper T cells,2,0,124040,-1.5849625007211563

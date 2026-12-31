@@ -1,0 +1,17 @@
+dataset,batch,n_cells,rho,pct_removed
+wbc,Neutrophils_Baseline_Pool,10165,0.026,2.6
+wbc,Neutrophils_4h_Donor1,3481,0.021,2.098
+wbc,Neutrophils_4h_Donor2,5003,0.016,1.595
+wbc,Neutrophils_20hours_Donor1_Donor2,13376,0.06,6.0
+wbc,C1_Baseline,17638,0.029,2.902
+wbc,C2_2hours,19141,0.021,2.099
+wbc,C3_6hours_donor1,15203,0.022,2.202
+wbc,C4_6hours_donor2,14527,0.03,3.002
+wbc,C5_24hours_donor1,14152,0.017,1.699
+wbc,C6_24hours_donor2,11354,0.029,2.901
+wbc,pooled,124040,0.024,2.401
+bd_pbmc,GSM9314822,78457,,
+bd_pbmc,GSM9314824,69499,,
+bd_pbmc,GSM9314826,74211,0.103,10.298
+bd_pbmc,GSM9314828,60642,0.095,9.501
+bd_pbmc,pooled,282809,0.096,9.6

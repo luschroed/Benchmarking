@@ -123,7 +123,7 @@
  xtable             1.8-8    2026-02-22 [1] CRAN (R 4.5.2)
  zoo                1.8-15   2025-12-15 [1] CRAN (R 4.5.2)
 
- [1] /home/luschroe/miniconda3/envs/benchmarking/lib/R/library
+ [1] ~/miniconda3/envs/benchmarking/lib/R/library
  * ── Packages attached to the search path.
 
 ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────

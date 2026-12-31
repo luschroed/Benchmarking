@@ -1,0 +1,28 @@
+Comparison,Tool,DE genes,Kept (%),"Kept, other cell types","Kept, remaining",Lost / gained,Not supported,Reversed,ρ,Counts left (%)
+"PFC, Excitatory neurons",Uncorrected,"2,409",,399 / 399,"2,010 / 2,010",,,,,
+"PFC, Excitatory neurons","CellBender, pooled","2,252",87.8,336 / 399,"1,778 / 2,010",295 / 138,1,0,0.997,89.2 / 91.5
+"PFC, Excitatory neurons","CellBender, separate","2,295",92.6,322 / 399,"1,909 / 2,010",178 / 64,2,0,0.995,93.6 / 94.1
+"PFC, Excitatory neurons","SoupX, pooled","2,435",98.7,391 / 399,"1,987 / 2,010",31 / 57,0,0,1.000,97.1 / 96.8
+"PFC, Excitatory neurons","SoupX, separate","2,406",89.4,310 / 399,"1,843 / 2,010",256 / 253,11,0,0.987,84.6 / 75.1
+"PFC, Excitatory neurons","DecontX, pooled","2,756",87.5,252 / 399,"1,856 / 2,010",301 / 648,6,0,0.994,71.3 / 75.4
+"PFC, Excitatory neurons","DecontX, separate","1,842",71.0,199 / 399,"1,511 / 2,010",699 / 132,10,0,0.953,76.9 / 68.4
+"PFC, Excitatory neurons","scAR, pooled","2,414",55.0,196 / 399,"1,130 / 2,010","1,083 / 1,088",128,6,0.913,52.3 / 39.3
+"PFC, Excitatory neurons","scAR, separate",849,25.6,97 / 399,"520 / 2,010","1,792 / 232",33,0,0.881,42.8 / 35.4
+"PFC, Astrocytes",Uncorrected,617,,127 / 127,490 / 490,,,,,
+"PFC, Astrocytes","CellBender, pooled",909,69.4,59 / 127,369 / 490,189 / 481,26,0,0.951,53.1 / 44.8
+"PFC, Astrocytes","CellBender, separate",597,55.6,63 / 127,280 / 490,274 / 254,19,0,0.914,67.9 / 45.1
+"PFC, Astrocytes","SoupX, pooled",597,95.1,110 / 127,477 / 490,30 / 10,0,0,1.000,96.7 / 96.3
+"PFC, Astrocytes","SoupX, separate",687,87.5,96 / 127,444 / 490,77 / 147,1,0,0.986,76.3 / 66.7
+"PFC, Astrocytes","DecontX, pooled",983,80.1,65 / 127,429 / 490,123 / 489,31,0,0.970,67.8 / 43.0
+"PFC, Astrocytes","DecontX, separate",372,51.7,35 / 127,284 / 490,298 / 53,2,0,0.935,66.6 / 52.2
+"PFC, Astrocytes","scAR, pooled",780,27.1,31 / 127,136 / 490,450 / 613,210,7,0.559,57.6 / 30.1
+"PFC, Astrocytes","scAR, separate",304,25.6,20 / 127,138 / 490,459 / 146,8,0,0.781,40.1 / 30.4
+"PFC, Microglia",Uncorrected,340,,43 / 43,297 / 297,,,,,
+"PFC, Microglia","CellBender, pooled",607,33.8,14 / 43,101 / 297,225 / 492,83,0,0.918,62.2 / 35.9
+"PFC, Microglia","CellBender, separate",378,32.4,12 / 43,98 / 297,230 / 268,15,0,0.895,65.0 / 38.1
+"PFC, Microglia","SoupX, pooled",298,87.1,38 / 43,258 / 297,44 / 2,0,0,0.999,97.9 / 97.5
+"PFC, Microglia","SoupX, separate",429,84.4,33 / 43,254 / 297,53 / 142,0,0,0.993,85.9 / 77.6
+"PFC, Microglia","DecontX, pooled",335,32.9,27 / 43,85 / 297,228 / 223,15,0,0.965,71.2 / 79.6
+"PFC, Microglia","DecontX, separate",133,23.8,4 / 43,77 / 297,259 / 52,2,0,0.964,75.0 / 54.9
+"PFC, Microglia","scAR, pooled",579,19.7,14 / 43,53 / 297,273 / 512,322,16,0.330,87.5 / 34.6
+"PFC, Microglia","scAR, separate",174,18.8,9 / 43,55 / 297,276 / 110,0,0,0.877,43.1 / 28.3

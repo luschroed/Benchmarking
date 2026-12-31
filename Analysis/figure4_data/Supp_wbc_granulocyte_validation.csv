@@ -1,0 +1,17 @@
+label,"CellTypist, uncorrected","CellTypist, scAR","CellTypist, scAR clipped","Azimuth, uncorrected","Azimuth, scAR"
+T cells,107,0,109,0,0
+ILC,6,0,4,0,0
+Monocytes,5,0,3,0,0
+B cells,2,0,0,0,0
+Plasma cells,1,0,0,0,0
+Granulocytes,0,121,0,0,0
+Macrophages,0,0,4,0,0
+Double-positive thymocytes,0,0,1,0,0
+T cell,0,0,0,99,5
+Inconsistent hierarchy,0,0,0,8,53
+Granulocyte,0,0,0,6,53
+NK cell,0,0,0,4,1
+B cell,0,0,0,3,5
+Unassigned,0,0,0,1,0
+Monocyte,0,0,0,0,2
+Macrophage,0,0,0,0,2

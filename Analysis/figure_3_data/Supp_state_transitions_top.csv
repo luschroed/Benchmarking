@@ -1,0 +1,818 @@
+dataset,tool,major_class,uncorrected,corrected,n,pct_of_class
+pbmc,cellbender,T cells,Tem/Effector helper T cells,Tcm/Naive helper T cells,85,0.473
+pbmc,cellbender,T cells,Tcm/Naive helper T cells,Tem/Effector helper T cells,59,0.328
+pbmc,cellbender,T cells,Regulatory T cells,Tcm/Naive helper T cells,57,0.317
+pbmc,cellbender,T cells,Tem/Temra cytotoxic T cells,Tem/Trm cytotoxic T cells,28,0.156
+pbmc,cellbender,T cells,Tem/Trm cytotoxic T cells,Tem/Temra cytotoxic T cells,25,0.139
+pbmc,cellbender,Monocytes,Non-classical monocytes,Classical monocytes,13,0.117
+pbmc,cellbender,Monocytes,Classical monocytes,Non-classical monocytes,8,0.072
+pbmc,cellbender,Monocytes,Monocytes,Classical monocytes,3,0.027
+pbmc,cellbender,Monocytes,DC2,Classical monocytes,2,0.018
+pbmc,cellbender,Monocytes,Non-classical monocytes,CD16+ NK cells,1,0.009
+pbmc,cellbender,ILC,CD16- NK cells,CD16+ NK cells,28,0.638
+pbmc,cellbender,ILC,CD16+ NK cells,Tem/Temra cytotoxic T cells,21,0.479
+pbmc,cellbender,ILC,Tem/Temra cytotoxic T cells,CD16+ NK cells,15,0.342
+pbmc,cellbender,ILC,NK cells,CD16- NK cells,11,0.251
+pbmc,cellbender,ILC,CD16+ NK cells,NK cells,8,0.182
+pbmc,cellbender,B cells,Naive B cells,Memory B cells,59,1.375
+pbmc,cellbender,B cells,Memory B cells,Naive B cells,13,0.303
+pbmc,cellbender,B cells,Age-associated B cells,Naive B cells,11,0.256
+pbmc,cellbender,B cells,Transitional B cells,Naive B cells,8,0.186
+pbmc,cellbender,B cells,Age-associated B cells,Memory B cells,6,0.14
+pbmc,cellbender,DC,Classical monocytes,DC2,1,0.315
+pbmc,cellbender,DC,DC2,Classical monocytes,1,0.315
+pbmc,cellbender,DC,Classical monocytes,DC1,0,0.0
+pbmc,cellbender,DC,Classical monocytes,Non-classical monocytes,0,0.0
+pbmc,cellbender,DC,DC1,Classical monocytes,0,0.0
+pbmc,soupx,T cells,Tem/Effector helper T cells,Tcm/Naive helper T cells,87,0.481
+pbmc,soupx,T cells,Tcm/Naive helper T cells,Tem/Effector helper T cells,46,0.254
+pbmc,soupx,T cells,Tem/Temra cytotoxic T cells,Tem/Trm cytotoxic T cells,37,0.205
+pbmc,soupx,T cells,Regulatory T cells,Tcm/Naive helper T cells,26,0.144
+pbmc,soupx,T cells,Tem/Trm cytotoxic T cells,Tem/Effector helper T cells,24,0.133
+pbmc,soupx,Monocytes,Classical monocytes,Non-classical monocytes,16,0.143
+pbmc,soupx,Monocytes,Non-classical monocytes,Classical monocytes,10,0.089
+pbmc,soupx,Monocytes,DC2,Classical monocytes,2,0.018
+pbmc,soupx,Monocytes,Monocytes,Non-classical monocytes,2,0.018
+pbmc,soupx,Monocytes,Monocytes,Classical monocytes,2,0.018
+pbmc,soupx,ILC,Tem/Temra cytotoxic T cells,CD16+ NK cells,27,0.609
+pbmc,soupx,ILC,CD16- NK cells,CD16+ NK cells,15,0.339
+pbmc,soupx,ILC,CD16+ NK cells,NK cells,12,0.271
+pbmc,soupx,ILC,CD16+ NK cells,CD16- NK cells,9,0.203
+pbmc,soupx,ILC,CD16+ NK cells,Tem/Temra cytotoxic T cells,8,0.181
+pbmc,soupx,B cells,Naive B cells,Memory B cells,28,0.651
+pbmc,soupx,B cells,Memory B cells,Naive B cells,14,0.326
+pbmc,soupx,B cells,Transitional B cells,Naive B cells,4,0.093
+pbmc,soupx,B cells,Age-associated B cells,Naive B cells,4,0.093
+pbmc,soupx,B cells,Age-associated B cells,Memory B cells,3,0.07
+pbmc,soupx,DC,Classical monocytes,DC2,4,1.266
+pbmc,soupx,DC,DC2,Classical monocytes,2,0.633
+pbmc,soupx,DC,Classical monocytes,DC1,0,0.0
+pbmc,soupx,DC,Classical monocytes,Non-classical monocytes,0,0.0
+pbmc,soupx,DC,DC1,Classical monocytes,0,0.0
+pbmc,decontx,T cells,Tem/Effector helper T cells,Tcm/Naive helper T cells,79,0.437
+pbmc,decontx,T cells,Regulatory T cells,Tcm/Naive helper T cells,35,0.194
+pbmc,decontx,T cells,Tem/Trm cytotoxic T cells,Tem/Temra cytotoxic T cells,32,0.177
+pbmc,decontx,T cells,Tcm/Naive helper T cells,Tem/Effector helper T cells,31,0.172
+pbmc,decontx,T cells,Tem/Trm cytotoxic T cells,Tcm/Naive helper T cells,28,0.155
+pbmc,decontx,Monocytes,Non-classical monocytes,Classical monocytes,38,0.34
+pbmc,decontx,Monocytes,DC2,Classical monocytes,5,0.045
+pbmc,decontx,Monocytes,Classical monocytes,Non-classical monocytes,4,0.036
+pbmc,decontx,Monocytes,Naive B cells,Classical monocytes,4,0.036
+pbmc,decontx,Monocytes,CD16+ NK cells,Classical monocytes,2,0.018
+pbmc,decontx,ILC,CD16- NK cells,CD16+ NK cells,23,0.529
+pbmc,decontx,ILC,Tem/Temra cytotoxic T cells,CD16+ NK cells,23,0.529
+pbmc,decontx,ILC,NK cells,CD16+ NK cells,13,0.299
+pbmc,decontx,ILC,CD16- NK cells,NK cells,9,0.207
+pbmc,decontx,ILC,CD16+ NK cells,NK cells,9,0.207
+pbmc,decontx,B cells,Naive B cells,Memory B cells,15,0.352
+pbmc,decontx,B cells,Memory B cells,Naive B cells,9,0.211
+pbmc,decontx,B cells,CD16+ NK cells,Naive B cells,8,0.188
+pbmc,decontx,B cells,Age-associated B cells,Naive B cells,5,0.117
+pbmc,decontx,B cells,Transitional B cells,Naive B cells,4,0.094
+pbmc,decontx,DC,DC2,Classical monocytes,14,4.861
+pbmc,decontx,DC,DC1,DC2,1,0.347
+pbmc,decontx,DC,DC2,ILC3,1,0.347
+pbmc,decontx,DC,Classical monocytes,DC1,0,0.0
+pbmc,decontx,DC,Classical monocytes,DC2,0,0.0
+pbmc,sccdc,T cells,Tcm/Naive helper T cells,Tem/Effector helper T cells,715,3.971
+pbmc,sccdc,T cells,Tem/Trm cytotoxic T cells,Tem/Temra cytotoxic T cells,212,1.177
+pbmc,sccdc,T cells,Tcm/Naive helper T cells,Regulatory T cells,175,0.972
+pbmc,sccdc,T cells,Tem/Trm cytotoxic T cells,Tem/Effector helper T cells,139,0.772
+pbmc,sccdc,T cells,Tcm/Naive helper T cells,Monocytes,35,0.194
+pbmc,sccdc,Monocytes,Classical monocytes,Monocytes,79,0.707
+pbmc,sccdc,Monocytes,Classical monocytes,Non-classical monocytes,38,0.34
+pbmc,sccdc,Monocytes,Non-classical monocytes,Monocytes,17,0.152
+pbmc,sccdc,Monocytes,Classical monocytes,Naive B cells,6,0.054
+pbmc,sccdc,Monocytes,Classical monocytes,Regulatory T cells,3,0.027
+pbmc,sccdc,ILC,CD16+ NK cells,Tem/Temra cytotoxic T cells,109,2.459
+pbmc,sccdc,ILC,CD16+ NK cells,NK cells,85,1.917
+pbmc,sccdc,ILC,CD16- NK cells,NK cells,60,1.353
+pbmc,sccdc,ILC,CD16+ NK cells,CD16- NK cells,15,0.338
+pbmc,sccdc,ILC,ILC3,NK cells,10,0.226
+pbmc,sccdc,B cells,Memory B cells,Naive B cells,189,4.398
+pbmc,sccdc,B cells,Age-associated B cells,Naive B cells,21,0.489
+pbmc,sccdc,B cells,Transitional B cells,Naive B cells,8,0.186
+pbmc,sccdc,B cells,CD16+ NK cells,Naive B cells,5,0.116
+pbmc,sccdc,B cells,Memory B cells,Mono-mac,3,0.07
+pbmc,sccdc,DC,Classical monocytes,DC2,6,1.893
+pbmc,sccdc,DC,DC2,Monocytes,3,0.946
+pbmc,sccdc,DC,Classical monocytes,DC1,0,0.0
+pbmc,sccdc,DC,Classical monocytes,Monocytes,0,0.0
+pbmc,sccdc,DC,Classical monocytes,Non-classical monocytes,0,0.0
+pbmc,scar,T cells,Tcm/Naive helper T cells,Tem/Effector helper T cells,500,2.783
+pbmc,scar,T cells,Tem/Effector helper T cells,Tcm/Naive helper T cells,183,1.019
+pbmc,scar,T cells,Tem/Temra cytotoxic T cells,Tem/Trm cytotoxic T cells,151,0.841
+pbmc,scar,T cells,Tem/Trm cytotoxic T cells,Tem/Temra cytotoxic T cells,147,0.818
+pbmc,scar,T cells,Tem/Trm cytotoxic T cells,Tem/Effector helper T cells,119,0.662
+pbmc,scar,Monocytes,Classical monocytes,Non-classical monocytes,154,1.394
+pbmc,scar,Monocytes,Non-classical monocytes,Classical monocytes,50,0.453
+pbmc,scar,Monocytes,Monocytes,Classical monocytes,6,0.054
+pbmc,scar,Monocytes,Classical monocytes,DC2,3,0.027
+pbmc,scar,Monocytes,CD16+ NK cells,Classical monocytes,3,0.027
+pbmc,scar,ILC,CD16+ NK cells,Tem/Temra cytotoxic T cells,139,3.218
+pbmc,scar,ILC,Tem/Temra cytotoxic T cells,CD16+ NK cells,103,2.384
+pbmc,scar,ILC,CD16- NK cells,CD16+ NK cells,102,2.361
+pbmc,scar,ILC,CD16+ NK cells,CD16- NK cells,90,2.083
+pbmc,scar,ILC,CD16- NK cells,NK cells,52,1.204
+pbmc,scar,B cells,Memory B cells,Naive B cells,213,4.975
+pbmc,scar,B cells,Naive B cells,Memory B cells,140,3.27
+pbmc,scar,B cells,Age-associated B cells,Memory B cells,30,0.701
+pbmc,scar,B cells,Age-associated B cells,Naive B cells,22,0.514
+pbmc,scar,B cells,CD16+ NK cells,Naive B cells,11,0.257
+pbmc,scar,DC,Classical monocytes,DC2,18,5.751
+pbmc,scar,DC,DC2,Classical monocytes,2,0.639
+pbmc,scar,DC,Non-classical monocytes,DC2,1,0.319
+pbmc,scar,DC,Classical monocytes,DC1,0,0.0
+pbmc,scar,DC,DC1,Classical monocytes,0,0.0
+pbmc,cellclear,T cells,Tcm/Naive helper T cells,Tem/Effector helper T cells,213,1.194
+pbmc,cellclear,T cells,Tcm/Naive helper T cells,Tem/Trm cytotoxic T cells,86,0.482
+pbmc,cellclear,T cells,Tcm/Naive helper T cells,Regulatory T cells,75,0.421
+pbmc,cellclear,T cells,Tcm/Naive helper T cells,Type 1 helper T cells,70,0.392
+pbmc,cellclear,T cells,Tem/Effector helper T cells,Type 1 helper T cells,63,0.353
+pbmc,cellclear,Monocytes,Non-classical monocytes,Classical monocytes,48,0.432
+pbmc,cellclear,Monocytes,Classical monocytes,Monocytes,5,0.045
+pbmc,cellclear,Monocytes,Classical monocytes,Naive B cells,5,0.045
+pbmc,cellclear,Monocytes,DC2,Classical monocytes,3,0.027
+pbmc,cellclear,Monocytes,Non-classical monocytes,Monocytes,3,0.027
+pbmc,cellclear,ILC,Tem/Temra cytotoxic T cells,CD16+ NK cells,82,1.869
+pbmc,cellclear,ILC,CD16- NK cells,CD16+ NK cells,57,1.299
+pbmc,cellclear,ILC,NK cells,CD16+ NK cells,37,0.843
+pbmc,cellclear,ILC,NK cells,CD16- NK cells,16,0.365
+pbmc,cellclear,ILC,ILC3,CD16+ NK cells,8,0.182
+pbmc,cellclear,B cells,Memory B cells,Naive B cells,374,8.706
+pbmc,cellclear,B cells,Age-associated B cells,Naive B cells,22,0.512
+pbmc,cellclear,B cells,Transitional B cells,Naive B cells,9,0.209
+pbmc,cellclear,B cells,Memory B cells,Age-associated B cells,6,0.14
+pbmc,cellclear,B cells,Tcm/Naive helper T cells,Naive B cells,5,0.116
+pbmc,cellclear,DC,DC2,Classical monocytes,6,2.007
+pbmc,cellclear,DC,Classical monocytes,DC1,0,0.0
+pbmc,cellclear,DC,Classical monocytes,DC2,0,0.0
+pbmc,cellclear,DC,DC1,Classical monocytes,0,0.0
+pbmc,cellclear,DC,DC1,DC2,0,0.0
+bd_pbmc,cellbender,T cells,Memory B cells,Tcm/Naive helper T cells,1071,1.074
+bd_pbmc,cellbender,T cells,Tem/Temra cytotoxic T cells,Tcm/Naive helper T cells,973,0.975
+bd_pbmc,cellbender,T cells,Classical monocytes,Tcm/Naive helper T cells,740,0.742
+bd_pbmc,cellbender,T cells,Tem/Trm cytotoxic T cells,Tcm/Naive helper T cells,712,0.714
+bd_pbmc,cellbender,T cells,NK cells,Tem/Temra cytotoxic T cells,646,0.648
+bd_pbmc,cellbender,Monocytes,Monocytes,Classical monocytes,141,0.15
+bd_pbmc,cellbender,Monocytes,Classical monocytes,Non-classical monocytes,125,0.133
+bd_pbmc,cellbender,Monocytes,Non-classical monocytes,Classical monocytes,94,0.1
+bd_pbmc,cellbender,Monocytes,Macrophages,Classical monocytes,83,0.088
+bd_pbmc,cellbender,Monocytes,Monocytes,Non-classical monocytes,57,0.061
+bd_pbmc,cellbender,B cells,Naive B cells,Memory B cells,405,1.094
+bd_pbmc,cellbender,B cells,Memory B cells,Naive B cells,391,1.056
+bd_pbmc,cellbender,B cells,Tem/Temra cytotoxic T cells,Naive B cells,130,0.351
+bd_pbmc,cellbender,B cells,Classical monocytes,Naive B cells,113,0.305
+bd_pbmc,cellbender,B cells,Tem/Trm cytotoxic T cells,Naive B cells,101,0.273
+bd_pbmc,cellbender,ILC,CD16+ NK cells,NK cells,447,2.289
+bd_pbmc,cellbender,ILC,NK cells,CD16+ NK cells,299,1.531
+bd_pbmc,cellbender,ILC,Tem/Temra cytotoxic T cells,NK cells,209,1.07
+bd_pbmc,cellbender,ILC,NK cells,Tem/Temra cytotoxic T cells,156,0.799
+bd_pbmc,cellbender,ILC,CD16+ NK cells,Tem/Temra cytotoxic T cells,146,0.748
+bd_pbmc,cellbender,Macrophages,Macrophages,Classical monocytes,70,0.976
+bd_pbmc,cellbender,Macrophages,Classical monocytes,Myelocytes,17,0.237
+bd_pbmc,cellbender,Macrophages,Tcm/Naive helper T cells,Classical monocytes,14,0.195
+bd_pbmc,cellbender,Macrophages,Memory B cells,Classical monocytes,13,0.181
+bd_pbmc,cellbender,Macrophages,CD16+ NK cells,Classical monocytes,12,0.167
+bd_pbmc,cellbender,DC,DC2,Classical monocytes,22,0.706
+bd_pbmc,cellbender,DC,Classical monocytes,DC2,16,0.514
+bd_pbmc,cellbender,DC,Naive B cells,DC2,5,0.161
+bd_pbmc,cellbender,DC,Erythrophagocytic macrophages,DC2,4,0.128
+bd_pbmc,cellbender,DC,Macrophages,DC2,4,0.128
+bd_pbmc,cellbender,Myelocytes,Myelocytes,Classical monocytes,44,4.922
+bd_pbmc,cellbender,Myelocytes,Classical monocytes,Myelocytes,35,3.915
+bd_pbmc,cellbender,Myelocytes,Tcm/Naive helper T cells,Myelocytes,9,1.007
+bd_pbmc,cellbender,Myelocytes,Memory B cells,Myelocytes,5,0.559
+bd_pbmc,cellbender,Myelocytes,NK cells,Classical monocytes,3,0.336
+bd_pbmc,cellbender,pDC,pDC,Tcm/Naive helper T cells,3,0.409
+bd_pbmc,cellbender,pDC,Tcm/Naive helper T cells,pDC,3,0.409
+bd_pbmc,cellbender,pDC,pDC,Classical monocytes,3,0.409
+bd_pbmc,cellbender,pDC,pDC,Tem/Trm cytotoxic T cells,1,0.136
+bd_pbmc,cellbender,pDC,CD16+ NK cells,pDC,1,0.136
+bd_pbmc,cellbender,Mono-mac,Mono-mac,Classical monocytes,4,1.18
+bd_pbmc,cellbender,Mono-mac,Classical monocytes,Mono-mac,1,0.295
+bd_pbmc,cellbender,Mono-mac,Tem/Temra cytotoxic T cells,Tem/Trm cytotoxic T cells,1,0.295
+bd_pbmc,cellbender,Mono-mac,Monocytes,Classical monocytes,1,0.295
+bd_pbmc,cellbender,Mono-mac,NK cells,Naive B cells,1,0.295
+bd_pbmc,cellbender,Plasma cells,Classical monocytes,Plasma cells,4,1.762
+bd_pbmc,cellbender,Plasma cells,Plasma cells,Tem/Temra cytotoxic T cells,1,0.441
+bd_pbmc,cellbender,Plasma cells,Plasma cells,Age-associated B cells,1,0.441
+bd_pbmc,cellbender,Plasma cells,Tem/Temra cytotoxic T cells,Plasma cells,1,0.441
+bd_pbmc,cellbender,Plasma cells,NK cells,Naive B cells,1,0.441
+bd_pbmc,soupx,T cells,Tem/Temra cytotoxic T cells,Tcm/Naive helper T cells,1149,1.099
+bd_pbmc,soupx,T cells,Tem/Temra cytotoxic T cells,NK cells,776,0.742
+bd_pbmc,soupx,T cells,Tem/Trm cytotoxic T cells,Tcm/Naive helper T cells,712,0.681
+bd_pbmc,soupx,T cells,Memory B cells,Tcm/Naive helper T cells,690,0.66
+bd_pbmc,soupx,T cells,Classical monocytes,Tcm/Naive helper T cells,676,0.647
+bd_pbmc,soupx,Monocytes,Classical monocytes,Non-classical monocytes,463,0.515
+bd_pbmc,soupx,Monocytes,Non-classical monocytes,Classical monocytes,396,0.441
+bd_pbmc,soupx,Monocytes,Monocytes,Classical monocytes,352,0.392
+bd_pbmc,soupx,Monocytes,Macrophages,Classical monocytes,236,0.263
+bd_pbmc,soupx,Monocytes,Classical monocytes,Monocytes,220,0.245
+bd_pbmc,soupx,B cells,Naive B cells,Memory B cells,473,1.224
+bd_pbmc,soupx,B cells,Memory B cells,Naive B cells,399,1.033
+bd_pbmc,soupx,B cells,Tem/Temra cytotoxic T cells,Naive B cells,220,0.569
+bd_pbmc,soupx,B cells,Classical monocytes,Naive B cells,186,0.481
+bd_pbmc,soupx,B cells,CD16+ NK cells,Naive B cells,143,0.37
+bd_pbmc,soupx,ILC,CD16+ NK cells,NK cells,504,2.527
+bd_pbmc,soupx,ILC,Tem/Temra cytotoxic T cells,NK cells,255,1.279
+bd_pbmc,soupx,ILC,NK cells,CD16+ NK cells,225,1.128
+bd_pbmc,soupx,ILC,CD16+ NK cells,Tem/Temra cytotoxic T cells,201,1.008
+bd_pbmc,soupx,ILC,Tem/Temra cytotoxic T cells,CD16+ NK cells,159,0.797
+bd_pbmc,soupx,Macrophages,Macrophages,Classical monocytes,84,1.198
+bd_pbmc,soupx,Macrophages,Classical monocytes,Macrophages,75,1.07
+bd_pbmc,soupx,Macrophages,Tem/Temra cytotoxic T cells,Classical monocytes,26,0.371
+bd_pbmc,soupx,Macrophages,Classical monocytes,Tcm/Naive helper T cells,26,0.371
+bd_pbmc,soupx,Macrophages,CD16+ NK cells,Classical monocytes,25,0.357
+bd_pbmc,soupx,DC,Classical monocytes,DC2,66,2.274
+bd_pbmc,soupx,DC,DC2,Classical monocytes,35,1.206
+bd_pbmc,soupx,DC,Macrophages,DC2,23,0.793
+bd_pbmc,soupx,DC,DC2,DC,9,0.31
+bd_pbmc,soupx,DC,DC2,Naive B cells,8,0.276
+bd_pbmc,soupx,Myelocytes,Classical monocytes,Myelocytes,49,5.537
+bd_pbmc,soupx,Myelocytes,Myelocytes,Classical monocytes,26,2.938
+bd_pbmc,soupx,Myelocytes,Tem/Temra cytotoxic T cells,Classical monocytes,4,0.452
+bd_pbmc,soupx,Myelocytes,Myelocytes,Tcm/Naive helper T cells,4,0.452
+bd_pbmc,soupx,Myelocytes,Macrophages,Myelocytes,3,0.339
+bd_pbmc,soupx,pDC,pDC,Classical monocytes,11,1.711
+bd_pbmc,soupx,pDC,Classical monocytes,pDC,6,0.933
+bd_pbmc,soupx,pDC,pDC,Memory B cells,4,0.622
+bd_pbmc,soupx,pDC,pDC,Naive B cells,3,0.467
+bd_pbmc,soupx,pDC,CD16+ NK cells,pDC,3,0.467
+bd_pbmc,soupx,Plasma cells,Classical monocytes,Plasma cells,4,1.923
+bd_pbmc,soupx,Plasma cells,Plasmablasts,Plasma cells,4,1.923
+bd_pbmc,soupx,Plasma cells,Plasma cells,Plasmablasts,3,1.442
+bd_pbmc,soupx,Plasma cells,Plasma cells,Tem/Temra cytotoxic T cells,2,0.962
+bd_pbmc,soupx,Plasma cells,Plasma cells,Tcm/Naive helper T cells,2,0.962
+bd_pbmc,decontx,T cells,Classical monocytes,Tcm/Naive helper T cells,751,0.771
+bd_pbmc,decontx,T cells,Memory B cells,Tcm/Naive helper T cells,680,0.698
+bd_pbmc,decontx,T cells,Tem/Temra cytotoxic T cells,Tcm/Naive helper T cells,648,0.665
+bd_pbmc,decontx,T cells,NK cells,Tem/Temra cytotoxic T cells,498,0.511
+bd_pbmc,decontx,T cells,Naive B cells,Tcm/Naive helper T cells,438,0.45
+bd_pbmc,decontx,Monocytes,Monocytes,Classical monocytes,1105,1.186
+bd_pbmc,decontx,Monocytes,Tem/Temra cytotoxic T cells,Classical monocytes,658,0.706
+bd_pbmc,decontx,Monocytes,Macrophages,Classical monocytes,600,0.644
+bd_pbmc,decontx,Monocytes,Naive B cells,Classical monocytes,540,0.58
+bd_pbmc,decontx,Monocytes,CD16+ NK cells,Classical monocytes,494,0.53
+bd_pbmc,decontx,B cells,Tem/Temra cytotoxic T cells,Naive B cells,391,1.11
+bd_pbmc,decontx,B cells,Memory B cells,Naive B cells,323,0.917
+bd_pbmc,decontx,B cells,CD16+ NK cells,Naive B cells,294,0.835
+bd_pbmc,decontx,B cells,Naive B cells,Memory B cells,293,0.832
+bd_pbmc,decontx,B cells,Tem/Temra cytotoxic T cells,Memory B cells,209,0.593
+bd_pbmc,decontx,ILC,CD16+ NK cells,NK cells,599,3.524
+bd_pbmc,decontx,ILC,CD16+ NK cells,Tem/Temra cytotoxic T cells,191,1.124
+bd_pbmc,decontx,ILC,NK cells,CD16+ NK cells,178,1.047
+bd_pbmc,decontx,ILC,CD16+ NK cells,Tcm/Naive helper T cells,127,0.747
+bd_pbmc,decontx,ILC,NK cells,Tem/Temra cytotoxic T cells,120,0.706
+bd_pbmc,decontx,Macrophages,Macrophages,Classical monocytes,225,4.334
+bd_pbmc,decontx,Macrophages,Tem/Temra cytotoxic T cells,Classical monocytes,81,1.56
+bd_pbmc,decontx,Macrophages,CD16+ NK cells,Classical monocytes,67,1.29
+bd_pbmc,decontx,Macrophages,Naive B cells,Classical monocytes,66,1.271
+bd_pbmc,decontx,Macrophages,Monocytes,Classical monocytes,43,0.828
+bd_pbmc,decontx,DC,DC2,Classical monocytes,82,2.922
+bd_pbmc,decontx,DC,Macrophages,DC2,28,0.998
+bd_pbmc,decontx,DC,Tem/Temra cytotoxic T cells,DC2,21,0.748
+bd_pbmc,decontx,DC,Classical monocytes,DC2,19,0.677
+bd_pbmc,decontx,DC,Naive B cells,DC2,16,0.57
+bd_pbmc,decontx,Myelocytes,Myelocytes,Classical monocytes,41,4.561
+bd_pbmc,decontx,Myelocytes,Classical monocytes,Myelocytes,17,1.891
+bd_pbmc,decontx,Myelocytes,NK cells,Myelocytes,10,1.112
+bd_pbmc,decontx,Myelocytes,Tcm/Naive helper T cells,Myelocytes,7,0.779
+bd_pbmc,decontx,Myelocytes,Tem/Temra cytotoxic T cells,Classical monocytes,6,0.667
+bd_pbmc,decontx,pDC,pDC,Classical monocytes,17,3.803
+bd_pbmc,decontx,pDC,pDC,Memory B cells,6,1.342
+bd_pbmc,decontx,pDC,pDC,Naive B cells,5,1.119
+bd_pbmc,decontx,pDC,pDC,Tcm/Naive helper T cells,3,0.671
+bd_pbmc,decontx,pDC,pDC,Non-classical monocytes,3,0.671
+bd_pbmc,sccdc,Monocytes,Classical monocytes,Monocytes,1416,1.494
+bd_pbmc,sccdc,Monocytes,Classical monocytes,NK cells,551,0.582
+bd_pbmc,sccdc,Monocytes,Non-classical monocytes,Monocytes,414,0.437
+bd_pbmc,sccdc,Monocytes,Non-classical monocytes,Classical monocytes,321,0.339
+bd_pbmc,sccdc,Monocytes,Non-classical monocytes,NK cells,220,0.232
+bd_pbmc,sccdc,T cells,Tem/Temra cytotoxic T cells,NK cells,5161,6.098
+bd_pbmc,sccdc,T cells,Tcm/Naive helper T cells,NK cells,2400,2.836
+bd_pbmc,sccdc,T cells,Tem/Temra cytotoxic T cells,Tem/Trm cytotoxic T cells,1052,1.243
+bd_pbmc,sccdc,T cells,Tem/Trm cytotoxic T cells,NK cells,1021,1.206
+bd_pbmc,sccdc,T cells,Memory B cells,NK cells,897,1.06
+bd_pbmc,sccdc,B cells,Memory B cells,Naive B cells,948,2.596
+bd_pbmc,sccdc,B cells,Memory B cells,NK cells,774,2.12
+bd_pbmc,sccdc,B cells,Naive B cells,NK cells,690,1.89
+bd_pbmc,sccdc,B cells,Tem/Temra cytotoxic T cells,NK cells,329,0.901
+bd_pbmc,sccdc,B cells,Tem/Temra cytotoxic T cells,Naive B cells,174,0.477
+bd_pbmc,sccdc,ILC,CD16+ NK cells,NK cells,2999,13.244
+bd_pbmc,sccdc,ILC,Tem/Temra cytotoxic T cells,NK cells,1781,7.865
+bd_pbmc,sccdc,ILC,Memory B cells,NK cells,340,1.501
+bd_pbmc,sccdc,ILC,Tcm/Naive helper T cells,NK cells,338,1.493
+bd_pbmc,sccdc,ILC,Classical monocytes,NK cells,277,1.223
+bd_pbmc,sccdc,DC,DC2,Classical monocytes,112,3.534
+bd_pbmc,sccdc,DC,DC2,DC,71,2.24
+bd_pbmc,sccdc,DC,DC2,Monocytes,46,1.452
+bd_pbmc,sccdc,DC,DC2,NK cells,28,0.884
+bd_pbmc,sccdc,DC,Classical monocytes,DC2,18,0.568
+bd_pbmc,sccdc,Macrophages,Macrophages,Classical monocytes,61,2.23
+bd_pbmc,sccdc,Macrophages,Macrophages,NK cells,45,1.645
+bd_pbmc,sccdc,Macrophages,Macrophages,Monocytes,41,1.499
+bd_pbmc,sccdc,Macrophages,Classical monocytes,NK cells,31,1.133
+bd_pbmc,sccdc,Macrophages,Classical monocytes,Monocytes,29,1.06
+bd_pbmc,sccdc,pDC,pDC,NK cells,11,1.601
+bd_pbmc,sccdc,pDC,pDC,Classical monocytes,7,1.019
+bd_pbmc,sccdc,pDC,Memory B cells,pDC,5,0.728
+bd_pbmc,sccdc,pDC,pDC,Naive B cells,5,0.728
+bd_pbmc,sccdc,pDC,pDC,Tcm/Naive helper T cells,3,0.437
+bd_pbmc,sccdc,Myelocytes,Myelocytes,Classical monocytes,52,18.246
+bd_pbmc,sccdc,Myelocytes,Myelocytes,NK cells,20,7.018
+bd_pbmc,sccdc,Myelocytes,Myelocytes,Tcm/Naive helper T cells,8,2.807
+bd_pbmc,sccdc,Myelocytes,Myelocytes,Monocytes,8,2.807
+bd_pbmc,sccdc,Myelocytes,Classical monocytes,Myelocytes,5,1.754
+bd_pbmc,sccdc,Plasma cells,Classical monocytes,Plasma cells,4,1.619
+bd_pbmc,sccdc,Plasma cells,Memory B cells,Plasma cells,4,1.619
+bd_pbmc,sccdc,Plasma cells,Plasmablasts,Plasma cells,3,1.215
+bd_pbmc,sccdc,Plasma cells,Erythrophagocytic macrophages,Alveolar macrophages,1,0.405
+bd_pbmc,sccdc,Plasma cells,Plasma cells,NK cells,1,0.405
+bd_pbmc,sccdc,Mono-mac,Classical monocytes,Mono-mac,13,6.019
+bd_pbmc,sccdc,Mono-mac,Mono-mac,Classical monocytes,5,2.315
+bd_pbmc,sccdc,Mono-mac,Mono-mac,Monocytes,4,1.852
+bd_pbmc,sccdc,Mono-mac,Mono-mac,NK cells,3,1.389
+bd_pbmc,sccdc,Mono-mac,Non-classical monocytes,Mono-mac,2,0.926
+bd_pbmc,scar,T cells,Tem/Temra cytotoxic T cells,Tcm/Naive helper T cells,2588,2.847
+bd_pbmc,scar,T cells,Tem/Temra cytotoxic T cells,NK cells,2224,2.447
+bd_pbmc,scar,T cells,Tem/Temra cytotoxic T cells,Tem/Trm cytotoxic T cells,2209,2.43
+bd_pbmc,scar,T cells,Tem/Trm cytotoxic T cells,Tcm/Naive helper T cells,2102,2.312
+bd_pbmc,scar,T cells,Memory B cells,Tcm/Naive helper T cells,1909,2.1
+bd_pbmc,scar,Monocytes,Classical monocytes,Non-classical monocytes,2627,4.291
+bd_pbmc,scar,Monocytes,Non-classical monocytes,Classical monocytes,430,0.702
+bd_pbmc,scar,Monocytes,Monocytes,Classical monocytes,368,0.601
+bd_pbmc,scar,Monocytes,Monocytes,Non-classical monocytes,275,0.449
+bd_pbmc,scar,Monocytes,Macrophages,Classical monocytes,222,0.363
+bd_pbmc,scar,B cells,Naive B cells,Memory B cells,2667,7.657
+bd_pbmc,scar,B cells,Memory B cells,Naive B cells,2631,7.553
+bd_pbmc,scar,B cells,Classical monocytes,Naive B cells,947,2.719
+bd_pbmc,scar,B cells,Tem/Temra cytotoxic T cells,Naive B cells,489,1.404
+bd_pbmc,scar,B cells,Classical monocytes,Memory B cells,423,1.214
+bd_pbmc,scar,ILC,CD16+ NK cells,NK cells,2267,14.518
+bd_pbmc,scar,ILC,NK cells,CD16+ NK cells,1042,6.673
+bd_pbmc,scar,ILC,Tem/Temra cytotoxic T cells,NK cells,737,4.72
+bd_pbmc,scar,ILC,CD16+ NK cells,Tem/Temra cytotoxic T cells,538,3.445
+bd_pbmc,scar,ILC,Tem/Temra cytotoxic T cells,CD16+ NK cells,496,3.176
+bd_pbmc,scar,DC,Classical monocytes,DC2,176,11.168
+bd_pbmc,scar,DC,DC2,DC,92,5.838
+bd_pbmc,scar,DC,DC1,DC2,52,3.299
+bd_pbmc,scar,DC,Macrophages,DC2,34,2.157
+bd_pbmc,scar,DC,DC2,Classical monocytes,28,1.777
+bd_pbmc,scar,Macrophages,Macrophages,Classical monocytes,63,4.254
+bd_pbmc,scar,Macrophages,Classical monocytes,Erythrophagocytic macrophages,53,3.579
+bd_pbmc,scar,Macrophages,Classical monocytes,Myelocytes,49,3.309
+bd_pbmc,scar,Macrophages,Classical monocytes,Macrophages,40,2.701
+bd_pbmc,scar,Macrophages,Classical monocytes,Non-classical monocytes,39,2.633
+bd_pbmc,scar,pDC,Classical monocytes,pDC,29,4.94
+bd_pbmc,scar,pDC,Memory B cells,pDC,10,1.704
+bd_pbmc,scar,pDC,Tcm/Naive helper T cells,pDC,6,1.022
+bd_pbmc,scar,pDC,NK cells,pDC,4,0.681
+bd_pbmc,scar,pDC,CD16+ NK cells,pDC,3,0.511
+bd_pbmc,scar,Myelocytes,Classical monocytes,Myelocytes,59,18.38
+bd_pbmc,scar,Myelocytes,Myelocytes,Classical monocytes,58,18.069
+bd_pbmc,scar,Myelocytes,Tcm/Naive helper T cells,Myelocytes,5,1.558
+bd_pbmc,scar,Myelocytes,Naive B cells,Myelocytes,5,1.558
+bd_pbmc,scar,Myelocytes,Tcm/Naive helper T cells,Classical monocytes,4,1.246
+bd_pbmc,cellclear,T cells,Tem/Temra cytotoxic T cells,Tcm/Naive helper T cells,3358,4.331
+bd_pbmc,cellclear,T cells,Classical monocytes,Tcm/Naive helper T cells,2428,3.131
+bd_pbmc,cellclear,T cells,Tcm/Naive helper T cells,Naive B cells,1866,2.407
+bd_pbmc,cellclear,T cells,Tcm/Naive helper T cells,Memory B cells,1777,2.292
+bd_pbmc,cellclear,T cells,Tem/Trm cytotoxic T cells,Tcm/Naive helper T cells,1556,2.007
+bd_pbmc,cellclear,Monocytes,Classical monocytes,Tcm/Naive helper T cells,888,2.898
+bd_pbmc,cellclear,Monocytes,Classical monocytes,Non-classical monocytes,866,2.826
+bd_pbmc,cellclear,Monocytes,Classical monocytes,Monocytes,513,1.674
+bd_pbmc,cellclear,Monocytes,Classical monocytes,Naive B cells,467,1.524
+bd_pbmc,cellclear,Monocytes,Classical monocytes,Macrophages,320,1.044
+bd_pbmc,cellclear,B cells,Memory B cells,Naive B cells,1137,4.886
+bd_pbmc,cellclear,B cells,Naive B cells,Memory B cells,916,3.936
+bd_pbmc,cellclear,B cells,Classical monocytes,Naive B cells,700,3.008
+bd_pbmc,cellclear,B cells,Classical monocytes,Memory B cells,325,1.397
+bd_pbmc,cellclear,B cells,Memory B cells,Tcm/Naive helper T cells,299,1.285
+bd_pbmc,cellclear,ILC,CD16+ NK cells,NK cells,540,5.046
+bd_pbmc,cellclear,ILC,CD16+ NK cells,Tcm/Naive helper T cells,287,2.682
+bd_pbmc,cellclear,ILC,CD16+ NK cells,Memory B cells,259,2.42
+bd_pbmc,cellclear,ILC,Tem/Temra cytotoxic T cells,NK cells,210,1.962
+bd_pbmc,cellclear,ILC,NK cells,CD16+ NK cells,204,1.906
+bd_pbmc,cellclear,Macrophages,Classical monocytes,Tcm/Naive helper T cells,324,7.889
+bd_pbmc,cellclear,Macrophages,Classical monocytes,Naive B cells,151,3.677
+bd_pbmc,cellclear,Macrophages,Classical monocytes,Myelocytes,141,3.433
+bd_pbmc,cellclear,Macrophages,Classical monocytes,Macrophages,138,3.36
+bd_pbmc,cellclear,Macrophages,Classical monocytes,Alveolar macrophages,105,2.557
+bd_pbmc,cellclear,DC,DC2,Naive B cells,107,5.869
+bd_pbmc,cellclear,DC,Classical monocytes,DC2,66,3.62
+bd_pbmc,cellclear,DC,DC2,Tcm/Naive helper T cells,65,3.566
+bd_pbmc,cellclear,DC,Classical monocytes,Tcm/Naive helper T cells,34,1.865
+bd_pbmc,cellclear,DC,DC2,Memory B cells,31,1.7
+bd_pbmc,cellclear,pDC,pDC,Tcm/Naive helper T cells,19,4.338
+bd_pbmc,cellclear,pDC,Classical monocytes,pDC,10,2.283
+bd_pbmc,cellclear,pDC,pDC,Memory B cells,10,2.283
+bd_pbmc,cellclear,pDC,pDC,Naive B cells,5,1.142
+bd_pbmc,cellclear,pDC,pDC,CD16+ NK cells,2,0.457
+bd_pbmc,cellclear,Myelocytes,Classical monocytes,Myelocytes,134,34.359
+bd_pbmc,cellclear,Myelocytes,Classical monocytes,Tcm/Naive helper T cells,16,4.103
+bd_pbmc,cellclear,Myelocytes,Myelocytes,Tcm/Naive helper T cells,12,3.077
+bd_pbmc,cellclear,Myelocytes,Tem/Temra cytotoxic T cells,Myelocytes,6,1.538
+bd_pbmc,cellclear,Myelocytes,Non-classical monocytes,Myelocytes,6,1.538
+wbc,cellbender,Monocytes,Monocytes,Classical monocytes,1560,2.722
+wbc,cellbender,Monocytes,Regulatory T cells,Classical monocytes,328,0.572
+wbc,cellbender,Monocytes,Classical monocytes,Monocytes,259,0.452
+wbc,cellbender,Monocytes,Classical monocytes,Tcm/Naive helper T cells,242,0.422
+wbc,cellbender,Monocytes,Classical monocytes,Regulatory T cells,238,0.415
+wbc,cellbender,T cells,Regulatory T cells,Tcm/Naive helper T cells,308,1.14
+wbc,cellbender,T cells,Tem/Effector helper T cells,Tcm/Naive helper T cells,289,1.069
+wbc,cellbender,T cells,Tcm/Naive cytotoxic T cells,Tcm/Naive helper T cells,222,0.822
+wbc,cellbender,T cells,Tem/Trm cytotoxic T cells,Tem/Temra cytotoxic T cells,100,0.37
+wbc,cellbender,T cells,Treg(diff),Tcm/Naive helper T cells,77,0.285
+wbc,cellbender,Macrophages,Monocytes,Intermediate macrophages,711,4.597
+wbc,cellbender,Macrophages,Macrophages,Intermediate macrophages,384,2.483
+wbc,cellbender,Macrophages,Monocytes,Macrophages,340,2.199
+wbc,cellbender,Macrophages,Intermediate macrophages,Macrophages,263,1.701
+wbc,cellbender,Macrophages,Tcm/Naive helper T cells,Intermediate macrophages,190,1.229
+wbc,cellbender,ILC,CD16+ NK cells,Tem/Temra cytotoxic T cells,67,1.158
+wbc,cellbender,ILC,Tem/Temra cytotoxic T cells,CD16+ NK cells,65,1.123
+wbc,cellbender,ILC,CD16+ NK cells,NK cells,35,0.605
+wbc,cellbender,ILC,NK cells,CD16+ NK cells,24,0.415
+wbc,cellbender,ILC,CD16- NK cells,CD16+ NK cells,18,0.311
+wbc,cellbender,B cells,Age-associated B cells,Naive B cells,36,2.079
+wbc,cellbender,B cells,Tem/Temra cytotoxic T cells,Naive B cells,18,1.039
+wbc,cellbender,B cells,Tem/Trm cytotoxic T cells,Naive B cells,12,0.693
+wbc,cellbender,B cells,Memory B cells,Naive B cells,11,0.635
+wbc,cellbender,B cells,Age-associated B cells,Memory B cells,11,0.635
+wbc,cellbender,Mast cells,Mast cells,Memory B cells,5,0.687
+wbc,cellbender,Mast cells,Mast cells,Regulatory T cells,2,0.275
+wbc,cellbender,Mast cells,Tcm/Naive helper T cells,Mast cells,2,0.275
+wbc,cellbender,Mast cells,Memory B cells,Mast cells,1,0.137
+wbc,cellbender,Mast cells,Monocytes,Intermediate macrophages,1,0.137
+wbc,cellbender,DC,Classical monocytes,DC2,5,1.52
+wbc,cellbender,DC,Tcm/Naive helper T cells,ILC,1,0.304
+wbc,cellbender,DC,Classical monocytes,Tcm/Naive helper T cells,1,0.304
+wbc,cellbender,DC,Monocytes,DC2,1,0.304
+wbc,cellbender,DC,Regulatory T cells,Double-positive thymocytes,1,0.304
+wbc,cellbender,pDC,Age-associated B cells,DC2,0,0.0
+wbc,cellbender,pDC,Age-associated B cells,pDC,0,0.0
+wbc,cellbender,pDC,DC2,Age-associated B cells,0,0.0
+wbc,cellbender,pDC,DC2,pDC,0,0.0
+wbc,cellbender,pDC,pDC,Age-associated B cells,0,0.0
+wbc,soupx,Monocytes,Monocytes,Classical monocytes,616,0.96
+wbc,soupx,Monocytes,Classical monocytes,Monocytes,235,0.366
+wbc,soupx,Monocytes,Classical monocytes,Regulatory T cells,142,0.221
+wbc,soupx,Monocytes,Monocytes,Intermediate macrophages,119,0.186
+wbc,soupx,Monocytes,Regulatory T cells,Classical monocytes,106,0.165
+wbc,soupx,T cells,Tem/Effector helper T cells,Tcm/Naive helper T cells,127,0.412
+wbc,soupx,T cells,Regulatory T cells,Tcm/Naive helper T cells,93,0.302
+wbc,soupx,T cells,Tcm/Naive cytotoxic T cells,Tcm/Naive helper T cells,64,0.208
+wbc,soupx,T cells,Tem/Temra cytotoxic T cells,Tem/Trm cytotoxic T cells,60,0.195
+wbc,soupx,T cells,Tcm/Naive helper T cells,Tem/Effector helper T cells,56,0.182
+wbc,soupx,Macrophages,Monocytes,Intermediate macrophages,166,1.072
+wbc,soupx,Macrophages,Macrophages,Intermediate macrophages,155,1.001
+wbc,soupx,Macrophages,Intermediate macrophages,Macrophages,108,0.697
+wbc,soupx,Macrophages,Monocytes,Macrophages,92,0.594
+wbc,soupx,Macrophages,Intermediate macrophages,Monocytes,70,0.452
+wbc,soupx,ILC,Tem/Temra cytotoxic T cells,CD16+ NK cells,70,1.005
+wbc,soupx,ILC,CD16+ NK cells,NK cells,25,0.359
+wbc,soupx,ILC,CD16+ NK cells,Tem/Temra cytotoxic T cells,25,0.359
+wbc,soupx,ILC,NK cells,CD16+ NK cells,19,0.273
+wbc,soupx,ILC,CD16- NK cells,CD16+ NK cells,12,0.172
+wbc,soupx,B cells,Age-associated B cells,Naive B cells,10,0.435
+wbc,soupx,B cells,Age-associated B cells,Memory B cells,6,0.261
+wbc,soupx,B cells,CD16+ NK cells,Naive B cells,5,0.218
+wbc,soupx,B cells,Memory B cells,Naive B cells,3,0.131
+wbc,soupx,B cells,MAIT cells,Memory B cells,3,0.131
+wbc,soupx,Mast cells,Tcm/Naive helper T cells,Mast cells,4,0.448
+wbc,soupx,Mast cells,Mast cells,Classical monocytes,3,0.336
+wbc,soupx,Mast cells,Mast cells,Age-associated B cells,1,0.112
+wbc,soupx,Mast cells,Alveolar macrophages,Mast cells,1,0.112
+wbc,soupx,Mast cells,Intermediate macrophages,Mast cells,1,0.112
+wbc,soupx,DC,DC2,Classical monocytes,2,0.51
+wbc,soupx,DC,Monocytes,Tcm/Naive helper T cells,1,0.255
+wbc,soupx,DC,Tcm/Naive helper T cells,Tem/Trm cytotoxic T cells,1,0.255
+wbc,soupx,DC,DC2,Tcm/Naive helper T cells,1,0.255
+wbc,soupx,DC,Double-positive thymocytes,Classical monocytes,1,0.255
+wbc,soupx,pDC,Age-associated B cells,DC2,0,0.0
+wbc,soupx,pDC,Age-associated B cells,Intermediate macrophages,0,0.0
+wbc,soupx,pDC,pDC,Monocytes,0,0.0
+wbc,soupx,pDC,pDC,Intermediate macrophages,0,0.0
+wbc,soupx,pDC,pDC,DC2,0,0.0
+wbc,decontx,Monocytes,Monocytes,Classical monocytes,650,1.014
+wbc,decontx,Monocytes,Classical monocytes,Regulatory T cells,208,0.324
+wbc,decontx,Monocytes,Classical monocytes,Monocytes,193,0.301
+wbc,decontx,Monocytes,Monocytes,Intermediate macrophages,149,0.232
+wbc,decontx,Monocytes,Classical monocytes,Tcm/Naive helper T cells,122,0.19
+wbc,decontx,T cells,Tcm/Naive helper T cells,Tem/Effector helper T cells,70,0.227
+wbc,decontx,T cells,Regulatory T cells,Tcm/Naive helper T cells,56,0.181
+wbc,decontx,T cells,Tem/Trm cytotoxic T cells,Tem/Temra cytotoxic T cells,51,0.165
+wbc,decontx,T cells,T(agonist),Tcm/Naive helper T cells,39,0.126
+wbc,decontx,T cells,Tem/Effector helper T cells,Tcm/Naive helper T cells,38,0.123
+wbc,decontx,Macrophages,Monocytes,Intermediate macrophages,194,1.264
+wbc,decontx,Macrophages,Macrophages,Intermediate macrophages,169,1.101
+wbc,decontx,Macrophages,Monocytes,Macrophages,81,0.528
+wbc,decontx,Macrophages,Intermediate macrophages,Macrophages,68,0.443
+wbc,decontx,Macrophages,Intermediate macrophages,Tcm/Naive helper T cells,64,0.417
+wbc,decontx,ILC,CD16+ NK cells,NK cells,95,1.395
+wbc,decontx,ILC,CD16+ NK cells,Tem/Temra cytotoxic T cells,81,1.19
+wbc,decontx,ILC,Tem/Temra cytotoxic T cells,CD16+ NK cells,43,0.632
+wbc,decontx,ILC,CD16+ NK cells,CD16- NK cells,13,0.191
+wbc,decontx,ILC,NK cells,CD16+ NK cells,12,0.176
+wbc,decontx,B cells,Age-associated B cells,Naive B cells,12,0.704
+wbc,decontx,B cells,Naive B cells,Tcm/Naive helper T cells,9,0.528
+wbc,decontx,B cells,Naive B cells,Tem/Temra cytotoxic T cells,6,0.352
+wbc,decontx,B cells,Naive B cells,Classical monocytes,5,0.293
+wbc,decontx,B cells,Memory B cells,Classical monocytes,5,0.293
+wbc,decontx,Mast cells,CD16+ NK cells,Regulatory T cells,2,0.229
+wbc,decontx,Mast cells,Mast cells,Type 1 helper T cells,2,0.229
+wbc,decontx,Mast cells,MEMP,Regulatory T cells,1,0.115
+wbc,decontx,Mast cells,Mast cells,Regulatory T cells,1,0.115
+wbc,decontx,Mast cells,Erythrophagocytic macrophages,Mast cells,1,0.115
+wbc,decontx,pDC,Age-associated B cells,pDC,1,0.306
+wbc,decontx,pDC,Age-associated B cells,Intermediate macrophages,0,0.0
+wbc,decontx,pDC,Age-associated B cells,Naive B cells,0,0.0
+wbc,decontx,pDC,Intermediate macrophages,Naive B cells,0,0.0
+wbc,decontx,pDC,Intermediate macrophages,pDC,0,0.0
+wbc,decontx,DC,DC2,Classical monocytes,8,2.508
+wbc,decontx,DC,Migratory DCs,DC2,3,0.94
+wbc,decontx,DC,Regulatory T cells,DC2,1,0.313
+wbc,decontx,DC,DC2,Tem/Effector helper T cells,1,0.313
+wbc,decontx,DC,Classical monocytes,Alveolar macrophages,1,0.313
+wbc,sccdc,Monocytes,Classical monocytes,Monocytes,1223,1.908
+wbc,sccdc,Monocytes,Regulatory T cells,Classical monocytes,338,0.527
+wbc,sccdc,Monocytes,Intermediate macrophages,Monocytes,269,0.42
+wbc,sccdc,Monocytes,Classical monocytes,Macrophages,241,0.376
+wbc,sccdc,Monocytes,Regulatory T cells,Monocytes,180,0.281
+wbc,sccdc,T cells,Tcm/Naive helper T cells,Tem/Effector helper T cells,274,0.917
+wbc,sccdc,T cells,Tcm/Naive cytotoxic T cells,Tcm/Naive helper T cells,169,0.566
+wbc,sccdc,T cells,Tcm/Naive helper T cells,Monocytes,80,0.268
+wbc,sccdc,T cells,Tem/Trm cytotoxic T cells,Tem/Temra cytotoxic T cells,78,0.261
+wbc,sccdc,T cells,Tcm/Naive helper T cells,Tem/Temra cytotoxic T cells,67,0.224
+wbc,sccdc,Macrophages,Intermediate macrophages,Macrophages,1069,6.747
+wbc,sccdc,Macrophages,Intermediate macrophages,Monocytes,449,2.834
+wbc,sccdc,Macrophages,Monocytes,Macrophages,259,1.635
+wbc,sccdc,Macrophages,Tcm/Naive helper T cells,Macrophages,222,1.401
+wbc,sccdc,Macrophages,Classical monocytes,Macrophages,179,1.13
+wbc,sccdc,ILC,Tem/Temra cytotoxic T cells,CD16+ NK cells,99,1.461
+wbc,sccdc,ILC,NK cells,CD16+ NK cells,38,0.561
+wbc,sccdc,ILC,Intermediate macrophages,CD16+ NK cells,7,0.103
+wbc,sccdc,ILC,Tcm/Naive helper T cells,CD16+ NK cells,7,0.103
+wbc,sccdc,ILC,CD16- NK cells,CD16+ NK cells,6,0.089
+wbc,sccdc,B cells,Memory B cells,Naive B cells,39,1.691
+wbc,sccdc,B cells,Age-associated B cells,Naive B cells,36,1.561
+wbc,sccdc,B cells,Tem/Temra cytotoxic T cells,Naive B cells,14,0.607
+wbc,sccdc,B cells,Tem/Trm cytotoxic T cells,Naive B cells,14,0.607
+wbc,sccdc,B cells,Tcm/Naive helper T cells,Naive B cells,10,0.434
+wbc,sccdc,Mast cells,Tcm/Naive helper T cells,Mast cells,6,0.676
+wbc,sccdc,Mast cells,Memory B cells,Mast cells,5,0.563
+wbc,sccdc,Mast cells,Regulatory T cells,Mast cells,3,0.338
+wbc,sccdc,Mast cells,Mast cells,Monocytes,2,0.225
+wbc,sccdc,Mast cells,Mast cells,Double-positive thymocytes,2,0.225
+wbc,sccdc,DC,Classical monocytes,DC2,6,1.471
+wbc,sccdc,DC,Tcm/Naive helper T cells,DC2,4,0.98
+wbc,sccdc,DC,Regulatory T cells,Naive B cells,2,0.49
+wbc,sccdc,DC,Regulatory T cells,DC2,2,0.49
+wbc,sccdc,DC,Memory B cells,DC2,2,0.49
+wbc,sccdc,pDC,pDC,Monocytes,1,0.307
+wbc,sccdc,pDC,DC2,Monocytes,0,0.0
+wbc,sccdc,pDC,DC2,pDC,0,0.0
+wbc,sccdc,pDC,pDC,DC2,0,0.0
+wbc,scar,Monocytes,Classical monocytes,Monocytes,3763,6.339
+wbc,scar,Monocytes,Monocytes,Classical monocytes,3010,5.071
+wbc,scar,Monocytes,Regulatory T cells,Classical monocytes,667,1.124
+wbc,scar,Monocytes,Tcm/Naive helper T cells,Classical monocytes,600,1.011
+wbc,scar,Monocytes,Intermediate macrophages,Classical monocytes,536,0.903
+wbc,scar,T cells,Tcm/Naive cytotoxic T cells,Tcm/Naive helper T cells,813,2.976
+wbc,scar,T cells,Tcm/Naive helper T cells,Tem/Effector helper T cells,622,2.277
+wbc,scar,T cells,Tem/Trm cytotoxic T cells,Tem/Temra cytotoxic T cells,577,2.112
+wbc,scar,T cells,Tcm/Naive helper T cells,Regulatory T cells,445,1.629
+wbc,scar,T cells,Tcm/Naive helper T cells,Monocytes,363,1.329
+wbc,scar,Macrophages,Intermediate macrophages,Macrophages,1194,14.459
+wbc,scar,Macrophages,Intermediate macrophages,Monocytes,628,7.605
+wbc,scar,Macrophages,Macrophages,Intermediate macrophages,448,5.425
+wbc,scar,Macrophages,Monocytes,Intermediate macrophages,323,3.911
+wbc,scar,Macrophages,Monocytes,Macrophages,266,3.221
+wbc,scar,ILC,Tem/Temra cytotoxic T cells,CD16+ NK cells,372,6.455
+wbc,scar,ILC,CD16+ NK cells,Tem/Temra cytotoxic T cells,143,2.481
+wbc,scar,ILC,NK cells,CD16+ NK cells,141,2.447
+wbc,scar,ILC,CD16- NK cells,CD16+ NK cells,90,1.562
+wbc,scar,ILC,CRTAM+ gamma-delta T cells,CD16+ NK cells,24,0.416
+wbc,scar,B cells,Memory B cells,Naive B cells,297,17.71
+wbc,scar,B cells,Age-associated B cells,Naive B cells,77,4.592
+wbc,scar,B cells,Naive B cells,Age-associated B cells,59,3.518
+wbc,scar,B cells,Tem/Temra cytotoxic T cells,Naive B cells,30,1.789
+wbc,scar,B cells,Memory B cells,Age-associated B cells,22,1.312
+wbc,scar,Mast cells,Mast cells,Tcm/Naive helper T cells,3,0.658
+wbc,scar,Mast cells,Classical monocytes,Mast cells,1,0.219
+wbc,scar,Mast cells,Granulocytes,Mast cells,1,0.219
+wbc,scar,Mast cells,Memory B cells,Mast cells,1,0.219
+wbc,scar,Mast cells,Memory B cells,Tcm/Naive helper T cells,1,0.219
+wbc,scar,pDC,Age-associated B cells,pDC,1,0.317
+wbc,scar,pDC,DC2,pDC,1,0.317
+wbc,scar,DC,DC1,DC2,9,3.846
+wbc,scar,DC,Migratory DCs,DC2,8,3.419
+wbc,scar,DC,Migratory DCs,Age-associated B cells,7,2.991
+wbc,scar,DC,Classical monocytes,DC2,4,1.709
+wbc,scar,DC,DC2,Macrophages,2,0.855
+pfc,cellbender,Excitatory neurons,L2-3 CUX2 ACVR1C THSD7A,L2-3 CUX2 ARHGAP18,159,0.331
+pfc,cellbender,Excitatory neurons,L6 FEZF2 SYT6 PTPRT,L6 OPRK1 THEMIS RGS6,124,0.258
+pfc,cellbender,Excitatory neurons,L2-3 CUX2 ACVR1C THSD7A,L2-3 CUX2 NTNG1 PALMD,116,0.241
+pfc,cellbender,Excitatory neurons,L6 FEZF2 SYT6 PTPRT,L2-3 CUX2 ARHGAP18,112,0.233
+pfc,cellbender,Excitatory neurons,L2-3 CUX2 NTNG1 PALMD,L2-3 CUX2 ACVR1C THSD7A,76,0.158
+pfc,cellbender,Inhibitory neurons,InN SST ADAMTSL1,InN SST HTR2C,31,0.127
+pfc,cellbender,Inhibitory neurons,InN SST HTR2C,InN PVALB ANOS1,22,0.09
+pfc,cellbender,Inhibitory neurons,InN PVALB ANOS1,InN SST HTR2C,21,0.086
+pfc,cellbender,Inhibitory neurons,InN SST PLPP4,InN SST HTR2C,19,0.078
+pfc,cellbender,Inhibitory neurons,InN PVALB PIEZO2,InN PVALB ANOS1,17,0.07
+pfc,cellbender,Oligodendrocytes,Oligo MOG FRY,Oligo MOG OPALIN,518,2.509
+pfc,cellbender,Oligodendrocytes,Oligo MOG GSN,Oligo MOG OPALIN,417,2.02
+pfc,cellbender,Oligodendrocytes,Oligo MOG OPALIN,Oligo MOG GSN,14,0.068
+pfc,cellbender,Oligodendrocytes,Oligo MOG OPALIN,Oligo MOG FRY,6,0.029
+pfc,cellbender,Oligodendrocytes,Oligo MOG FRY,Oligo MOG GSN,2,0.01
+pfc,cellbender,Astrocytes,Astro GFAP AQP1,Astro GFAP FABP7,156,0.762
+pfc,cellbender,Astrocytes,Astro GFAP FABP7,Astro AQP4 SLC1A2,150,0.732
+pfc,cellbender,Astrocytes,Astro GFAP AQP1,Astro AQP4 SLC1A2,123,0.601
+pfc,cellbender,Astrocytes,Astro AQP4 SLC1A2,Astro GFAP FABP7,100,0.488
+pfc,cellbender,Astrocytes,Astro GFAP FABP7,Astro GFAP AQP1,75,0.366
+pfc,cellbender,Microglia,Micro P2RY12 GLDN,Micro P2RY12 APBB1IP,100,1.64
+pfc,cellbender,Microglia,Micro P2RY12 CCL3,Micro P2RY12 APBB1IP,42,0.689
+pfc,cellbender,Microglia,Micro P2RY12 GLDN,Micro P2RY12 CCL3,6,0.098
+pfc,cellbender,Microglia,Micro P2RY12 APBB1IP,Micro P2RY12 CCL3,4,0.066
+pfc,cellbender,Microglia,Micro P2RY12 APBB1IP,Micro P2RY12 GLDN,2,0.033
+pfc,cellbender,Endothelial cells,Endo CLDN5 IL1R1,Endo CLDN5 SLC7A5,25,1.236
+pfc,cellbender,Endothelial cells,Endo CLDN5 SLC7A5,Endo CLDN5 IL1R1,1,0.049
+pfc,cellbender,Endothelial cells,Endo CLDN5 DKK2,Endo CLDN5 IL1R1,0,0.0
+pfc,cellbender,Endothelial cells,Endo CLDN5 DKK2,Endo CLDN5 SLC7A5,0,0.0
+pfc,cellbender,Endothelial cells,Endo CLDN5 IL1R1,Endo CLDN5 DKK2,0,0.0
+pfc,cellbender,VLMCs,VLMC COL1A2 VLMCA8,VLMC COL1A2 SLC13A3,4,0.482
+pfc,cellbender,VLMCs,VLMC COL1A2 SLC13A3,VLMC COL1A2 VLMCA8,0,0.0
+pfc,cellbender,VLMCs,VLMC COL1A2 SLC13A3,VLMC SLC47A1 SLC4A4,0,0.0
+pfc,cellbender,VLMCs,VLMC COL1A2 VLMCA8,VLMC SLC47A1 SLC4A4,0,0.0
+pfc,cellbender,VLMCs,VLMC SLC47A1 SLC4A4,VLMC COL1A2 SLC13A3,0,0.0
+pfc,soupx,Excitatory neurons,L2-3 CUX2 ACVR1C THSD7A,L2-3 CUX2 NTNG1 PALMD,75,0.143
+pfc,soupx,Excitatory neurons,L2-3 CUX2 ACVR1C THSD7A,L2-3 CUX2 ARHGAP18,71,0.136
+pfc,soupx,Excitatory neurons,L2-3 CUX2 ARHGAP18,L6 FEZF2 SYT6 PTPRT,58,0.111
+pfc,soupx,Excitatory neurons,L6 FEZF2 SYT6 PTPRT,L6 OPRK1 THEMIS RGS6,53,0.101
+pfc,soupx,Excitatory neurons,L6 FEZF2 SYT6 PTPRT,L2-3 CUX2 ARHGAP18,52,0.099
+pfc,soupx,Inhibitory neurons,InN PVALB HPSE,InN PVALB ANOS1,13,0.049
+pfc,soupx,Inhibitory neurons,InN SST ADAMTSL1,InN SST HTR2C,10,0.037
+pfc,soupx,Inhibitory neurons,InN PVALB ANOS1,InN SST HTR2C,9,0.034
+pfc,soupx,Inhibitory neurons,InN PVALB PIEZO2,InN SST THSD7B,8,0.03
+pfc,soupx,Inhibitory neurons,InN LAMP5 BMP7,InN LAMP5 ADAMTS20,8,0.03
+pfc,soupx,Oligodendrocytes,Oligo MOG GSN,Oligo MOG OPALIN,108,0.43
+pfc,soupx,Oligodendrocytes,Oligo MOG FRY,Oligo MOG OPALIN,92,0.366
+pfc,soupx,Oligodendrocytes,Oligo MOG OPALIN,Oligo MOG FRY,35,0.139
+pfc,soupx,Oligodendrocytes,Oligo MOG OPALIN,Oligo MOG GSN,30,0.119
+pfc,soupx,Oligodendrocytes,Oligo MOG GSN,Oligo MOG FRY,3,0.012
+pfc,soupx,Astrocytes,Astro GFAP FABP7,Astro AQP4 SLC1A2,79,0.34
+pfc,soupx,Astrocytes,Astro GFAP AQP1,Astro AQP4 SLC1A2,54,0.232
+pfc,soupx,Astrocytes,Astro GFAP FABP7,Astro GFAP AQP1,48,0.207
+pfc,soupx,Astrocytes,Astro GFAP AQP1,Astro GFAP FABP7,44,0.189
+pfc,soupx,Astrocytes,Astro AQP4 SLC1A2,Astro GFAP FABP7,24,0.103
+pfc,soupx,Microglia,Micro P2RY12 GLDN,Micro P2RY12 APBB1IP,23,0.318
+pfc,soupx,Microglia,Micro P2RY12 CCL3,Micro P2RY12 APBB1IP,16,0.221
+pfc,soupx,Microglia,Micro P2RY12 APBB1IP,Micro P2RY12 CCL3,6,0.083
+pfc,soupx,Microglia,Micro P2RY12 APBB1IP,Micro P2RY12 GLDN,6,0.083
+pfc,soupx,Microglia,Micro P2RY12 CCL3,Micro P2RY12 GLDN,0,0.0
+pfc,soupx,Endothelial cells,Endo CLDN5 IL1R1,Endo CLDN5 SLC7A5,5,0.099
+pfc,soupx,Endothelial cells,Endo CLDN5 SLC7A5,Endo CLDN5 IL1R1,1,0.02
+pfc,soupx,Endothelial cells,Endo CLDN5 DKK2,Endo CLDN5 IL1R1,0,0.0
+pfc,soupx,Endothelial cells,Endo CLDN5 DKK2,Endo CLDN5 SLC7A5,0,0.0
+pfc,soupx,Endothelial cells,Endo CLDN5 IL1R1,Endo CLDN5 DKK2,0,0.0
+pfc,soupx,VLMCs,VLMC COL1A2 VLMCA8,VLMC COL1A2 SLC13A3,1,0.111
+pfc,soupx,VLMCs,VLMC COL1A2 SLC13A3,VLMC COL1A2 VLMCA8,0,0.0
+pfc,soupx,VLMCs,VLMC COL1A2 SLC13A3,VLMC SLC47A1 SLC4A4,0,0.0
+pfc,soupx,VLMCs,VLMC COL1A2 VLMCA8,VLMC SLC47A1 SLC4A4,0,0.0
+pfc,soupx,VLMCs,VLMC SLC47A1 SLC4A4,VLMC COL1A2 SLC13A3,0,0.0
+pfc,decontx,Excitatory neurons,L2-3 CUX2 ACVR1C THSD7A,L2-3 CUX2 NTNG1 PALMD,81,0.162
+pfc,decontx,Excitatory neurons,L2-3 CUX2 ACVR1C THSD7A,L2-3 CUX2 ARHGAP18,74,0.148
+pfc,decontx,Excitatory neurons,L2-3 CUX2 NTNG1 COL5A2,L2-3 CUX2 NTNG1 PALMD,54,0.108
+pfc,decontx,Excitatory neurons,L2-3 CUX2 ACVR1C THSD7A,L6 FEZF2 SYT6 PTPRT,51,0.102
+pfc,decontx,Excitatory neurons,L2-3 CUX2 ARHGAP18,L2-3 CUX2 ACVR1C THSD7A,46,0.092
+pfc,decontx,Inhibitory neurons,InN SST HTR2C,InN SST ADAMTSL1,17,0.065
+pfc,decontx,Inhibitory neurons,InN SST ADAMTSL1,InN SST TRPC7,13,0.05
+pfc,decontx,Inhibitory neurons,InN SST HTR2C,InN PVALB ANOS1,13,0.05
+pfc,decontx,Inhibitory neurons,InN SST ADAMTSL1,InN SST HTR2C,12,0.046
+pfc,decontx,Inhibitory neurons,InN SST THSD7B,InN PVALB PIEZO2,12,0.046
+pfc,decontx,Oligodendrocytes,Oligo MOG FRY,Oligo MOG OPALIN,321,1.346
+pfc,decontx,Oligodendrocytes,Oligo MOG GSN,Oligo MOG OPALIN,146,0.612
+pfc,decontx,Oligodendrocytes,Oligo MOG OPALIN,Oligo MOG GSN,45,0.189
+pfc,decontx,Oligodendrocytes,Oligo MOG OPALIN,Oligo MOG FRY,26,0.109
+pfc,decontx,Oligodendrocytes,Oligo MOG FRY,Oligo MOG GSN,5,0.021
+pfc,decontx,Astrocytes,Astro GFAP FABP7,Astro AQP4 SLC1A2,115,0.509
+pfc,decontx,Astrocytes,Astro GFAP AQP1,Astro AQP4 SLC1A2,95,0.421
+pfc,decontx,Astrocytes,Astro GFAP AQP1,Astro GFAP FABP7,75,0.332
+pfc,decontx,Astrocytes,Astro GFAP FABP7,Astro GFAP AQP1,63,0.279
+pfc,decontx,Astrocytes,Astro AQP4 SLC1A2,Astro GFAP FABP7,17,0.075
+pfc,decontx,Microglia,Micro P2RY12 GLDN,Micro P2RY12 APBB1IP,98,1.414
+pfc,decontx,Microglia,Micro P2RY12 CCL3,Micro P2RY12 APBB1IP,34,0.491
+pfc,decontx,Microglia,Micro P2RY12 GLDN,Micro P2RY12 CCL3,16,0.231
+pfc,decontx,Microglia,Micro P2RY12 APBB1IP,Micro P2RY12 CCL3,13,0.188
+pfc,decontx,Microglia,Micro P2RY12 APBB1IP,Micro P2RY12 GLDN,10,0.144
+pfc,decontx,Endothelial cells,Endo CLDN5 IL1R1,Endo CLDN5 SLC7A5,46,0.985
+pfc,decontx,Endothelial cells,Endo CLDN5 DKK2,Endo CLDN5 IL1R1,1,0.021
+pfc,decontx,Endothelial cells,Endo CLDN5 DKK2,Endo CLDN5 SLC7A5,1,0.021
+pfc,decontx,Endothelial cells,Endo CLDN5 SLC7A5,Endo CLDN5 IL1R1,1,0.021
+pfc,decontx,Endothelial cells,Endo CLDN5 IL1R1,Endo CLDN5 DKK2,0,0.0
+pfc,decontx,VLMCs,VLMC COL1A2 SLC13A3,VLMC COL1A2 VLMCA8,4,0.913
+pfc,decontx,VLMCs,VLMC COL1A2 VLMCA8,VLMC COL1A2 SLC13A3,1,0.228
+pfc,decontx,VLMCs,VLMC COL1A2 SLC13A3,VLMC SLC47A1 SLC4A4,0,0.0
+pfc,decontx,VLMCs,VLMC COL1A2 VLMCA8,VLMC SLC47A1 SLC4A4,0,0.0
+pfc,decontx,VLMCs,VLMC SLC47A1 SLC4A4,VLMC COL1A2 SLC13A3,0,0.0
+pfc,sccdc,Excitatory neurons,L2-3 CUX2 NTNG1 PALMD,L2-3 CUX2 ACVR1C THSD7A,289,0.587
+pfc,sccdc,Excitatory neurons,L2-3 CUX2 NTNG1 PALMD,L2-3 CUX2 NTNG1 PLCH1,135,0.274
+pfc,sccdc,Excitatory neurons,L2-3 CUX2 NTNG1 PALMD,L2-3 CUX2 NTNG1 COL5A2,131,0.266
+pfc,sccdc,Excitatory neurons,L6 OPRK1 THEMIS RGS6,L6 FEZF2 SYT6 PTPRT,102,0.207
+pfc,sccdc,Excitatory neurons,L2-3 CUX2 ARHGAP18,L2-3 CUX2 ACVR1C THSD7A,87,0.177
+pfc,sccdc,Inhibitory neurons,InN SST STK32A,InN SST TRPC7,24,0.093
+pfc,sccdc,Inhibitory neurons,InN SST STK32A,InN SST FREM1,21,0.081
+pfc,sccdc,Inhibitory neurons,InN SST ADAMTSL1,InN SST TRPC7,20,0.078
+pfc,sccdc,Inhibitory neurons,InN SST HTR2C,InN SST PLPP4,17,0.066
+pfc,sccdc,Inhibitory neurons,InN PVALB PDE3A,InN PVALB GRIN2C,16,0.062
+pfc,sccdc,Oligodendrocytes,Oligo MOG OPALIN,Oligo MOG GSN,531,2.36
+pfc,sccdc,Oligodendrocytes,Oligo MOG OPALIN,Oligo MOG FRY,359,1.596
+pfc,sccdc,Oligodendrocytes,Oligo MOG FRY,Oligo MOG GSN,21,0.093
+pfc,sccdc,Oligodendrocytes,Oligo MOG FRY,Oligo MOG CDH7,1,0.004
+pfc,sccdc,Oligodendrocytes,Oligo MOG CDH7,Oligo MOG FRY,0,0.0
+pfc,sccdc,Astrocytes,Astro GFAP FABP7,Astro GFAP AQP1,305,1.447
+pfc,sccdc,Astrocytes,Astro AQP4 SLC1A2,Astro GFAP AQP1,269,1.276
+pfc,sccdc,Astrocytes,Astro AQP4 SLC1A2,Astro GFAP FABP7,29,0.138
+pfc,sccdc,Astrocytes,Astro AQP4 SLC1A2,Astro AQP4 OSMR,20,0.095
+pfc,sccdc,Astrocytes,Astro AQP4 OSMR,Astro GFAP AQP1,18,0.085
+pfc,sccdc,Microglia,Micro P2RY12 APBB1IP,Micro P2RY12 CCL3,40,0.581
+pfc,sccdc,Microglia,Micro P2RY12 GLDN,Micro P2RY12 CCL3,8,0.116
+pfc,sccdc,Microglia,Micro P2RY12 APBB1IP,Micro P2RY12 GLDN,3,0.044
+pfc,sccdc,Microglia,Micro P2RY12 CCL3,Micro P2RY12 APBB1IP,0,0.0
+pfc,sccdc,Microglia,Micro P2RY12 CCL3,Micro P2RY12 GLDN,0,0.0
+pfc,sccdc,Endothelial cells,Endo CLDN5 IL1R1,Endo CLDN5 SLC7A5,24,0.452
+pfc,sccdc,Endothelial cells,Endo CLDN5 DKK2,Endo CLDN5 IL1R1,0,0.0
+pfc,sccdc,Endothelial cells,Endo CLDN5 DKK2,Endo CLDN5 SLC7A5,0,0.0
+pfc,sccdc,Endothelial cells,Endo CLDN5 IL1R1,Endo CLDN5 DKK2,0,0.0
+pfc,sccdc,Endothelial cells,Endo CLDN5 SLC7A5,Endo CLDN5 DKK2,0,0.0
+pfc,sccdc,VLMCs,VLMC COL1A2 SLC13A3,VLMC COL1A2 VLMCA8,0,0.0
+pfc,sccdc,VLMCs,VLMC COL1A2 SLC13A3,VLMC SLC47A1 SLC4A4,0,0.0
+pfc,sccdc,VLMCs,VLMC COL1A2 VLMCA8,VLMC COL1A2 SLC13A3,0,0.0
+pfc,sccdc,VLMCs,VLMC COL1A2 VLMCA8,VLMC SLC47A1 SLC4A4,0,0.0
+pfc,sccdc,VLMCs,VLMC SLC47A1 SLC4A4,VLMC COL1A2 SLC13A3,0,0.0
+pfc,scar,Excitatory neurons,L2-3 CUX2 ARHGAP18,L2-3 CUX2 ACVR1C THSD7A,1122,2.534
+pfc,scar,Excitatory neurons,L2-3 CUX2 NTNG1 PALMD,L2-3 CUX2 ACVR1C THSD7A,630,1.423
+pfc,scar,Excitatory neurons,L2-3 CUX2 ACVR1C THSD7A,L2-3 CUX2 NTNG1 PALMD,466,1.053
+pfc,scar,Excitatory neurons,L6 FEZF2 SYT6 PTPRT,L6 OPRK1 THEMIS RGS6,432,0.976
+pfc,scar,Excitatory neurons,L6 FEZF2 SYT6 PTPRT,L2-3 CUX2 ACVR1C THSD7A,416,0.94
+pfc,scar,Inhibitory neurons,InN SST ADAMTSL1,InN SST HTR2C,210,0.951
+pfc,scar,Inhibitory neurons,InN LAMP5 ADAMTS20,InN LAMP5 BMP7,183,0.829
+pfc,scar,Inhibitory neurons,InN PVALB HPSE,InN PVALB ANOS1,164,0.743
+pfc,scar,Inhibitory neurons,InN PVALB PDE3A,InN PVALB GRIN2C,147,0.666
+pfc,scar,Inhibitory neurons,InN SST THSD7B,InN SST FREM1,130,0.589
+pfc,scar,Oligodendrocytes,Oligo MOG OPALIN,Oligo MOG GSN,1029,5.421
+pfc,scar,Oligodendrocytes,Oligo MOG FRY,Oligo MOG OPALIN,668,3.519
+pfc,scar,Oligodendrocytes,Oligo MOG OPALIN,Oligo MOG FRY,494,2.603
+pfc,scar,Oligodendrocytes,Oligo MOG GSN,Oligo MOG OPALIN,448,2.36
+pfc,scar,Oligodendrocytes,Oligo MOG FRY,Oligo MOG GSN,18,0.095
+pfc,scar,Astrocytes,Astro GFAP FABP7,Astro AQP4 SLC1A2,674,3.586
+pfc,scar,Astrocytes,Astro GFAP FABP7,Astro GFAP AQP1,618,3.288
+pfc,scar,Astrocytes,Astro AQP4 SLC1A2,Astro GFAP FABP7,603,3.208
+pfc,scar,Astrocytes,Astro AQP4 SLC1A2,Astro GFAP AQP1,456,2.426
+pfc,scar,Astrocytes,Astro GFAP AQP1,Astro GFAP FABP7,432,2.298
+pfc,scar,Microglia,Micro P2RY12 GLDN,Micro P2RY12 APBB1IP,195,3.316
+pfc,scar,Microglia,Micro P2RY12 CCL3,Micro P2RY12 APBB1IP,148,2.517
+pfc,scar,Microglia,Micro P2RY12 APBB1IP,Micro P2RY12 CCL3,46,0.782
+pfc,scar,Microglia,Micro P2RY12 APBB1IP,Micro P2RY12 GLDN,21,0.357
+pfc,scar,Microglia,Micro P2RY12 CCL3,Micro P2RY12 GLDN,4,0.068
+pfc,scar,Endothelial cells,Endo CLDN5 IL1R1,Endo CLDN5 SLC7A5,55,3.329
+pfc,scar,Endothelial cells,Endo CLDN5 SLC7A5,Endo CLDN5 IL1R1,10,0.605
+pfc,scar,Endothelial cells,Endo CLDN5 DKK2,Endo CLDN5 SLC7A5,2,0.121
+pfc,scar,Endothelial cells,Endo CLDN5 DKK2,Endo CLDN5 IL1R1,1,0.061
+pfc,scar,VLMCs,VLMC COL1A2 VLMCA8,VLMC COL1A2 SLC13A3,40,6.25
+pfc,scar,VLMCs,VLMC SLC47A1 SLC4A4,VLMC COL1A2 SLC13A3,11,1.719
+pfc,cellclear,Excitatory neurons,L2-3 CUX2 ACVR1C THSD7A,L2-3 CUX2 NTNG1 PALMD,276,1.195
+pfc,cellclear,Excitatory neurons,L2-3 CUX2 ACVR1C THSD7A,L2-3 CUX2 ARHGAP18,128,0.554
+pfc,cellclear,Excitatory neurons,L2-3 CUX2 NTNG1 COL5A2,L2-3 CUX2 NTNG1 PALMD,127,0.55
+pfc,cellclear,Excitatory neurons,L6 OPRK1 THEMIS RGS6,L2-3 CUX2 NTNG1 PLCH1,96,0.416
+pfc,cellclear,Excitatory neurons,L6 OPRK1 THEMIS RGS6,L2-3 CUX2 ACVR1C INHBA,79,0.342
+pfc,cellclear,Oligodendrocytes,Oligo MOG FRY,Oligo MOG OPALIN,175,1.34
+pfc,cellclear,Oligodendrocytes,Oligo MOG OPALIN,Oligo MOG GSN,162,1.241
+pfc,cellclear,Oligodendrocytes,Oligo MOG GSN,Oligo MOG OPALIN,60,0.46
+pfc,cellclear,Oligodendrocytes,Oligo MOG FRY,Oligo MOG GSN,28,0.214
+pfc,cellclear,Oligodendrocytes,Oligo MOG CDH7,Oligo MOG FRY,1,0.008
+pfc,cellclear,Inhibitory neurons,InN PVALB PDE3A,InN PVALB GRIN2C,26,0.207
+pfc,cellclear,Inhibitory neurons,InN SST STK32A,InN SST FREM1,19,0.151
+pfc,cellclear,Inhibitory neurons,InN VIP CLSTN2,InN VIP ADAM12,15,0.119
+pfc,cellclear,Inhibitory neurons,InN LAMP5 LHX6 TAC1,InN LAMP5 LHX6 PROX1,14,0.112
+pfc,cellclear,Inhibitory neurons,InN VIP CLSTN2,InN VIP SCML4,14,0.112
+pfc,cellclear,Astrocytes,Astro GFAP FABP7,Astro GFAP AQP1,110,1.11
+pfc,cellclear,Astrocytes,Astro AQP4 SLC1A2,Astro GFAP AQP1,72,0.727
+pfc,cellclear,Astrocytes,Astro GFAP FABP7,Astro AQP4 SLC1A2,51,0.515
+pfc,cellclear,Astrocytes,Astro AQP4 SLC1A2,Astro AQP4 OSMR,22,0.222
+pfc,cellclear,Astrocytes,Astro GFAP AQP1,Astro AQP4 SLC1A2,18,0.182
+pfc,cellclear,Microglia,Micro P2RY12 GLDN,Micro P2RY12 APBB1IP,49,0.956
+pfc,cellclear,Microglia,Micro P2RY12 APBB1IP,Micro P2RY12 GLDN,39,0.761
+pfc,cellclear,Microglia,Micro P2RY12 CCL3,Micro P2RY12 APBB1IP,32,0.625
+pfc,cellclear,Microglia,Micro P2RY12 APBB1IP,Micro P2RY12 CCL3,26,0.507
+pfc,cellclear,Microglia,Micro P2RY12 CCL3,Micro P2RY12 GLDN,6,0.117
+pfc,cellclear,Endothelial cells,Endo CLDN5 IL1R1,Endo CLDN5 SLC7A5,195,4.529
+pfc,cellclear,Endothelial cells,Endo CLDN5 DKK2,Endo CLDN5 SLC7A5,1,0.023
+pfc,cellclear,Endothelial cells,Endo CLDN5 DKK2,Endo CLDN5 IL1R1,0,0.0
+pfc,cellclear,Endothelial cells,Endo CLDN5 IL1R1,Endo CLDN5 DKK2,0,0.0
+pfc,cellclear,Endothelial cells,Endo CLDN5 SLC7A5,Endo CLDN5 DKK2,0,0.0
+pfc,cellclear,VLMCs,VLMC COL1A2 SLC13A3,VLMC COL1A2 VLMCA8,7,1.048
+pfc,cellclear,VLMCs,VLMC COL1A2 SLC13A3,VLMC SLC47A1 SLC4A4,0,0.0
+pfc,cellclear,VLMCs,VLMC COL1A2 VLMCA8,VLMC COL1A2 SLC13A3,0,0.0
+pfc,cellclear,VLMCs,VLMC COL1A2 VLMCA8,VLMC SLC47A1 SLC4A4,0,0.0
+pfc,cellclear,VLMCs,VLMC SLC47A1 SLC4A4,VLMC COL1A2 SLC13A3,0,0.0

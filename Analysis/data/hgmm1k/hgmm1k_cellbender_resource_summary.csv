@@ -1,0 +1,2 @@
+dataset,input_file,output_file,return_code,runtime_min,peak_ram_gb,mean_cpu_percent,peak_cpu_percent,gpu0_peak_memory_gb,gpu0_mean_utilization_percent,gpu0_peak_utilization_percent
+hgmm1k,SC3_v3_NextGem_DI_Human_Mouse_1K_raw_feature_bc_matrix.h5,hgmm1k_cellbender.h5,0,491.49990091323855,7.828849792480469,3323.3202670075275,3874.4,0.4228515625,13.830776878284334,70.0

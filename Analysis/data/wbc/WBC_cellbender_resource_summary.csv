@@ -1,0 +1,2 @@
+dataset,input_file,output_file,return_code,runtime_min,peak_ram_gb,mean_cpu_percent,peak_cpu_percent,gpu0_peak_memory_gb,gpu0_mean_utilization_percent,gpu0_peak_utilization_percent
+WBC,WBC_raw.h5ad,WBC_cellbender.h5,0,3443.7116486112277,78.04521942138672,3533.8945443936595,3935.2,0.45703125,34.512544977146746,46.0

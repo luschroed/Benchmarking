@@ -1,0 +1,10 @@
+dataset,variant,rho,pct_removed,directed_removal,n_markers,label_changed_pct,label_disagreement_vs_cells_pct
+pbmc,benchmark,,3.6,94.336,111.0,0.186,0.217
+pbmc,cells,0.036,3.6,94.291,111.0,0.212,0.0
+pbmc,empty,0.036,3.602,94.206,111.0,0.207,0.207
+bd_pbmc,benchmark,,9.802,74.833,88.0,6.191,7.615
+bd_pbmc,cells,0.096,9.6,88.244,88.0,6.094,0.0
+bd_pbmc,empty,0.085,8.499,88.467,88.0,5.716,7.294
+pfc,benchmark,,2.4,95.931,139.0,3.04,3.455
+pfc,cells,0.01,1.0,95.964,139.0,1.923,0.0
+pfc,empty,0.01,1.001,96.315,138.0,1.782,2.603

@@ -1,0 +1,8 @@
+﻿Tool,Run,Net counts removed (%),Counts added (% of raw),Label changed vs uncorrected (%),Granulocytes (n),Label disagreement with run 1 (%),Run-1 granulocytes with same label (n)
+scAR,Run 1 (CPU; main analysis),18.01,32.32,16.58,121,,
+scAR,Run 2 (GPU),18.3,32.24,17.46,168,12.32,45
+scAR,Run 3 (GPU),19.76,30.81,16.65,146,11.48,47
+scAR,Cartridge as batch (GPU),18.36,33.48,20.14,76,14.22,5
+CellBender,Run 1 (CPU; main analysis),13.22,0.0,7.11,,,
+CellBender,Run 2 (GPU),13.21,0.0,7.02,,1.7,
+CellBender,"Run 3 (GPU, other random seed)",13.22,0.0,7.09,,1.73,

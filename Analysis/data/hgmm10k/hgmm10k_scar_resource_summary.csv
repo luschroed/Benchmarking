@@ -1,0 +1,2 @@
+dataset,runtime_min,peak_ram_gb,mean_cpu_percent,peak_cpu_percent
+hgmm10k,102.51304253339768,38.22212600708008,1823.3282441498934,2004.2
